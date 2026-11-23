@@ -215,6 +215,33 @@
         }
       ]
     },
+    "isar-agent-memory": {
+      "name": "isar_agent_memory",
+      "tagline": "Graph & Semantic Vector Memory on Isar DB",
+      "companyOrContext": "Open Source AI Memory",
+      "period": "2026 - Present",
+      "description": "Embedded graph-based and semantic vector memory engine for Dart & Flutter. Inspired by Cognee and Graphiti, it runs 100% on-device on top of Isar Database, delivering high-speed semantic embeddings and knowledge-graph traversal for mobile and edge AI agents without cloud dependency.",
+      "architecture": "Dart/Flutter native package with Isar DB persistent storage. Real-time HNSW cosine similarity embeddings and bi-directional graph node linkages on device.",
+      "metrics": [
+        "100% on-device zero cloud latency",
+        "Sub-5ms local vector search on Isar DB",
+        "Semantic graph retrieval for mobile AI agents"
+      ],
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Architecture & Isar vector storage integration"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Bi-directional graph traversal & local embedding indexing"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Cross-platform mobile optimization (Android & iOS)"
+        }
+      ]
+    },
     "gitcore": {
       "name": "GitCore",
       "tagline": "Autonomous Multi-Agent Git/GitHub Orchestrator",
@@ -475,6 +502,33 @@
         {
           "date": "2026 Q3",
           "label": "Roadmap: AI nutritional analysis & kitchen inventory integration"
+        }
+      ]
+    },
+    "vulnerability-atlas": {
+      "name": "Vulnerability-Atlas",
+      "tagline": "Evidence-Linked Linux Security Patch Intelligence",
+      "companyOrContext": "Cybersecurity & Kernel Research",
+      "period": "2026 - Present",
+      "description": "Evidence-linked Linux security patch memory combining temporal knowledge graphs, portable JSON/SQL schemas, and semantic code retrieval research. Maps CVE vulnerabilities directly to verifiable commit diffs, reproduction scripts, and patch timelines.",
+      "architecture": "Python pipeline with temporal knowledge graph mapping, portable SQLite/JSON storage, and code retrieval embeddings for Linux kernel and userland security patch analysis.",
+      "metrics": [
+        "100% verifiable patch evidence linkage",
+        "Temporal vulnerability graph and lineage",
+        "Portable JSON/SQL export engine"
+      ],
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Temporal graph schema & CVE evidence parser"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Linux kernel patch lineage & portable database export"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Interactive web visualizer release on GitHub Pages"
         }
       ]
     },

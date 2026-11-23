@@ -133,6 +133,16 @@
       "t2": "v0.6.0-beta - Vector search indices y contenedorización Docker",
       "t3": "Hoja de ruta: Integración de bases de datos de grafos y enrutamiento de contexto"
     },
+    "isar-agent-memory": {
+      "name": "isar_agent_memory",
+      "tagline": "Memoria de Grafos y Vectores en Isar DB",
+      "companyOrContext": "Memoria de IA Open Source",
+      "period": "2026 - Presente",
+      "description": "Motor de memoria semántica vectorial y basada en grafos para Dart & Flutter. Inspirado en Cognee y Graphiti, corre 100% en dispositivo sobre Isar Database, ofreciendo embeddings semánticos de alta velocidad y recorrido de grafos de conocimiento para agentes móviles sin depender de la nube.",
+      "t0": "Diseño arquitectónico e integración de almacenamiento vectorial en Isar",
+      "t1": "Recorrido de grafos bidireccionales e indexación de embeddings locales",
+      "t2": "Optimización multiplataforma móvil (Android e iOS)"
+    },
     "gestalt": {
       "tagline": "Orquestador de Agentes",
       "description": "Orquestador de enjambres autónomos y enrutamiento inteligente de agentes multi-rol por línea de comandos (CLI) en Rust. Usa SurrealDB para persistencia de estados, enrutamiento de tareas basado en roles y protocolos personalizados de comunicación inter-agente. Co-diseñado y testeado a través de sandboxes automatizados.",
@@ -180,6 +190,16 @@
       "t1": "PWA shell, service workers y almacenamiento local offline",
       "t2": "Lanzamiento beta con reseñas colaborativas y escaneo de menús",
       "t3": "Hoja de ruta: Recomendaciones gastronómicas personalizadas por IA"
+    },
+    "vulnerability-atlas": {
+      "name": "Vulnerability-Atlas",
+      "tagline": "Inteligencia de Parches de Seguridad Linux Basada en Evidencia",
+      "companyOrContext": "Ciberseguridad & Kernel Research",
+      "period": "2026 - Presente",
+      "description": "Memoria de parches de seguridad para Linux con enlace a evidencia verificable: grafo temporal, esquemas portables JSON/SQL e investigación en recuperación de código. Asocia vulnerabilidades CVE directamente con diffs de commits, scripts de reproducción y líneas de tiempo de parcheo.",
+      "t0": "Esquema de grafos temporales y parser de evidencia CVE",
+      "t1": "Linaje de parches del kernel Linux y exportación a bases portables",
+      "t2": "Lanzamiento del visualizador web interactivo en GitHub Pages"
     },
     "fize": {
       "name": "Fize",

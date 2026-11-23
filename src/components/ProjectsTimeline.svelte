@@ -27,9 +27,19 @@
       category: 'opensource',
       status: 'active',
       isFlagship: true,
-      tech: ['Rust', 'Docker', 'SQLite-vec', 'pgvector', 'HNSW', 'SurrealDB', 'REST API'],
-      github: 'https://github.com/iberi22/xavier',
+      tech: ['Rust', 'Docker', 'SQLite-vec', 'pgvector', 'HNSW', 'SurrealDB', 'REST API', 'MCP'],
+      github: 'https://github.com/southwest-ai-labs/xavier',
       demoUrl: 'https://xavier.swal.network',
+      color: 'var(--color-accent)'
+    },
+    {
+      id: 'isar-agent-memory',
+      name: 'isar_agent_memory',
+      version: 'v0.2.0',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Dart', 'Flutter', 'Isar DB', 'Vector Embeddings', 'Graph Memory', 'Semantic Search'],
+      github: 'https://github.com/iberi22/isar_agent_memory',
       color: 'var(--color-accent)'
     },
     {
@@ -39,7 +49,38 @@
       category: 'opensource',
       status: 'production',
       tech: ['Rust', 'TypeScript', 'CRDT', 'P2P Mesh', 'ML-KEM-768 Crypto', 'WebRTC'],
-      github: 'https://github.com/iberi22/edge-mesh',
+      github: 'https://github.com/southwest-ai-labs/edge-mesh',
+      color: 'var(--color-secondary)'
+    },
+    {
+      id: 'gestalt',
+      name: 'Gestalt',
+      version: 'v0.4.0',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Rust', 'SurrealDB', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
+      github: 'https://github.com/southwest-ai-labs/gestalt',
+      color: 'var(--color-accent-light)'
+    },
+    {
+      id: 'gos',
+      name: 'GOS (Gastronomic Open Standard)',
+      version: 'v0.3.0',
+      category: 'opensource',
+      status: 'beta',
+      tech: ['TypeScript', 'JSON Schema', 'Open Standard', 'Astro', 'Offline-First'],
+      github: 'https://github.com/southwest-ai-labs/gastronomic-open-standard-GOS',
+      color: 'var(--color-accent-light)'
+    },
+    {
+      id: 'vulnerability-atlas',
+      name: 'Vulnerability-Atlas',
+      version: 'v0.1.0',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Python', 'Temporal Graph', 'Linux Security', 'Patch Intelligence', 'Code Retrieval'],
+      github: 'https://github.com/iberi22/Vulnerability-Atlas',
+      demoUrl: 'https://iberi22.github.io/Vulnerability-Atlas/',
       color: 'var(--color-secondary)'
     },
     {
@@ -49,18 +90,8 @@
       category: 'opensource',
       status: 'production',
       tech: ['Svelte 5', 'Tailwind CSS 4', 'Design Tokens', 'Bone Warm Theme'],
-      github: 'https://github.com/iberi22/swal-ui',
+      github: 'https://github.com/southwest-ai-labs/swal-ui',
       color: 'var(--color-accent)'
-    },
-    {
-      id: 'gestalt',
-      name: 'Gestalt',
-      version: 'v0.4.0',
-      category: 'opensource',
-      status: 'active',
-      tech: ['Rust', 'SurrealDB', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
-      github: 'https://github.com/iberi22/gestalt',
-      color: 'var(--color-accent-light)'
     },
     {
       id: 'photon-core',
@@ -76,16 +107,6 @@
         { url: 'https://www.microsoft.com/en-us/research/project/project-silica/' },
         { url: 'https://opg.optica.org/optica/fulltext.cfm?uri=optica-8-11-1424' }
       ]
-    },
-    {
-      id: 'gos',
-      name: 'GOS (Gastronomic Open Standard)',
-      version: 'v0.3.0',
-      category: 'opensource',
-      status: 'active',
-      tech: ['Astro', 'JSON Schema', 'Flutter PWA', 'Offline-First', 'Design System'],
-      github: 'https://github.com/iberi22/gastronomic-open-standard-GOS',
-      color: 'var(--color-accent-light)'
     },
     {
       id: 'fize',

@@ -24,89 +24,13 @@
       id: 'xavier2',
       name: 'Xavier',
       version: 'v0.6.0-beta',
-      category: 'opensource',
+      category: 'production',
       status: 'active',
       isFlagship: true,
       tech: ['Rust', 'Docker', 'SQLite-vec', 'pgvector', 'HNSW', 'SurrealDB', 'REST API', 'MCP'],
       github: 'https://github.com/southwest-ai-labs/xavier',
       demoUrl: 'https://xavier.swal.network',
       color: 'var(--color-accent)'
-    },
-    {
-      id: 'isar-agent-memory',
-      name: 'isar_agent_memory',
-      version: 'v0.2.0',
-      category: 'opensource',
-      status: 'active',
-      tech: ['Dart', 'Flutter', 'Isar DB', 'Vector Embeddings', 'Graph Memory', 'Semantic Search'],
-      github: 'https://github.com/iberi22/isar_agent_memory',
-      color: 'var(--color-accent)'
-    },
-    {
-      id: 'edge-mesh',
-      name: 'edge-mesh',
-      version: 'v0.5.0',
-      category: 'opensource',
-      status: 'production',
-      tech: ['Rust', 'TypeScript', 'CRDT', 'P2P Mesh', 'ML-KEM-768 Crypto', 'WebRTC'],
-      github: 'https://github.com/southwest-ai-labs/edge-mesh',
-      color: 'var(--color-secondary)'
-    },
-    {
-      id: 'gestalt',
-      name: 'Gestalt',
-      version: 'v0.4.0',
-      category: 'opensource',
-      status: 'active',
-      tech: ['Rust', 'SurrealDB', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
-      github: 'https://github.com/southwest-ai-labs/gestalt',
-      color: 'var(--color-accent-light)'
-    },
-    {
-      id: 'gos',
-      name: 'GOS (Gastronomic Open Standard)',
-      version: 'v0.3.0',
-      category: 'opensource',
-      status: 'beta',
-      tech: ['TypeScript', 'JSON Schema', 'Open Standard', 'Astro', 'Offline-First'],
-      github: 'https://github.com/southwest-ai-labs/gastronomic-open-standard-GOS',
-      color: 'var(--color-accent-light)'
-    },
-    {
-      id: 'vulnerability-atlas',
-      name: 'Vulnerability-Atlas',
-      version: 'v0.1.0',
-      category: 'opensource',
-      status: 'active',
-      tech: ['Python', 'Temporal Graph', 'Linux Security', 'Patch Intelligence', 'Code Retrieval'],
-      github: 'https://github.com/iberi22/Vulnerability-Atlas',
-      demoUrl: 'https://iberi22.github.io/Vulnerability-Atlas/',
-      color: 'var(--color-secondary)'
-    },
-    {
-      id: 'swal-ui',
-      name: '@swal/ui',
-      version: 'v0.2.0',
-      category: 'opensource',
-      status: 'production',
-      tech: ['Svelte 5', 'Tailwind CSS 4', 'Design Tokens', 'Bone Warm Theme'],
-      github: 'https://github.com/southwest-ai-labs/swal-ui',
-      color: 'var(--color-accent)'
-    },
-    {
-      id: 'photon-core',
-      name: 'Photon-Core',
-      version: 'v1.0.0-poc',
-      category: 'opensource',
-      status: 'active',
-      tech: ['Rust', 'Physics Sim', 'Reed-Solomon ECC', 'Steganography', 'Rayon Parallelism', 'Optical Voxel Math'],
-      github: 'https://github.com/iberi22/photon-core',
-      color: 'var(--color-accent)',
-      researchUrls: [
-        { url: 'https://www.southampton.ac.uk/news/2016/02/5d-data-storage-hundred-billion-years.page' },
-        { url: 'https://www.microsoft.com/en-us/research/project/project-silica/' },
-        { url: 'https://opg.optica.org/optica/fulltext.cfm?uri=optica-8-11-1424' }
-      ]
     },
     {
       id: 'fize',
@@ -152,6 +76,16 @@
       status: 'active',
       tech: ['Rust', 'Agent Orchestration', 'Git/GitHub API', 'Jules Waves', 'Automated QA', 'Shell'],
       isPrivate: true,
+      color: 'var(--color-secondary)'
+    },
+    {
+      id: 'edge-mesh',
+      name: 'edge-mesh',
+      version: 'v0.5.0',
+      category: 'production',
+      status: 'production',
+      tech: ['Rust', 'TypeScript', 'CRDT', 'P2P Mesh', 'ML-KEM-768 Crypto', 'WebRTC'],
+      github: 'https://github.com/southwest-ai-labs/edge-mesh',
       color: 'var(--color-secondary)'
     },
     {
@@ -221,6 +155,72 @@
       status: 'production',
       tech: ['PostgreSQL (Triggers/Functions)', 'Java EE', 'PHP (FPDF)', 'Moodle', 'Linux Debian', 'iReport'],
       color: 'var(--color-secondary)'
+    },
+    {
+      id: 'gestalt',
+      name: 'Gestalt',
+      version: 'v0.4.0',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Rust', 'SurrealDB', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
+      github: 'https://github.com/southwest-ai-labs/gestalt',
+      color: 'var(--color-accent-light)'
+    },
+    {
+      id: 'gos',
+      name: 'GOS (Gastronomic Open Standard)',
+      version: 'v0.3.0',
+      category: 'opensource',
+      status: 'beta',
+      tech: ['TypeScript', 'JSON Schema', 'Open Standard', 'Astro', 'Offline-First'],
+      github: 'https://github.com/southwest-ai-labs/gastronomic-open-standard-GOS',
+      color: 'var(--color-accent-light)'
+    },
+    {
+      id: 'isar-agent-memory',
+      name: 'isar_agent_memory',
+      version: 'v0.2.0',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Dart', 'Flutter', 'Isar DB', 'Vector Embeddings', 'Graph Memory', 'Semantic Search'],
+      github: 'https://github.com/iberi22/isar_agent_memory',
+      color: 'var(--color-accent)'
+    },
+    {
+      id: 'vulnerability-atlas',
+      name: 'Vulnerability-Atlas',
+      version: 'v0.1.0',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Python', 'Temporal Graph', 'Linux Security', 'Patch Intelligence', 'Code Retrieval'],
+      github: 'https://github.com/iberi22/Vulnerability-Atlas',
+      demoUrl: 'https://iberi22.github.io/Vulnerability-Atlas/',
+      color: 'var(--color-secondary)'
+    },
+    {
+      id: 'swal-ui',
+      name: '@swal/ui',
+      version: 'v0.2.0',
+      category: 'opensource',
+      status: 'production',
+      tech: ['Svelte 5', 'Tailwind CSS 4', 'Design Tokens', 'Bone Warm Theme'],
+      github: 'https://github.com/southwest-ai-labs/swal-ui',
+      color: 'var(--color-accent)'
+    },
+    {
+      id: 'photon-core',
+      name: 'Photon-Core',
+      version: 'v1.0.0-poc',
+      category: 'opensource',
+      status: 'active',
+      tech: ['Rust', 'Physics Sim', 'Reed-Solomon ECC', 'Steganography', 'Rayon Parallelism', 'Optical Voxel Math'],
+      github: 'https://github.com/iberi22/photon-core',
+      color: 'var(--color-accent)',
+      researchUrls: [
+        { url: 'https://www.southampton.ac.uk/news/2016/02/5d-data-storage-hundred-billion-years.page' },
+        { url: 'https://www.microsoft.com/en-us/research/project/project-silica/' },
+        { url: 'https://opg.optica.org/optica/fulltext.cfm?uri=optica-8-11-1424' }
+      ]
     }
   ];
 
@@ -266,28 +266,6 @@
 
 <section id="projects" class="relative py-32 px-6">
   <div class="max-w-6xl mx-auto">
-    <!-- SWAL Mission Banner -->
-    <div class="text-center mb-20 max-w-3xl mx-auto">
-      <a
-        href="https://southwest-ai-labs.github.io"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="glass-card p-8 md:p-10 space-y-5 text-center block transition-all duration-300 hover:border-accent/40 hover:-translate-y-1 group cursor-pointer"
-      >
-        <p class="text-text-secondary text-sm leading-relaxed">
-          {t('locale.announcement')}
-        </p>
-        <div class="w-12 h-px bg-accent/30 mx-auto"></div>
-        <p class="text-text-muted text-sm leading-relaxed">
-          {t('locale.mission')}
-        </p>
-        <div class="flex items-center justify-center gap-2 text-accent text-sm font-bold tracking-wider group-hover:underline">
-          <span>{t('locale.accelerate')}</span>
-          <span class="text-xs">↗</span>
-        </div>
-      </a>
-    </div>
-
     <!-- Section Heading -->
     <div class="entry-clip">
       <span class="text-accent text-sm tracking-widest mb-4 block">{t('projects.heading')}</span>
@@ -324,23 +302,45 @@
     <!-- Projects List -->
     <div class="project-list">
       {#each filteredProjects as project, i (project.id)}
-        <!-- Section Delimiter for Open Source -->
-        {#if selectedCategory === 'all' && i === 0 && project.category === 'opensource'}
-          <div class="pt-2 pb-4 flex items-center gap-3">
-            <span class="text-xs font-mono font-bold tracking-widest text-accent uppercase">
-              {t('projects.section.opensource')}
-            </span>
-            <div class="flex-1 h-px bg-accent/20"></div>
-          </div>
-        {/if}
-
-        <!-- Section Delimiter for Labor Experience -->
-        {#if selectedCategory === 'all' && project.category === 'production' && (i === 0 || filteredProjects[i - 1].category !== 'production')}
-          <div class="pt-10 pb-4 flex items-center gap-3">
+        <!-- Section Delimiter for Production -->
+        {#if selectedCategory === 'all' && i === 0 && project.category === 'production'}
+          <div class="pt-2 pb-6 flex items-center gap-3">
             <span class="text-xs font-mono font-bold tracking-widest text-secondary uppercase">
               {t('projects.section.production')}
             </span>
             <div class="flex-1 h-px bg-secondary/30"></div>
+          </div>
+        {/if}
+
+        <!-- Section Delimiter for Side Projects & Open Source (with SWAL Mission Banner) -->
+        {#if (selectedCategory === 'all' || selectedCategory === 'opensource') && project.category === 'opensource' && (i === 0 || filteredProjects[i - 1].category !== 'opensource')}
+          <!-- SWAL Community & Side Projects Mission Banner -->
+          <div class="pt-16 pb-10 text-center max-w-3xl mx-auto">
+            <a
+              href="https://southwest-ai-labs.github.io"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card p-8 md:p-10 space-y-5 text-center block transition-all duration-300 hover:border-accent/40 hover:-translate-y-1 group cursor-pointer"
+            >
+              <p class="text-text-secondary text-sm leading-relaxed">
+                {t('locale.announcement')}
+              </p>
+              <div class="w-12 h-px bg-accent/30 mx-auto"></div>
+              <p class="text-text-muted text-sm leading-relaxed">
+                {t('locale.mission')}
+              </p>
+              <div class="flex items-center justify-center gap-2 text-accent text-sm font-bold tracking-wider group-hover:underline">
+                <span>{t('locale.accelerate')}</span>
+                <span class="text-xs">↗</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="pt-6 pb-6 flex items-center gap-3">
+            <span class="text-xs font-mono font-bold tracking-widest text-accent uppercase">
+              {t('projects.section.opensource')}
+            </span>
+            <div class="flex-1 h-px bg-accent/20"></div>
           </div>
         {/if}
 

@@ -155,11 +155,11 @@
     "filter": {
       "all": "All",
       "production": "Production & Industry (10+ Yrs)",
-      "opensource": "Open Source & Deep Tech"
+      "opensource": "Side Projects & Deep Tech"
     },
     "section": {
-      "opensource": "// 01. Deep Tech Cores & Open Source Ecosystem",
-      "production": "// 02. Production Work & Work Experience (10+ Yrs)"
+      "production": "// 01. Production Work & Work Experience (10+ Yrs)",
+      "opensource": "// 02. Side Projects & Deep Tech Open Source"
     },
     "status": {
       "production": "Production",

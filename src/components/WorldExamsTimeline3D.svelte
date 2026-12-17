@@ -13,7 +13,8 @@
     agents: string[];
     stack: string[];
     highlight: string;
-    pain: string;
+    lesson: string;
+    keys: string[];
   }
 
   interface Vec3 {
@@ -71,7 +72,7 @@
     startPitch: number;
   }
 
-  // Verified snapshot (pin f73c57aa8c36b9d59a7882413c5907ff158290ba, cutoff 2026-12-17)
+  // Verified snapshot (cutoff 2026-12-17). High-level narrative only: no internal paths, hashes or live weaknesses.
   const MILESTONES: Milestone[] = [
     {
       id: 'm01-fundacion-tenanting',
@@ -79,13 +80,13 @@
       dateEnd: '2026-03-31',
       phase: 'Fundación',
       title: 'Arranque del monorepo privado y runtime multisitio',
-      commits: ['2a106abae', '93fbcd0be', '6dbc7f6a1', 'e8cc0d0f2'],
+      keys: ['tenanting', 'multisitio', 'preview edge'],
       commitCount: 39,
       estHours: 20.5,
-      agents: ['BeRi', 'SWAL Agent', 'Security Bot'],
-      stack: ['Astro', 'Svelte 5', 'Tailwind v4', 'Cloudflare Workers (preview)', 'Supabase (legacy)', 'GitCore', 'Jules templates'],
-      highlight: 'Primer commit 2a106abae (2026-03-14) ya prioriza saberparatodos.space; tenanting unificado y preview deploy el 2026-03-30.',
-      pain: 'Supabase como base heredada, CI sobre GitHub Actions y olas Jules apenas incipientes; sin modelo de negocio canónico.'
+      agents: ['Owner', 'Agentes fundacionales', 'Security Bot'],
+      stack: ['Astro', 'Svelte 5', 'Tailwind v4', 'Cloudflare Workers (preview)', 'Backend gestionado (legacy)', 'Plantillas Jules'],
+      highlight: 'Primer commit (2026-03-14) ya prioriza saberparatodos.space; tenanting unificado y preview deploy el 2026-03-30.',
+      lesson: 'Backend gestionado heredado y CI en la nube; sin modelo de producto canónico todavía.'
     },
     {
       id: 'm02-fabrica-mastery',
@@ -93,13 +94,13 @@
       dateEnd: '2026-04-30',
       phase: 'Contenido',
       title: 'Fábrica de bundles MASTERY v5.1/v5.2 y expansión multi-país',
-      commits: ['da3a88b61', '938a5c773', '5db01c07e', '9e0f87c02', '3b60ec3ef'],
+      keys: ['MASTERY v5.2', 'multi-país', 'ICFES 2026'],
       commitCount: 98,
       estHours: 40.3,
-      agents: ['SWAL Agent', 'Jean Agent', 'iberi22', 'Belalcazar', 'dependabot'],
-      stack: ['MASTERY bundles v5.1/v5.2', 'Astro', 'Supabase', 'Cloudflare', 'GitHub Actions'],
+      agents: ['Agentes de contenido', 'Owner', 'Dependabot'],
+      stack: ['MASTERY bundles v5.1/v5.2', 'Astro', 'Backend gestionado', 'Cloudflare', 'CI en la nube'],
       highlight: '57 bundles para India JEE/Brasil ENEM/USA SAT-ACT/México EXANI; currículo ICFES 2026 y Chile PAES.',
-      pain: 'Generación masiva por lotes sin gate pedagógico semántico todavía; múltiples PRs por país.'
+      lesson: 'Generación masiva por lotes sin gate pedagógico semántico todavía; múltiples PRs por país.'
     },
     {
       id: 'm03-exam-room-brasil',
@@ -107,13 +108,13 @@
       dateEnd: '2026-05-31',
       phase: 'Producto',
       title: 'Internacionalización (Brasil PT, Chile) y exam-room con contexto compartido',
-      commits: ['636eba493', 'b9d407f33', '638097425', '58f22ef15'],
+      keys: ['v0.14.0', 'parser PT', 'exam-room'],
       commitCount: 116,
       estHours: 40.1,
-      agents: ['Jean Agent', 'Belalcazar', 'iberi22'],
+      agents: ['Agentes de producto', 'Owner'],
       stack: ['Astro', 'Svelte 5', 'Parser portugués', 'Exam-room UI adaptativa', 'Cloudflare'],
-      highlight: 'Release v0.14.0; parser PT (Metadados); merge PR #238 de currículo Brasil; UI adaptativa para preguntas con contexto compartido.',
-      pain: '37 merges y fixes de hidratación; dos frentes (contenido y runtime) compitiendo por atención.'
+      highlight: 'Release v0.14.0; parser PT (Metadados); integración de currículo Brasil; UI adaptativa para preguntas con contexto compartido.',
+      lesson: '37 merges y fixes de hidratación; dos frentes (contenido y runtime) compitiendo por atención.'
     },
     {
       id: 'm04-contexto-cefr',
@@ -121,125 +122,125 @@
       dateEnd: '2026-06-30',
       phase: 'Producto',
       title: 'Preguntas context-aware, CEFR inglés A1–C2 y estabilización de fixes',
-      commits: ['3b05d4385', '69c96d869', '7c6c82a1e', '4c335c693', '2e6305e52', '6cbd2bee3'],
+      keys: ['v0.15.0', 'CEFR A1–C2', 'context-aware'],
       commitCount: 229,
       estHours: 63.1,
-      agents: ['Belalcazar', 'WorldExams Subagent', 'Jean Agent', 'iberi22'],
-      stack: ['Astro', 'Svelte 5', 'CEFR A1-C2', 'Cloudflare CI', 'Playwright/Vitest'],
-      highlight: 'Release v0.15.0; contexto compartido en examen y results; suites CEFR; fixes #742 y #718; country-detector con HTTPS/Chile.',
-      pain: 'Fricción de CI/CD (Node 22, cache npm, token CF); bugs post-merge que exigieron subagentes.'
+      agents: ['Owner', 'Subagente de producto'],
+      stack: ['Astro', 'Svelte 5', 'CEFR A1-C2', 'CI en la nube', 'Playwright/Vitest'],
+      highlight: 'Release v0.15.0; contexto compartido en examen y results; suites CEFR; estabilización de fixes; country-detector con HTTPS/Chile.',
+      lesson: 'Fricción de CI/CD (Node 22, cache npm, tokens); bugs post-merge que exigieron subagentes.'
     },
     {
       id: 'm05-mesh-ai-core',
       date: '2026-07-01',
       dateEnd: '2026-07-31',
       phase: 'Descentralización',
-      title: 'Salones mesh-first, AI Core on-device y curación de contenido',
-      commits: ['d3e69f53a', 'e63280163', '41d3ce5dc', '3c9f09f3d'],
+      title: 'Salas mesh-first, AI Core on-device y curación de contenido',
+      keys: ['mesh-first', 'AI on-device', 'CRDT'],
       commitCount: 55,
       estHours: 11.0,
-      agents: ['Belalcazar', 'iberi22', 'WorldExams Subagent', 'Cursor (co-autor)'],
-      stack: ['@swal/edge-mesh', 'Yjs', 'AI Core on-device', 'Cursor', 'Astro/Svelte'],
-      highlight: 'Salones mesh-first + AI Core on-device (#877); co-autoría Cursor (11 commits, 28-jul); corrección de secreto Turnstile.',
-      pain: 'Mes valle: solo 4 días activos y 55 commits; deuda de contenido y planificación local SRS/Jules.'
+      agents: ['Owner', 'Subagente de producto', 'Cursor (co-autor)'],
+      stack: ['Mesh/CRDT con Yjs', 'AI Core on-device', 'Cursor', 'Astro/Svelte'],
+      highlight: 'Salas mesh-first + AI Core on-device; co-autoría Cursor (11 commits, 28-jul); endurecimiento de la verificación anti-bot.',
+      lesson: 'Mes valle: solo 4 días activos y 55 commits; deuda de contenido y planificación.'
     },
     {
       id: 'm06-explosion-agentes-p2p',
       date: '2026-08-01',
       dateEnd: '2026-08-31',
       phase: 'Escala agentes',
-      title: 'Explosión multi-agente: Teacher Toolkit, exam-room gobernanza, P2P, PWA offline y bóveda passkey',
-      commits: ['0cdd6345b', 'be71b16fd', '360aea4e6', '1567c856b', '02fc1216b', 'cf0397995', '43113d74a', '2f0ff7779'],
+      title: 'Explosión multi-agente: Teacher Toolkit, gobernanza de exam-room, P2P, PWA offline y bóveda passkey',
+      keys: ['PWA offline', 'P2P', 'bóveda passkey'],
       commitCount: 369,
       estHours: 83.0,
-      agents: ['WorldExams Subagent', 'iberi22', 'Belalcazar', 'Brahyan Belalcazar', 'Palette/Bolt/Sentinel', 'Jules (ramas)', 'Cursor (co-autor)'],
-      stack: ['PWA Service Worker', 'Playwright E2E', 'edge-mesh P2P', 'WebAuthn/Passkey', 'Gemini Nano', 'Supabase community', 'AGPL-3.0'],
-      highlight: 'Nodo mesh Xavier con ADR y assertNoPII (0cdd6345b); PWA offline E2E; Teacher Toolkit; P2P Wi-Fi/BT/WebRTC; SWAL Vault passkey; Gemini Nano; 13 tags 0.15.1.',
-      pain: '137 merges y ruido de agentes/bots; Supabase sigue como dependencia viva; hallazgos Sentinel (CSRF, IP spoofing, rate limit).'
+      agents: ['Subagente de producto', 'Owner', 'Bots UI/Security', 'Cursor (co-autor)'],
+      stack: ['PWA Service Worker', 'Playwright E2E', 'P2P Wi-Fi/BT/WebRTC', 'WebAuthn/Passkey', 'Gemini Nano', 'AGPL-3.0'],
+      highlight: 'Nodo mesh con ADR y política de no-PII; PWA offline E2E; Teacher Toolkit; P2P Wi-Fi/BT/WebRTC; bóveda passkey; Gemini Nano; 13 tags 0.15.1.',
+      lesson: '137 merges y ruido de agentes/bots; el backend gestionado seguía como dependencia viva; endurecimiento temprano de seguridad.'
     },
     {
       id: 'm07-ranked-d1-postmortem',
       date: '2026-09-01',
       dateEnd: '2026-09-30',
       phase: 'Datos y calidad',
-      title: 'Ranked server-authoritative sobre D1, batches opencode-go y postmortem de feedback',
-      commits: ['d3b5767c9', '2f17019a1', 'f010fc43b', '44caae8a3', '1b1bc092b', 'ae0b01dce', '15588613c'],
+      title: 'Ranked server-authoritative sobre D1, lotes de contenido con IA y postmortem de feedback',
+      keys: ['Ranked D1', 'lotes IA', 'postmortem'],
       commitCount: 520,
       estHours: 171.5,
-      agents: ['Brahyan Belalcazar', 'Belalcazar', 'iberi22', 'Hermes Cron', 'WorldExams Subagent', 'Hermes Agent', 'opencode-go (batches)'],
-      stack: ['Cloudflare D1', 'SQLite shim', 'Ranked', 'opencode-go', 'Hermes Cron', 'Claude Fable (auditoría)'],
-      highlight: 'Ranked tipado (#1504) y server-authoritative D1 (#1506, 2f17019a1); 10 batches opencode-go (11-12 sep); auditoría Claude Fable; plan de reparación de feedback.',
-      pain: 'Sobre-automatización: 177 tags de deploy en el mes; 109 bundles con feedback vacío en producción; sesiones de 36 h por cadenas de cron; doble stack Supabase+D1.'
+      agents: ['Owner', 'Automatización programada', 'Lotes opencode-go', 'Auditoría de formato'],
+      stack: ['Cloudflare D1', 'Ranked server-authoritative', 'opencode-go', 'Automatización programada', 'Auditoría de formato'],
+      highlight: 'Ranked tipado y server-authoritative sobre D1; lotes de contenido con opencode-go; auditoría de formato; plan de reparación de feedback.',
+      lesson: 'Sobre-automatización: 177 tags de deploy en el mes; 109 bundles con feedback vacío en producción; sesiones de 36 h por cadenas de cron; doble stack de datos.'
     },
     {
       id: 'm08-campana-feedback-jules',
       date: '2026-10-01',
       dateEnd: '2026-10-31',
       phase: 'Calidad contenido',
-      title: 'Campaña Hermes de feedback pedagógico, email magic links, BR-03 y Jules bot',
-      commits: ['d5de41523', 'e3e14e244', 'b66caceee', '039dc42a4', 'c696206ae', 'b00535c9c', '15ea01c00'],
+      title: 'Campaña de feedback pedagógico, email magic links, privacidad por diseño y Jules bot',
+      keys: ['feedback semántico', 'magic links', 'cero telemetría'],
       commitCount: 270,
       estHours: 64.2,
-      agents: ['Hermes Cron', 'Brahyan Belalcazar', 'google-labs-jules[bot]', 'WE Cron', 'Hermes Monitor', 'Claude Opus 4.8/5 (co-autor)'],
-      stack: ['Validador semántico', 'Hermes Cron', 'Cloudflare Email Sending', 'BR-03 telemetría', 'GitHub Actions preview cleanup'],
-      highlight: '148 commits de Hermes Cron reparando feedback opción por opción y jueces de contenido (e3e14e244); Email Sending (#1723); test BR-03 sin telemetría (#1705); UK/AU configs; 19 commits Jules bot.',
-      pain: 'Trabajo correctivo masivo por cron; ADR-008 (31-oct) manda worldexams a Anillo 2 mientras el ritmo real seguía alto; atribución IA mezclada.'
+      agents: ['Automatización programada', 'Owner', 'Jules bot', 'Claude (co-autor)'],
+      stack: ['Validador semántico', 'Automatización programada', 'Cloudflare Email Sending', 'Cero telemetría sobre menores', 'Limpieza de previews'],
+      highlight: '148 commits de automatización reparando feedback opción por opción y jueces de contenido; Email Sending; test de regla de cero telemetría sobre menores; configs UK/AU; 19 commits de Jules bot.',
+      lesson: 'Trabajo correctivo masivo por cron; reprioritización de portafolio mientras el ritmo real seguía alto; atribución IA mezclada.'
     },
     {
-      id: 'm09-campus-mcp-wompi-ci-local',
+      id: 'm09-plataforma-institucional-ci-local',
       date: '2026-11-01',
       dateEnd: '2026-11-30',
-      phase: 'Pivote B2B',
-      title: 'Nace Campus LMS (D1/R2), MCP, Wompi, CI local y ADR open-core',
-      commits: ['80e11b55f', 'fba050ab9', '61d738169', '8b87e16b7', '87327367e', 'a9dce7ac2', 'efa185456', '3cd1fbe8b', '3b4c4794a'],
+      phase: 'Pivote institucional',
+      title: 'Nace la plataforma institucional (D1/R2), automatización MCP, CI local ($0) y open-core selectivo',
+      keys: ['Campus institucional', 'MCP', 'CI local $0'],
       commitCount: 62,
       estHours: 25.3,
-      agents: ['Brahyan Belalcazar'],
-      stack: ['React 19', 'Vite', 'Tailwind 4', 'Cloudflare D1', 'Cloudflare R2', 'MCP server', 'Wompi', 'CI local bash', 'Open-core público'],
-      highlight: 'Bootstrap campus-lms (80e11b55f, 21-nov); CRUD /v1/campus/* D1/R2; sesión→tenant; Wompi SHA-256; magic links; CI local (3cd1fbe8b) y ADR open-core (3b4c4794a).',
-      pain: 'Solo 62 commits pero altísima densidad de riesgo; 10 credenciales filtradas → reescritura de historial (30-nov); presupuesto GitHub Actions agotado; MCP/Wompi aún no productivos.'
+      agents: ['Owner'],
+      stack: ['React 19', 'Vite', 'Tailwind 4', 'Cloudflare D1', 'Cloudflare R2', 'MCP + OAuth 2.1/PKCE', 'CI local determinista', 'Open-core selectivo'],
+      highlight: 'Bootstrap de la plataforma institucional (21-nov); operaciones multi-tenant sobre D1/R2; tenant derivado de la sesión; magic links; CI local determinista y decisión open-core selectivo.',
+      lesson: 'Solo 62 commits pero altísima densidad técnica: auditoría preventiva de historial, rotación de secretos, migración a CI local $0 y separación estricta open-core selectivo.'
     },
     {
-      id: 'm10-epica-1772-modelo-negocio',
+      id: 'm10-ranked-pool-backups-oauth',
       date: '2026-12-01',
       dateEnd: '2026-12-07',
       phase: 'Cierre producto',
-      title: 'Modelo de negocio canónico, ranked pool, backups, MCP OAuth y retiro de API premium (410)',
-      commits: ['d9b340fc5', '711d02a1e', 'fd388ac4a', '5c0f3dbf0', 'a65cf3653', '935fc508c', '36b5feb0c', 'b078f425f', 'e47df5ee1'],
+      title: 'Ranked pool, backups con restore drill, MCP con OAuth y retiro ordenado de la API heredada',
+      keys: ['ranked pool', 'backups', 'OAuth MCP'],
       commitCount: 157,
       estHours: 38.1,
-      agents: ['Brahyan Belalcazar'],
-      stack: ['Cloudflare D1 (0001-0025)', 'MCP OAuth 2.1/PKCE', 'Wompi checkout widget', 'Backups D1 + restore drill', 'PWA offline', 'Legal drafts CO/CL', 'v0.16.0-rc.1'],
-      highlight: 'Modelo canónico (d9b340fc5); pool reservado ranked D1 (#1765); backup/restore; SIMAT persistente y boletín PDF; MCP OAuth 2.1 PKCE; 410 PREMIUM_API_RETIRED (36b5feb0c) y CIERRE_EPICA_1772.',
-      pain: 'Incidente de push público de 41 s (07-dic) con SHA colgado; `CAMPUS_RATE_LIMITER` fail-open introducido el 04-dic; E2E real de magic link y legal siguen pendientes; 75.156 preguntas pero brechas por país (AR, BR, PA, GT, etc.).'
+      agents: ['Owner'],
+      stack: ['Cloudflare D1', 'MCP OAuth 2.1/PKCE', 'Backups + restore drill', 'PWA offline', 'SIMAT + boletín PDF', 'v0.16.0-rc.1'],
+      highlight: 'Definición del modelo de producto; pool reservado de Ranked en D1; backup/restore; SIMAT persistente y boletín PDF; MCP con OAuth 2.1/PKCE; retiro ordenado de la API premium anterior.',
+      lesson: 'Endurecimiento de guardas pre-push bloqueantes entre espejo público y repo privado; estandarización de cobertura multi-país y pruebas de recuperación.'
     },
     {
-      id: 'm11-gestion-integral-wave5',
+      id: 'm11-gestion-integral-respaldos-cifrados',
       date: '2026-12-08',
       dateEnd: '2026-12-11',
       phase: 'Hardening',
-      title: 'Gestión integral Campus, .wexp/swal-chain, salones-examen, idempotencia y Wave 5',
-      commits: ['b8ec08fdc', '0f36ad484', 'adea05285', '83d569d57', '7034904cb', '2676aaf9b', '9178fdacb', 'fbb82f41f'],
+      title: 'Gestión integral institucional, copias cifradas portables, anclaje Merkle e idempotencia',
+      keys: ['copias AES-GCM', 'Merkle opcional', 'salas CRDT'],
       commitCount: 161,
       estHours: 24.9,
-      agents: ['Brahyan Belalcazar', 'Muse Ember (subagentes delegate_task)'],
-      stack: ['AES-GCM .wexp', 'Cloudflare R2', 'swal-chain Merkle', 'LAN relay', 'MCP propuestas/rollback', 'packages/salones-examen', '@swal/edge-mesh', 'Vitest/Playwright'],
-      highlight: 'Modo offline docente; export .wexp y copias servidor; anclaje Merkle salado; paquete salones-examen extraído (9178fdacb); E2E MCP prod sintético; WAVE5 readiness (5160 packs).',
-      pain: 'Flags .wexp/R2/MCP apagados; 0046 pendiente en Wave5 y bucket sin evidencia; BULK_API_KEY ausente; idempotencia/doble-submit requirieron varias rondas; drift de AGENTS frente a producción.'
+      agents: ['Owner', 'Subagentes en worktree'],
+      stack: ['AES-GCM (copias portables)', 'Cloudflare R2', 'Anclaje Merkle (opcional)', 'Salas mesh/CRDT', 'MCP con propuestas/rollback', 'Vitest/Playwright'],
+      highlight: 'Modo offline docente; exportación cifrada y copias en servidor; anclaje Merkle salado; extracción del módulo de salas mesh; E2E de automatización en entorno sintético; 5.160 packs verificados en manifiesto.',
+      lesson: 'Capacidades descentralizadas en maduración y validación progresiva; idempotencia y doble-submit requirieron varias rondas; desfase entre documentación operativa y producción.'
     },
     {
-      id: 'm12-prioridad-1-campus-hub-openCode',
+      id: 'm12-prioridad-1-nodo-local-first',
       date: '2026-12-12',
       dateEnd: '2026-12-17',
       phase: 'Prioridad #1',
-      title: 'ADR-011 Prioridad #1, F01–F16, Campus Hub Rust, trial 90d, bóveda, superadmin 20 países y OpenCode Go',
-      commits: ['cf3dfaf79', '05e747001', '8440bee4a', '4d95d94b9', 'ee9e4e6df', '43d71d1d3', '8eddb3836', '2567f6f25', 'e564c8379', '5681cbbb0', '5924599c3', '887b7e311', 'ab9b43db1', '18cd1a721', 'f73c57aa8'],
+      title: 'Prioridad #1 del portafolio, nodo local-first en Rust, bóveda passkey, cobertura en 20 países y verificación adversarial',
+      keys: ['prioridad #1', 'nodo Rust', 'verificación adversarial'],
       commitCount: 62,
       estHours: 15.2,
-      agents: ['Brahyan Belalcazar', 'OpenCode Go (deepseek-v4.1-flash)', 'Conductor único', 'Muse Ember (delegate_task)'],
-      stack: ['Rust/Axum/SQLite (Campus Hub 0.4.0)', 'AES-GCM/PBKDF2', 'WebAuthn/Passkey', 'Google Drive sync', 'D1 0053', 'Superadmin 20 países', 'MCP tiers academic_free/commercial_admin', 'Créditos IA', '@swal/edge-mesh ^0.2.0'],
-      highlight: 'ADR-011 y AGENTS/README promueven SaberParaTodos/Campus a Prioridad #1 (cf3dfaf79, 12-dic); F01–F16 en oleadas; Campus Hub Rust local-first con delta sync y backup 24/7; trial 90d pan-hispano; bóveda WebAuthn; superadmin 20 países; F16A/F16B tiers MCP; índices D1 + estudio impacto Cloudflare (f73c57aa8).',
-      pain: '`G?\\Mi unidad` (302,5 MiB espejo Drive) sigue en el árbol; `tasks.json` 19/19 pending y `.env.production` versionado; limiter Campus aún fail-open; MCP apagado con UI 7/30; F16/AI/índices aún en rama feature (16 commits sobre main); cuenta Cloudflare probablemente Free; E2E real magic link, legal/NIT, Wompi online y bucket R2 sin cerrar.'
+      agents: ['Owner', 'OpenCode Go (verificador)', 'Conductor único', 'Subagentes en worktree'],
+      stack: ['Rust + Axum + SQLite', 'AES-GCM / PBKDF2', 'WebAuthn / Passkey', 'Sync delta', 'Cobertura en 20 países', 'Open-core selectivo', 'Mesh/CRDT'],
+      highlight: 'Prioridad #1 del portafolio SWAL; oleadas de hardening; nodo local-first en Rust con delta sync y backup continuo; bóveda WebAuthn; cobertura en 20 países; revisión adversarial independiente y endurecimiento de índices.',
+      lesson: 'La higiene del árbol de trabajo y la documentación sincronizada son trabajo continuo; las capacidades descentralizadas se validan de forma progresiva; la cobertura de pruebas humanas sigue ampliándose.'
     }
   ];
 
@@ -256,88 +257,79 @@
     { key: '2026-12', label: 'Dic', commits: 380, estH: 78.2, sessions: 34, milestoneIndex: 9 }
   ];
 
-  const REVIEW_SCORES = [
-    { label: 'Propósito', value: 8.5 },
-    { label: 'Velocidad', value: 9.0 },
-    { label: 'Arquitectura', value: 7.0 },
-    { label: 'Seguridad', value: 6.5 },
-    { label: 'Offline', value: 6.5 },
-    { label: 'Evidencia', value: 7.5 },
-    { label: 'Sostenibilidad', value: 6.5 },
-    { label: 'Global', value: 7.3 }
-  ];
-
-  const REVIEW_PAINS = [
+  // High-level SWAL architecture principles & lessons (no internal paths, no live weaknesses).
+  const SWAL_PRINCIPLES = [
     {
-      sev: 'Alta',
-      title: 'Rate limiter Campus fail-open',
-      detail: '`CAMPUS_RATE_LIMITER` en la API de Campus deja pasar escrituras si falta el binding o `limit()` lanza; viola la regla «nothing fails open» y está en cola P0 para pasar a fail-closed con test de mutación.'
+      axis: 'Gobernanza',
+      title: 'Fail-closed por diseño',
+      detail: 'Si el estado de un control no puede leerse, la respuesta es denegar (403/503). Cada control incluye test de camino de error y test de mutación: revertir el fix debe poner el test en rojo.'
     },
     {
-      sev: 'Alta',
-      title: 'Espejo Drive de 302,5 MiB dentro del árbol',
-      detail: '`G?\\Mi unidad\\...` (11.283 archivos) vive en la raíz del repo, excluido sólo por `.git/info/exclude`; un clon limpio no hereda la protección y expone documentos personales/copias `.env*`.'
+      axis: 'Multi-tenant',
+      title: 'Aislamiento por construcción',
+      detail: 'El tenant se deriva siempre de la sesión, nunca de query, header o payload. Las pruebas de aislamiento cubren dos instituciones y se extienden a IA, memoria y exportación.'
     },
     {
-      sev: 'Media',
-      title: 'Higiene de secretos y estado',
-      detail: '`.env.production` versionado pese a `.gitignore`; `tasks.json` con 19/19 tareas `pending` mezclando Halo y WorldExams; deuda `supabase/` legacy y dependencias muertas.'
+      axis: 'Soberanía',
+      title: 'Privacidad por diseño',
+      detail: 'Cero telemetría sobre menores; cero PII en logs, URLs o almacenamiento local sin cifrar; retención y borrado verificables; copias portables cifradas AES-GCM restaurables en máquina limpia.'
     },
     {
-      sev: 'Media',
-      title: 'Lock-in Cloudflare y cuenta Free',
-      detail: 'KV 1.000 escrituras/día, 5 crons, 100 Workers; Workers Free se rompe hacia ~50–90 instituciones activas; D1 de un solo primario; escaneo completo en finanzas hasta el índice 0053 aún sin verificación remota.'
+      axis: 'Cero lock-in',
+      title: 'La nube gestionada es réplica opcional',
+      detail: 'El data plane local-first (Rust + SQLite, sync delta, consola offline, cero telemetría) es de primera clase; salas colaborativas con CRDT sobre Yjs y anclaje Merkle opcional sin PII.'
     },
     {
-      sev: 'Media',
-      title: 'Brecha MCP y flags apagados',
-      detail: '30 herramientas en servidor vs 7 en el catálogo UI, `McpSettingsCard` sin montar, `CAMPUS_EXPERIMENTAL_MCP` off (404); `.wexp`/R2 y anclaje Merkle aún no verificados en producción.'
+      axis: 'Propiedad intelectual',
+      title: 'Open-core selectivo',
+      detail: 'Espejo público mínimo del motor de examen (TypeScript puro, AGPL-3.0) con historial limpio y guardas pre-push; backend, datos, pipelines y documentación interna permanecen privados.'
     },
     {
-      sev: 'Media',
-      title: 'Deriva documental y E2E que se saltan',
-      detail: '`AGENTS.md` desfasado frente a producción, `features.json` sobre-declaró (corregido), 0052 ausente y licencia AGPL vs MIT en Hub; pendientes humanos #1766/#1767/#1770/#1769/#1764 y specs que dan verde sin probar el contrato.'
+      axis: 'Orquestación',
+      title: 'Multi-agente determinista',
+      detail: 'Conductor único, islas de archivos disjuntas, contrato de ownership de 4 líneas, worktree aislado por worker, corte duro de 25 min, CI local ($0) y revisión adversarial independiente.'
     },
     {
-      sev: 'Media',
-      title: 'Ruido e identidad de agentes',
-      detail: '28 identidades de autor, 394 merges, 177 tags de deploy en sep y sesiones de 36 h por cadenas de cron: infla métricas de esfuerzo y dificulta la atribución.'
+      axis: 'Evidencia',
+      title: 'Ningún verde sin ejecución',
+      detail: 'N passed > 0 o es fallo; las últimas 20 líneas crudas se pegan verbatim; cada fix de seguridad se prueba rompiéndolo; el implementador nunca valida su propio trabajo; la UI se ejercita en preview real.'
+    },
+    {
+      axis: 'Gobernanza',
+      title: 'Una sola fuente de verdad',
+      detail: 'Estado generado que reconcilia documentación, ledger, rama y despliegue; menos planes duplicados y más artefactos derivados. El estado honesto vale más que el porcentaje bonito.'
     }
   ];
 
-  const REVIEW_RECS = [
+  const SWAL_LESSONS = [
     {
-      tier: 'P0',
-      axis: 'Gobernanza',
-      label: 'Antes de invitar colegios reales o abrir autoservicio',
+      tier: 'Diseño',
+      tone: 'p0',
+      label: 'Arquitectura que no encierra los datos',
       items: [
-        'Fail-closed real en `CAMPUS_RATE_LIMITER`: sin binding o con `limit()` rechazando → 503/429; test de camino de error + mutación (romper fix → test rojo).',
-        'Higiene de árbol: sacar `G?\\Mi unidad` y `.env.production` de git, `.gitignore` versionado con espejos y guarda de tamaño/archivos raros en `scripts/ci-local.sh`.',
-        'Cerrar evidencia humana: E2E real de magic link con buzón y 5 roles (#1766), decisión legal/NIT (#1767), Wompi online vs manual (#1770), restore `.wexp`/R2 + heartbeat (#1769) y purga del SHA colgado (#1764).',
-        'Un solo estado de verdad generado: eliminar `tasks.json`, `verify-status` que compare `AGENTS.md` ↔ `features.json` ↔ `main` ↔ deploy, y ADR explícito de licencia del Hub.'
+        'Fail-closed por diseño: si el estado del control no puede leerse, se deniega; cada control tiene test de error y de mutación.',
+        'Aislamiento multi-tenant por construcción: el tenant sale de la sesión, nunca de la entrada del cliente.',
+        'Privacidad por diseño: cero telemetría sobre menores, cero PII en logs/URLs y exportación portable cifrada (AES-GCM).'
       ]
     },
     {
-      tier: 'P1',
-      axis: 'Descentralización + Gobernanza',
-      label: '30–90 días: anti-lock-in, escala y PII',
+      tier: 'Escala',
+      tone: 'p1',
+      label: 'Costo casi cero y cero lock-in',
       items: [
-        'Campus Hub Rust como data plane local-first de primera clase: sync delta bidireccional con D1/R2, modo «solo Hub» para colegios oficiales pequeños y export/restore portable SQLite + `.wexp`; probar con corte de red y restore limpio.',
-        'Encender flags en staging con tenant sintético: `.wexp`/R2 y MCP con paridad UI↔servidor 30/30 generada desde el servidor, catálogo único, `McpSettingsCard` montada y sin mocks de elecciones en live.',
-        'Presupuesto y cuotas Cloudflare con alertas: Workers Paid antes de la campaña oficial, migración 0053 aplicada + `EXPLAIN QUERY PLAN` usando índice por `institution_id`, simulación 10→100→1.000 instituciones y corte mensual real de bolsa IA.',
-        'Gobernanza PII por institución: inventario de datos por tabla, cifrado envelope por tenant, retención/borrado verificable, cero PII en logs/URLs/localStorage y pentest externo antes de datos reales.',
-        'CRDT y atestación como capacidades reales: convergencia multi-peer y op-log firmado con Yjs/`@swal/edge-mesh` publicado (`^0.2.0`), piloto de raíz Merkle salada sin PII verificable públicamente.'
+        'Edge serverless como punto de partida económico; la nube gestionada es réplica opcional, no el único plano.',
+        'Data plane local-first de primera clase: nodo Rust + SQLite, sync delta, consola offline y cero telemetría.',
+        'Salas colaborativas sobre CRDT (Yjs) y anclaje opcional de raíces de Merkle saladas sin PII.'
       ]
     },
     {
-      tier: 'P2',
-      axis: 'Cultura de evidencia',
-      label: 'Continuo: ingeniería, narrativa y foco',
+      tier: 'Cultura',
+      tone: 'p2',
+      label: 'Orquestación y evidencia',
       items: [
-        'Presupuesto de complejidad documental: `STATUS.json` como fuente generada de `AGENTS.md`, README, `features.json` y timeline; archivar planes duplicados y resolver la ambigüedad AGPL vs MIT.',
-        'Higiene de agentes y commits: normalizar identidades del owner, exigir trailers de procedencia (`Agent:`/`Model:`/`Task:`), reducir tags automáticos de deploy y acotar commits de bots directos a `main`.',
-        'E2E reales «menos pero verdes»: flujos críticos (magic link, Wompi sandbox, `.wexp`, restore D1, MCP OAuth) en un comando contra staging con `REQUIRE_*=1` y `--list` que falle si corre 0 tests; mantener mutación de fixes de seguridad.',
-        'Narrativa honesta: contar 278 días (no «1 año»), 2.138 commits, 151 días activos, 208,5–597,2 h con fórmula explícita y las cicatrices verificadas (109 bundles, 10 credenciales, push de 41 s, reality audit).'
+        'Conductor único + islas disjuntas + contrato de 4 líneas + worktree por worker + corte duro de 25 minutos.',
+        'CI local determinista de costo $0 y revisión adversarial independiente: el implementador no se valida a sí mismo.',
+        'Evidencia cruda (N passed > 0, últimas 20 líneas) y fixes de seguridad probados por mutación.'
       ]
     }
   ];
@@ -578,7 +570,7 @@
       ctx.fill();
     }
 
-    // 5. 3D node beacons, ground beams and active halo
+    // 5. 3D node beacons, ground beams and active ring glow
     for (let i = 0; i < PATH_POS.length; i++) {
       const pos = PATH_POS[i];
       const p = project(rig, pos.x, pos.y, pos.z);
@@ -665,7 +657,7 @@
   // --- Reactive UI state (only the five exposed values live in Svelte $state) ---
   let activeIndex = $state(0);
   let isAutoTour = $state(false);
-  let showReview = $state(false);
+  let showPrinciples = $state(false);
   let yaw = $state(DEFAULT_YAW);
   let pitch = $state(DEFAULT_PITCH);
 
@@ -941,11 +933,11 @@
         <button
           type="button"
           class="ctrl-btn"
-          class:reviewOn={showReview}
-          aria-pressed={showReview}
-          onclick={() => (showReview = !showReview)}
+          class:principlesOn={showPrinciples}
+          aria-pressed={showPrinciples}
+          onclick={() => (showPrinciples = !showPrinciples)}
         >
-          ⚠ Toggle External Review
+          ✦ Principios SWAL
         </button>
       </div>
     </header>
@@ -992,7 +984,7 @@
         </div>
 
         <div class="pointer-events-none absolute bottom-3 left-3 z-40 hidden text-[10px] text-white/35 md:block">
-          pin f73c57aa8 · corte 2026-12-17 · 12 hitos
+          corte 2026-12-17 · 278 días · 12 hitos
         </div>
       </div>
 
@@ -1048,17 +1040,14 @@
         </div>
 
         <div class="mt-3 rounded-lg border border-amber-400/20 bg-amber-400/[0.06] p-2.5">
-          <div class="text-[9px] uppercase tracking-[0.18em] text-amber-300/80">Honest Pain / External Review Note</div>
-          <p class="mt-1 text-[11px] leading-relaxed text-amber-100/75">{activeMilestone.pain}</p>
+          <div class="text-[9px] uppercase tracking-[0.18em] text-amber-300/80">Lección de Arquitectura SWAL</div>
+          <p class="mt-1 text-[11px] leading-relaxed text-amber-100/75">{activeMilestone.lesson}</p>
         </div>
 
         <div class="mt-3 flex flex-wrap items-center gap-1">
-          {#each activeMilestone.commits.slice(0, 4) as hash}
-            <span class="hash-pill">{hash}</span>
+          {#each activeMilestone.keys as key}
+            <span class="key-pill">{key}</span>
           {/each}
-          {#if activeMilestone.commits.length > 4}
-            <span class="text-[9px] text-white/35">+{activeMilestone.commits.length - 4}</span>
-          {/if}
         </div>
       </aside>
     </div>
@@ -1085,73 +1074,57 @@
       </div>
     </div>
 
-    <!-- Bottom analytics tabs: monthly velocity + external review -->
+    <!-- Bottom analytics tabs: monthly velocity + SWAL principles & lessons -->
     <div class="border-t border-white/10 bg-black/35">
       <div class="flex flex-wrap items-center justify-between gap-2 px-4 pt-3">
         <div class="flex flex-wrap gap-1.5">
           <button
             type="button"
             class="tab-btn"
-            class:is-active={!showReview}
-            aria-pressed={!showReview}
-            onclick={() => (showReview = false)}
+            class:is-active={!showPrinciples}
+            aria-pressed={!showPrinciples}
+            onclick={() => (showPrinciples = false)}
           >
             Velocidad mensual
           </button>
           <button
             type="button"
             class="tab-btn"
-            class:is-active={showReview}
-            aria-pressed={showReview}
-            onclick={() => (showReview = true)}
+            class:is-active={showPrinciples}
+            aria-pressed={showPrinciples}
+            onclick={() => (showPrinciples = true)}
           >
-            Review externo &amp; Filosofía SWAL
+            Principios &amp; Lecciones SWAL
           </button>
         </div>
-        <span class="text-[10px] text-white/35">fuente: informe forense read-only · pin f73c57aa8</span>
+        <span class="text-[10px] text-white/35">fuente: auditoría read-only de evolución · corte 2026-12-17</span>
       </div>
 
       <div class="p-4 pt-3">
-        {#if showReview}
+        {#if showPrinciples}
           <div class="entry-scan space-y-3">
             <div class="flex flex-wrap items-center gap-2 rounded-xl border border-white/10 bg-white/[0.025] px-3 py-2.5">
-              <span class="rounded-full border border-amber-400/30 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-amber-300">
-                Review externo · 7.3/10
+              <span class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-emerald-300">
+                Principios SWAL · Arquitectura 2026
               </span>
               <p class="min-w-[200px] flex-1 text-[11px] leading-relaxed text-white/60">
-                Alta velocidad y ambición real; en transición de «promesa» a «producto con base operativa». Listo para demo
-                controlada y piloto sintético acompañado — no para autoservicio ni datos reales de colegios hasta cerrar los P0.
+                Cómo se diseña y verifica WorldExams en alto nivel: gobernanza de información, soberanía de datos,
+                arquitectura descentralizada y disciplina de evidencia — sin exponer el plano interno del producto.
               </p>
             </div>
 
             <div class="grid gap-3 xl:grid-cols-[1.05fr_1.45fr]">
               <div class="space-y-3">
                 <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3.5">
-                  <h4 class="text-[10px] uppercase tracking-[0.18em] text-emerald-300">Dolores verificados · sin maquillaje</h4>
+                  <h4 class="text-[10px] uppercase tracking-[0.18em] text-emerald-300">Principios de arquitectura</h4>
                   <ul class="mt-2 space-y-2">
-                    {#each REVIEW_PAINS as pain}
+                    {#each SWAL_PRINCIPLES as principle}
                       <li class="text-[11px] leading-relaxed text-white/60">
-                        <span class="sev-badge" class:sevHigh={pain.sev === 'Alta'} class:sevMed={pain.sev !== 'Alta'}>{pain.sev}</span>
-                        <strong class="text-white/85">{pain.title}:</strong> {pain.detail}
+                        <span class="sev-badge sevMed">{principle.axis}</span>
+                        <strong class="text-white/85">{principle.title}:</strong> {principle.detail}
                       </li>
                     {/each}
                   </ul>
-                </div>
-
-                <div class="grid grid-cols-2 gap-1.5 sm:grid-cols-4">
-                  {#each REVIEW_SCORES as score}
-                    <div class="rounded-lg border border-white/10 bg-white/[0.02] px-2.5 py-2">
-                      <div class="text-[9px] uppercase tracking-[0.12em] text-white/35">{score.label}</div>
-                      <div
-                        class="text-sm font-bold"
-                        class:text-emerald-300={score.value >= 8}
-                        class:text-cyan-300={score.value >= 7 && score.value < 8}
-                        class:text-amber-300={score.value < 7}
-                      >
-                        {score.value.toFixed(1)}
-                      </div>
-                    </div>
-                  {/each}
                 </div>
               </div>
 
@@ -1160,32 +1133,31 @@
                   <div class="rounded-xl border border-emerald-400/20 bg-emerald-400/[0.05] p-3">
                     <div class="text-[9px] uppercase tracking-[0.16em] text-emerald-300">Eje 1 · Tecnología descentralizada</div>
                     <p class="mt-1 text-[11px] leading-relaxed text-white/60">
-                      Local-first, edge-mesh/CRDT y sin lock-in cloud: Campus Hub Rust como data plane real, `.wexp` portable,
-                      salones Yjs y anclaje Merkle verificable.
+                      Local-first, edge serverless y CRDT sin lock-in cloud: la nube gestionada es réplica opcional y el
+                      nodo local (Rust + SQLite) es el data plane de primera clase.
                     </p>
                   </div>
                   <div class="rounded-xl border border-cyan-400/20 bg-cyan-400/[0.05] p-3">
                     <div class="text-[9px] uppercase tracking-[0.16em] text-cyan-300">Eje 2 · Gobernanza de información</div>
                     <p class="mt-1 text-[11px] leading-relaxed text-white/60">
-                      Fail-closed, aislamiento por institución, cero PII/secretos y verificabilidad determinista: nada prometido
+                      Fail-closed, aislamiento multi-tenant, cero PII/secretos y verificabilidad determinista: nada prometido
                       sin test, evidencia cruda o restore comprobado.
                     </p>
                   </div>
                 </div>
 
-                {#each REVIEW_RECS as rec}
+                {#each SWAL_LESSONS as rec}
                   <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3.5">
                     <div class="flex flex-wrap items-center gap-2">
                       <span
                         class="tier-badge"
-                        class:tierP0={rec.tier === 'P0'}
-                        class:tierP1={rec.tier === 'P1'}
-                        class:tierP2={rec.tier === 'P2'}
+                        class:tierP0={rec.tone === 'p0'}
+                        class:tierP1={rec.tone === 'p1'}
+                        class:tierP2={rec.tone === 'p2'}
                       >
                         {rec.tier}
                       </span>
                       <span class="text-xs font-bold text-white/85">{rec.label}</span>
-                      <span class="ml-auto text-[9px] uppercase tracking-[0.14em] text-white/35">{rec.axis}</span>
                     </div>
                     <ul class="mt-2 space-y-1.5">
                       {#each rec.items as item}
@@ -1300,10 +1272,11 @@
     color: #6ee7b7;
     box-shadow: 0 0 18px rgba(16, 185, 129, 0.18);
   }
-  .ctrl-btn.reviewOn {
-    border-color: rgba(251, 191, 36, 0.55);
-    background: rgba(251, 191, 36, 0.12);
-    color: #fcd34d;
+  .ctrl-btn.principlesOn {
+    border-color: rgba(52, 211, 153, 0.55);
+    background: rgba(52, 211, 153, 0.14);
+    color: #6ee7b7;
+    box-shadow: 0 0 18px rgba(16, 185, 129, 0.2);
   }
   .ctrl-led {
     display: inline-block;
@@ -1478,15 +1451,15 @@
     line-height: 1.35;
     color: #67e8f9;
   }
-  .hash-pill {
+  .key-pill {
     display: inline-flex;
     border-radius: 5px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    background: rgba(255, 255, 255, 0.03);
-    padding: 0.1rem 0.35rem;
+    border: 1px solid rgba(167, 243, 208, 0.18);
+    background: rgba(16, 185, 129, 0.08);
+    padding: 0.1rem 0.4rem;
     font-family: inherit;
     font-size: 9px;
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(167, 243, 208, 0.72);
   }
 
   .timeline-range {

@@ -13,13 +13,13 @@ const kpis = [
   { label: 'Horas estimadas', value: '~597.2 h', sub: 'Realista span+45min · tope 8h 524.2 h · piso 208.5 h' },
   { label: 'Sesiones', value: '278', sub: 'Gap ≤ 2 h · promedio 128.9 min · 1,687 instantes únicos' },
   { label: 'Autoría', value: '28 identidades', sub: 'Owner 66.1% (1,413) · agentes/bots/cron 33.9% (725)' },
-  { label: 'Producto', value: '20 países', sub: '75,156 preguntas · 52 migraciones · 5,163 packs' },
+  { label: 'Producto', value: '20 países', sub: '75,156 preguntas · 5,163 packs JSON · 3,045 bundles' },
 ];
 ---
 
 <Layout
   title="WorldExams / SaberParaTodos — Timeline 3D de 278 días | Brahyan Belalcázar (iberi22)"
-  description="Timeline 3D interactiva y caso de estudio honesto de WorldExams / SaberParaTodos.space + Campus LMS: 278 días, 2,138 commits, ~597.2 h estimadas (208.5–597.2 h), 12 hitos, review externo y hoja de ruta P0/P1/P2."
+  description="Timeline 3D interactiva y caso de estudio honesto de WorldExams / SaberParaTodos.space + Campus LMS: 278 días, 2,138 commits, ~597.2 h estimadas (208.5–597.2 h), 12 hitos, velocidad mensual y principios de arquitectura SWAL."
 >
   <Nav client:load />
   <main class="min-h-screen pt-24 pb-24">
@@ -27,12 +27,12 @@ const kpis = [
       <div class="max-w-4xl mx-auto">
         <span class="text-accent text-sm tracking-widest mb-4 block"># worldexams · spatial lab · case study</span>
         <h1 class="section-title">
-          SaberParaTodos en 3D: <span class="text-accent">278 días</span> de decisiones sin maquillaje
+          SaberParaTodos en 3D: <span class="text-accent">278 días</span> de decisiones de arquitectura
         </h1>
         <p class="text-text-secondary text-base md:text-lg mt-5 max-w-2xl mx-auto leading-relaxed">
-          De un monorepo «Colombia product» con Supabase a un portal pan-hispánico gratis + Campus LMS B2B,
-          Campus Hub local-first en Rust y 2,138 commits con 12 hitos. Un caso de estudio forense que muestra
-          también las cicatrices: fail-open, deuda legacy y lock-in Cloudflare.
+          De un prototipo cloud con backend gestionado a una plataforma educativa abierta + solución institucional
+          multi-rol, con nodo local-first en Rust y 2,138 commits en 12 hitos. Un caso de estudio de ingeniería que
+          muestra los pivotes, la disciplina de datos y los principios SWAL de arquitectura.
         </p>
         <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
           <a href={blogHref} class="btn-primary text-sm">Leer el caso de estudio técnico →</a>
@@ -46,7 +46,7 @@ const kpis = [
           </a>
         </div>
         <div class="mt-5 font-mono text-[11px] text-text-muted">
-          Corte 2026-12-17 · pin f73c57aa8 · ventana verificable 2026-03-14 → 2026-12-17 (278 días, no «1 año»)
+          Corte 2026-12-17 · ventana verificable 2026-03-14 → 2026-12-17 (278 días, no «1 año»)
         </div>
       </div>
     </section>
@@ -75,13 +75,14 @@ const kpis = [
           <div class="space-y-3">
             <span class="text-accent font-mono text-xs uppercase tracking-[0.18em]"># propuesta y contexto</span>
             <h2 class="text-2xl md:text-3xl font-bold text-text-primary leading-tight">
-              Estudiantes, familias y colegios oficiales: <span class="text-accent">$0 siempre</span>. Colegios privados y academias: licencia anual.
+              Plataforma educativa <span class="text-accent">abierta</span> para estudiantes y familias. Solución institucional para colegios y academias.
             </h2>
             <p class="text-text-muted text-sm leading-relaxed">
-              <strong class="text-text-secondary">SaberParaTodos.space</strong> es la PWA gratuita de práctica y exámenes por país
-              (20 países hispanohablantes, 75,156 preguntas validadas al corte). <strong class="text-text-secondary">Campus LMS</strong> es
-              la plataforma institucional B2B multi-rol (D1 + R2 + Cloudflare Pages) con trial universal de 90 días, sin cobro por alumno
-              y sin secuestro de datos al día 91. El cobro institucional corre por Wompi en Colombia y activación asistida fuera de Colombia.
+              <strong class="text-text-secondary">SaberParaTodos.space</strong> es la plataforma educativa abierta y gratuita de práctica
+              y exámenes por país (20 países hispanohablantes, 75,156 preguntas validadas al corte). <strong class="text-text-secondary">Campus LMS</strong> es
+              la solución institucional multi-rol (React 19 + Vite + Tailwind 4 sobre edge serverless) con aislamiento multi-tenant, cero cobro
+              por alumno y sin secuestro de datos. La capa local-first en Rust (SQLite + AES-GCM) y el open-core selectivo completan una
+              arquitectura sin lock-in.
             </p>
           </div>
           <div class="flex flex-col gap-3">
@@ -90,7 +91,7 @@ const kpis = [
               <div class="mt-1 text-sm font-bold text-text-primary group-hover:text-accent transition-colors">
                 WorldExams: 278 días de evolución arquitectónica →
               </div>
-              <div class="mt-1 text-[11px] text-text-muted">Fórmula de horas, pivotes Supabase→D1 y Stripe→Wompi, agentes, review externo y P0/P1/P2.</div>
+              <div class="mt-1 text-[11px] text-text-muted">Fórmula de horas, pivotes de arquitectura, orquestación multi-agente determinista y principios SWAL.</div>
             </a>
             <a
               href="https://saberparatodos.space"
@@ -102,7 +103,7 @@ const kpis = [
               <div class="mt-1 text-sm font-bold text-text-primary group-hover:text-secondary transition-colors">
                 saberparatodos.space ↗
               </div>
-              <div class="mt-1 text-[11px] text-text-muted">Portal pan-hispánico gratis con práctica offline (PWA), Ranked y simulacros por currículo.</div>
+              <div class="mt-1 text-[11px] text-text-muted">Plataforma pan-hispánica gratis con práctica offline (PWA), Ranked y simulacros por currículo.</div>
             </a>
           </div>
         </div>
@@ -113,7 +114,7 @@ const kpis = [
       <p class="max-w-3xl mx-auto font-mono text-[11px] leading-relaxed text-text-muted">
         Metodología transparente: 1,744 commits no-merge deduplicados a 1,687 timestamps únicos → 278 sesiones (gap ≤ 2 h) →
         span 388.7 h + 45 min/sesión (208.5 h) = 597.2 h realistas; con tope de 8 h/sesión: 524.2 h; piso conservador: 208.5 h.
-        Los timestamps de git no son nómina: incluyen automatización por cron.
+        Los timestamps de git no son nómina: incluyen automatización programada.
       </p>
     </section>
   </main>

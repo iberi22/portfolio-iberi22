@@ -1,5 +1,6 @@
 <script lang="ts">
   import { t, tArray } from '../i18n/index';
+  import { baseUrl } from '../lib/baseUrl';
 
   let selectedCategory = $state<'all' | 'production' | 'opensource'>('all');
   let expandedProject = $state<string | null>('xavier2');
@@ -391,6 +392,17 @@
                       onclick={(e) => e.stopPropagation()}
                     >
                       <span>{project.demoUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+                      <span class="text-[10px]">↗</span>
+                    </a>
+                  {/if}
+                  {#if project.id === 'worldexams'}
+                    <a
+                      href={baseUrl('worldexams-timeline/')}
+                      class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-mono text-secondary bg-secondary/10 border border-secondary/30 hover:bg-secondary/20 transition-colors"
+                      onclick={(e) => e.stopPropagation()}
+                      aria-label="Abrir la timeline 3D y caso de estudio de WorldExams"
+                    >
+                      <span>3D Timeline &amp; Case Study</span>
                       <span class="text-[10px]">↗</span>
                     </a>
                   {/if}

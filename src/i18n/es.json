@@ -8,7 +8,8 @@
     "github": "GITHUB",
     "agenda": "Agenda",
     "simulator": "Simulador (Beta)",
-    "resources": "Recursos"
+    "resources": "Recursos",
+    "linkedin": "LINKEDIN"
   },
   "simulator": {
     "badge": "100% SERVERLESS · PRIVACIDAD LOCAL-FIRST · SWAL SIMULATION FRAMEWORK",
@@ -89,11 +90,13 @@
     "badge": "Desarrollador Full-Stack Senior · 10+ Años en Producción",
     "firstName": "Brahyan",
     "lastName": "Belalcázar",
-    "tagline": "Production software, featuring SWAL sovereign architecture & Zero-Knowledge Protocol.",
-    "taglineExtra": "Local-First (WebCrypto P-256 + AES-GCM XCB1), passwordless Magic Link, zero-cloud plaintext storage, and autonomous multi-agent orchestration ($0 CI spend). refined by a decade of experience across industrial, tax, publishing, and e-commerce sectors.",
+    "tagline": "Ingeniero Senior Full-Stack y de Sistemas de IA, entregando plataformas web en producción desde hace más de 10 años.",
+    "taglineExtra": "PWAs local-first, TypeScript, PHP y Rust, infraestructura edge en Cloudflare Workers, D1 y R2, y flujos de ingeniería asistida por IA verificados. Experiencia en productos industriales, tributarios, editoriales y de e-commerce.",
     "viewProjects": "Ver Proyectos",
     "getInTouch": "Contactar",
-    "scroll": "DESPLAZAR"
+    "scroll": "DESPLAZAR",
+    "availability": "Disponible para roles full-time remotos/híbridos de Ingeniería Senior Full-Stack e IA · SouthWest AI Labs es un laboratorio personal independiente de I+D",
+    "linkedin": "LinkedIn"
   },
   "about": {
     "heading": "# sobre mí",
@@ -130,7 +133,7 @@
       "description": "Núcleo de memoria persistente local para agentes de IA implementado en Rust. Microservicio encapsulado en Docker que proporciona almacenamiento vectorial, índice de búsqueda semántica y grafos de conocimiento unificados. Co-diseñado con agentes de IA bajo supervisión humana dinámica.",
       "t0": "Concepto inicial y diseño de la capa de almacenamiento",
       "t1": "Lanzamiento beta v0.1 - Operaciones CRUD y endpoints REST",
-      "t2": "v0.6.0-beta - Vector search indices y contenedorización Docker",
+      "t2": "v0.2.x - Vector search indices y contenedorización Docker",
       "t3": "Hoja de ruta: Integración de bases de datos de grafos y enrutamiento de contexto"
     },
     "isar-agent-memory": {
@@ -281,7 +284,10 @@
     "emailPlaceholder": "TU@EMAIL.COM",
     "messagePlaceholder": "DESCRIBE TU PROYECTO O ARQUITECTURA...",
     "submit": "INICIAR CONTACTO",
-    "email": "EMAIL"
+    "email": "EMAIL",
+    "copyEmail": "Copiar email (iberi22@gmail.com)",
+    "copied": "¡Copiado!",
+    "telegram": "Telegram"
   },
   "footer": {
     "tagline": "Desarrollador Full-Stack Senior",

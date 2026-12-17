@@ -8,6 +8,7 @@ export async function GET(context: APIContext) {
   const routes = [
     { loc: siteUrl(), changefreq: 'weekly', priority: '1.0' },
     { loc: siteUrl('projects/'), changefreq: 'weekly', priority: '0.9' },
+    { loc: siteUrl('worldexams-timeline/'), changefreq: 'weekly', priority: '0.95' },
     { loc: siteUrl('simulator/'), changefreq: 'daily', priority: '0.95' },
     { loc: siteUrl('agenda/'), changefreq: 'weekly', priority: '0.85' },
     { loc: siteUrl('blog/'), changefreq: 'daily', priority: '0.9' },

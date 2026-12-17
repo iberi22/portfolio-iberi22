@@ -60,7 +60,9 @@
     <div class="entry-rise flex flex-wrap justify-center gap-6" style="animation-delay: 520ms">
       <a href="#projects" class="btn-primary">{t('hero.viewProjects')}</a>
       <a href="#contact" class="btn-secondary">{t('hero.getInTouch')}</a>
+      <a href="https://www.linkedin.com/in/brahyansbr/" target="_blank" rel="noopener noreferrer" class="btn-secondary">{t('hero.linkedin')}</a>
     </div>
+    <p class="entry-rise mt-8 text-xs md:text-sm text-text-muted max-w-2xl mx-auto" style="animation-delay: 620ms">{t('hero.availability')}</p>
   </div>
 
   <a

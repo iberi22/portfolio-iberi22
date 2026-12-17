@@ -1,68 +1,51 @@
-# Portfolio Redesign Brief — iberi22 (Samuel Belalcazar)
+# Portfolio Redesign Brief — Brahyan Belalcázar (@iberi22)
+
+## Identity & Positioning (Canonical — Do Not Deviate)
+
+- **Name:** Brahyan Belalcázar (never use "Samuel Belalcazar" or "Belal")
+- **Handle:** `@iberi22`
+- **Role:** Senior Full-Stack & Systems Software Engineer (Rust · TypeScript · AI Automation)
+- **Goal:** Present verifiable production engineering work for full-time engineering roles and technical consulting, clearly separated from SouthWest AI Labs (personal open-source R&D).
+- **Canonical URL:** `https://iberi22.github.io/`
 
 ## Stack
-Astro 6 + Svelte 5 + Tailwind CSS 4 + Fira Code monospace (global)
 
-## Design Language: OrionHealth Cyber-Minimalism
+Astro 6 + Svelte 5 + Tailwind CSS 4 + Fira Code monospace (accents/code) + legible sans-serif body
 
-### Color Palette (dark theme ONLY)
+## Color Palette (Dark Theme)
+
 ```css
 --bg-primary: #121212;
 --bg-surface: #1E1E1E;
 --bg-surface-dark: #0A0A0A;
 --bg-surface-light: #2A2A2A;
---text-primary: #F5F5DC;      /* Bone/warm off-white */
+--text-primary: #F5F5DC;
 --text-secondary: #E8E8C0;
 --text-muted: #9CA3AF;
---accent: #10B981;            /* Emerald-500 PRIMARY */
+--accent: #10B981;
 --accent-light: #34D399;
 --accent-dark: #059669;
---secondary: #06B6D4;         /* Cyan-500 */
+--secondary: #06B6D4;
 --error: #F87171;
 ```
 
-### Design Elements (MANDATORY)
-1. **Noise Overlay**: Fixed SVG noise at 5% opacity (as base64 data URI)
-2. **Grid Background**: Subtle emerald grid rgba(16,185,129,0.02) at 40px
-3. **Animated Blobs**: 3 blurred circles (accent, secondary, accent-dark) that float
-4. **Glassmorphism Cards**: rgba(30,30,30,0.6) + backdrop-filter blur(20px) + 1px border
-5. **Flashlight Effect**: Cards track mouse via --mouse-x/--mouse-y CSS vars, radial gradient border on hover
-6. **Typography**: Hero title clamp(2.5rem,8vw,6rem), section title clamp(2rem,6vw,4rem), body 16px
-7. **Buttons**: pill-shaped, emerald gradient primary with glow shadow, bordered secondary
+## Anti-Patterns (Never Use)
 
-### Animations (2026 CSS-First)
-- `@starting-style` for entry animations
-- CSS scroll-driven animations where possible
-- Kinetic typography on hero
-- Varied hover states (not just scale+shadow)
-- Staggered animations per section
+- No unverified compliance claims (no ISO 27001, no SOC2, no fake network metrics)
+- No broken links (do not link to 404 deployments like `estante-inventario.vercel.app`)
+- No fake testimonials or invented statistics
+- No outdated version numbers or mismatched tech stacks
 
-### ANTI-PATTERNS (NEVER use)
-- No purple-blue/pink gradients
-- No Inter/Roboto/Arial fonts (use Fira Code globally)
-- No emoji 🚀✨
-- No fake testimonials ("Sarah J. — CEO")
-- No equal-sized 3×3 card grid
-- No glassmorphism on every element (use selectively)
-- No fadeIn+translateY on everything
-- No invented statistics
+## Canonical Projects Data (Verified 2026-12)
 
-### Pages & Data (DO NOT CHANGE)
-Route → File:
-- `/` → `src/pages/index.astro` — Hero + About + Timeline + Blog + Contact
-- `/projects` → `src/pages/projects.astro`
-- `/blog` → `src/pages/blog.astro`
-- `/contact` → `src/pages/contact.astro`
+1. **Xavier (`v0.2.25`)** — Rust local-first vector memory, AST CodeGraph & MCP runtime (`southwest-ai-labs/xavier`, AGPL-3.0, active)
+2. **Hosteler-IA (Fi'ze)** — Offline-first restaurant operations PWA on Astro + Svelte 5 + Cloudflare Workers/D1/R2 (1,103 unit + 94 E2E tests, live demo)
+3. **WorldExams / SaberParaTodos** — Free exam practice platform & private Campus LMS on Astro + Svelte 5 + Cloudflare D1 + Wompi (active pilot)
+4. **ManteniApp** — Industrial Field Service Management SaaS on TypeScript + PWA + PostgreSQL, co-operated with tripro.cl (live)
+5. **Gara-G** — Local-first fleet management PWA on Astro + Svelte 5 + Yjs + Cloudflare (beta)
 
-Projects to preserve:
-1. Xavier2 — Rust memory core, v0.6.0-beta, active
-2. Gestalt — Rust agent orchestrator, v0.3.0, development
-3. GOS — Flutter PWA culinary standard, v1.0.0, beta
-4. OrionHealth — Flutter health tracker, v0.5.0, development
+## Verification
 
-### Verification
 ```bash
-npm run build  # Must pass
-git add -A && git commit -m "feat: redesign with OrionHealth design language + 2026 animations"
-git push
+pnpm run build
 ```

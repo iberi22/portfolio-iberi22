@@ -8,7 +8,8 @@
     "github": "GITHUB",
     "agenda": "Agenda",
     "simulator": "Simulator (Beta)",
-    "resources": "Resources"
+    "resources": "Resources",
+    "linkedin": "LINKEDIN"
   },
   "simulator": {
     "badge": "100% SERVERLESS · LOCAL-FIRST PRIVACY · SWAL SIMULATION FRAMEWORK",
@@ -89,11 +90,13 @@
     "badge": "Senior Full-Stack Developer · 10+ Years in Production",
     "firstName": "Brahyan",
     "lastName": "Belalcázar",
-    "tagline": "Production software, featuring SWAL sovereign architecture & Zero-Knowledge Protocol.",
-    "taglineExtra": "Local-First (WebCrypto P-256 + AES-GCM XCB1), passwordless Magic Link, zero-cloud plaintext storage, and autonomous multi-agent orchestration ($0 CI spend). refined by a decade of experience across industrial, tax, publishing, and e-commerce sectors.",
+    "tagline": "Senior Full-Stack & AI Systems Engineer shipping production web platforms for 10+ years.",
+    "taglineExtra": "Local-first PWAs, TypeScript, PHP and Rust, edge infrastructure on Cloudflare Workers, D1 and R2, and verified AI-assisted engineering workflows. Refined across industrial, tax, publishing, and e-commerce products.",
     "viewProjects": "View Projects",
     "getInTouch": "Get in Touch",
-    "scroll": "SCROLL"
+    "scroll": "SCROLL",
+    "availability": "Open to full-time remote/hybrid Senior Full-Stack & AI Engineering roles · SouthWest AI Labs is an independent personal R&D lab",
+    "linkedin": "LinkedIn"
   },
   "about": {
     "heading": "# about",
@@ -152,6 +155,7 @@
     "techStack": "Tech Stack",
     "timeline": "Timeline & Roadmap",
     "repository": "Repository",
+    "flagship": "★ FLAGSHIP",
     "filter": {
       "all": "All",
       "production": "Production & Industry (10+ Yrs)",
@@ -165,7 +169,9 @@
       "production": "Production",
       "active": "Active",
       "beta": "Beta",
-      "prototype": "Prototype"
+      "prototype": "Prototype",
+      "hibernating": "Hibernating",
+      "archived": "Archived"
     },
     "btn": {
       "showDetails": "View Architecture & Metrics",
@@ -207,7 +213,7 @@
         },
         {
           "date": "2026 Q2",
-          "label": "v0.6.0-beta - HNSW indices, Dockerization, and episodic memory"
+          "label": "v0.2.x - HNSW indices, Dockerization, and episodic memory"
         },
         {
           "date": "2026 Q3",
@@ -247,7 +253,7 @@
       "tagline": "Autonomous Multi-Agent Git/GitHub Orchestrator",
       "companyOrContext": "SouthWest AI Labs",
       "period": "2026 - Present",
-      "description": "Operational harness and deterministic orchestrator for autonomous coding agents (Jules, Claude Code, OpenCode). Automates issue creation with formal specs, micro-fragmentation batches of up to 15 parallel tasks, and collision-free PR validation.",
+      "description": "Operational harness and deterministic orchestrator for autonomous coding agents (Claude Code, OpenCode, Codex). Automates issue creation with formal specs, micro-fragmentation batches with disjoint file islands, and adversarial PR validation.",
       "architecture": "Decoupled architecture in Rust and CLI automation scripts. Disjoint file islands system to prevent merge conflicts during massive parallel executions.",
       "metrics": [
         "Up to 15 parallel autonomous tasks",
@@ -417,9 +423,12 @@
       "tagline": "Offline-First Standardized Exam Preparation Platform",
       "companyOrContext": "EdTech & Open Source",
       "period": "2025 - Present",
-      "description": "High-performance standardized examination platform (ICFES Saber 11 / Saber Pro) built with Astro, Svelte, and Cloudflare Workers. Features offline-first exam simulators, instant scoring analytics, and localized country runtime modules.",
+      "description": "Priority #1 product: a Spanish-speaking regional exam-preparation portal covering 20 countries (ICFES Saber 11 / Saber Pro and national equivalents) plus an institutional Campus LMS at campus.saberparatodos.space. Built with Astro, Svelte, and Cloudflare Workers, backed by Cloudflare D1 and Wompi billing.",
       "architecture": "Astro 6 content runtime paired with Svelte 5 reactive widgets. Edge deployment on Cloudflare Workers and Pages with client-side IndexedDB caching for 100% offline exam execution.",
       "metrics": [
+        "Regional portal serving 20 Spanish-speaking countries",
+        "Institutional Campus LMS (campus.saberparatodos.space)",
+        "Cloudflare D1 data layer + Wompi billing integration",
         "100% offline-first exam simulation",
         "Sub-100ms question navigation & state save",
         "Multi-country tenant runtime architecture"
@@ -567,6 +576,7 @@
       "description": "Local-first restaurant POS & KDS with TOFU public key sovereign menu publishing.",
       "architecture": "Astro SSR on Cloudflare Workers + Svelte 5 + local CRDT sync via Edge-Mesh + WebSockets for kitchen display.",
       "metrics": [
+        "1,103 unit/integration tests + 94 Playwright E2E tests",
         "Global edge serverless deployment on fize.swal.network",
         "Full offline-first mode: kitchen orders never stop",
         "0% platform commission on direct customer WhatsApp orders"
@@ -751,7 +761,10 @@
     "emailPlaceholder": "YOUR@EMAIL.COM",
     "messagePlaceholder": "DESCRIBE YOUR PROJECT OR ARCHITECTURE...",
     "submit": "INITIALIZE CONTACT",
-    "email": "EMAIL"
+    "email": "EMAIL",
+    "copyEmail": "Copy Email (iberi22@gmail.com)",
+    "copied": "Copied!",
+    "telegram": "Telegram"
   },
   "footer": {
     "tagline": "Senior Full-Stack Developer",

@@ -1,5 +1,6 @@
 <script lang="ts">
   import { t, tArray } from '../i18n/index';
+  import { baseUrl } from '../lib/baseUrl';
 
   let selectedCategory = $state<'all' | 'production' | 'opensource'>('all');
   let expandedProject = $state<string | null>('xavier2');
@@ -9,7 +10,7 @@
     name: string;
     version: string;
     category: 'production' | 'opensource';
-    status: 'live' | 'beta' | 'active' | 'production';
+    status: 'live' | 'beta' | 'active' | 'production' | 'hibernating' | 'archived';
     tech: string[];
     github?: string;
     demoUrl?: string;
@@ -23,13 +24,25 @@
     {
       id: 'xavier2',
       name: 'Xavier',
-      version: 'v0.6.0-beta',
+      version: 'v0.2.31',
       category: 'production',
       status: 'active',
       isFlagship: true,
       tech: ['Rust', 'Docker', 'SQLite-vec', 'pgvector', 'HNSW', 'SurrealDB', 'REST API', 'MCP'],
       github: 'https://github.com/southwest-ai-labs/xavier',
       demoUrl: 'https://xavier.swal.network',
+      color: 'var(--color-accent)'
+    },
+    {
+      id: 'worldexams',
+      name: 'WorldExams (SaberParaTodos)',
+      version: 'v1.0.0',
+      category: 'production',
+      status: 'production',
+      isFlagship: true,
+      tech: ['Astro 6', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'Cloudflare Workers', 'Offline-First'],
+      demoUrl: 'https://saberparatodos.space',
+      isPrivate: true,
       color: 'var(--color-accent)'
     },
     {
@@ -74,7 +87,7 @@
       version: 'v3.8.0',
       category: 'production',
       status: 'active',
-      tech: ['Rust', 'Agent Orchestration', 'Git/GitHub API', 'Jules Waves', 'Automated QA', 'Shell'],
+      tech: ['Rust', 'Agent Orchestration', 'Git/GitHub API', 'Multi-Agent Waves', 'Automated QA', 'Shell'],
       isPrivate: true,
       color: 'var(--color-secondary)'
     },
@@ -89,22 +102,11 @@
       color: 'var(--color-secondary)'
     },
     {
-      id: 'worldexams',
-      name: 'WorldExams (SaberParaTodos)',
-      version: 'v1.0.0',
-      category: 'production',
-      status: 'active',
-      tech: ['Astro 6', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'Cloudflare Workers', 'Offline-First'],
-      demoUrl: 'https://saberparatodos.space',
-      isPrivate: true,
-      color: 'var(--color-accent)'
-    },
-    {
       id: 'orion',
       name: 'OrionHealth',
       version: 'v0.5.0',
       category: 'production',
-      status: 'active',
+      status: 'hibernating',
       tech: ['Flutter', 'Dart', 'SQLite / SQLCipher', 'Offline-First', 'Health Metrics'],
       isPrivate: true,
       color: 'var(--color-accent-light)'
@@ -126,7 +128,7 @@
       category: 'production',
       status: 'production',
       tech: ['REST APIs', 'Google Play Console', 'Android SDK Compliance', 'PHP', 'WordPress Plugins', 'PDF Engine', 'JavaScript'],
-      demoUrl: 'http://smartax.com.co',
+      demoUrl: 'https://smartax.com.co',
       color: 'var(--color-secondary)'
     },
     {
@@ -157,6 +159,16 @@
       color: 'var(--color-secondary)'
     },
     {
+      id: 'swal-ui',
+      name: '@swal/ui',
+      version: 'v0.2.0',
+      category: 'opensource',
+      status: 'production',
+      tech: ['Svelte 5', 'Tailwind CSS 4', 'Design Tokens', 'Bone Warm Theme'],
+      github: 'https://github.com/southwest-ai-labs/swal-ui',
+      color: 'var(--color-accent)'
+    },
+    {
       id: 'gestalt',
       name: 'Gestalt',
       version: 'v0.4.0',
@@ -164,16 +176,6 @@
       status: 'active',
       tech: ['Rust', 'SurrealDB', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
       github: 'https://github.com/southwest-ai-labs/gestalt',
-      color: 'var(--color-accent-light)'
-    },
-    {
-      id: 'gos',
-      name: 'GOS (Gastronomic Open Standard)',
-      version: 'v0.3.0',
-      category: 'opensource',
-      status: 'beta',
-      tech: ['TypeScript', 'JSON Schema', 'Open Standard', 'Astro', 'Offline-First'],
-      github: 'https://github.com/southwest-ai-labs/gastronomic-open-standard-GOS',
       color: 'var(--color-accent-light)'
     },
     {
@@ -198,21 +200,21 @@
       color: 'var(--color-secondary)'
     },
     {
-      id: 'swal-ui',
-      name: '@swal/ui',
-      version: 'v0.2.0',
+      id: 'gos',
+      name: 'GOS (Gastronomic Open Standard)',
+      version: 'v0.3.0',
       category: 'opensource',
-      status: 'production',
-      tech: ['Svelte 5', 'Tailwind CSS 4', 'Design Tokens', 'Bone Warm Theme'],
-      github: 'https://github.com/southwest-ai-labs/swal-ui',
-      color: 'var(--color-accent)'
+      status: 'hibernating',
+      tech: ['TypeScript', 'JSON Schema', 'Open Standard', 'Astro', 'Offline-First'],
+      github: 'https://github.com/southwest-ai-labs/gastronomic-open-standard-GOS',
+      color: 'var(--color-accent-light)'
     },
     {
       id: 'photon-core',
       name: 'Photon-Core',
       version: 'v1.0.0-poc',
       category: 'opensource',
-      status: 'active',
+      status: 'archived',
       tech: ['Rust', 'Physics Sim', 'Reed-Solomon ECC', 'Steganography', 'Rayon Parallelism', 'Optical Voxel Math'],
       github: 'https://github.com/iberi22/photon-core',
       color: 'var(--color-accent)',
@@ -317,7 +319,7 @@
           <!-- SWAL Community & Side Projects Mission Banner -->
           <div class="pt-16 pb-10 text-center max-w-3xl mx-auto">
             <a
-              href="https://southwest-ai-labs.github.io"
+              href="https://swal.network"
               target="_blank"
               rel="noopener noreferrer"
               class="glass-card p-8 md:p-10 space-y-5 text-center block transition-all duration-300 hover:border-accent/40 hover:-translate-y-1 group cursor-pointer"
@@ -357,7 +359,7 @@
                   <h3 class="text-2xl font-bold text-text-primary">{project.name}</h3>
                   {#if project.isFlagship}
                     <span class="px-2.5 py-0.5 rounded text-[11px] font-mono font-bold bg-accent/20 border border-accent text-accent shadow-sm shadow-accent/30 tracking-wider">
-                      ★ PROYECTO ESTRELLA
+                      {t('projects.flagship')}
                     </span>
                   {/if}
                   <span class="px-2.5 py-0.5 rounded text-[11px] font-mono bg-bg-surface border border-white/10 text-text-muted">
@@ -369,6 +371,10 @@
                     <span class="status-chip status-live"><span></span>{t('projects.status.active')}</span>
                   {:else if project.status === 'beta'}
                     <span class="status-chip status-beta">{t('projects.status.beta')}</span>
+                  {:else if project.status === 'hibernating'}
+                    <span class="status-chip status-beta">{t('projects.status.hibernating')}</span>
+                  {:else if project.status === 'archived'}
+                    <span class="status-chip status-prototype">{t('projects.status.archived')}</span>
                   {:else}
                     <span class="status-chip status-prototype"><span></span>{t('projects.status.prototype')}</span>
                   {/if}
@@ -386,6 +392,17 @@
                       onclick={(e) => e.stopPropagation()}
                     >
                       <span>{project.demoUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}</span>
+                      <span class="text-[10px]">↗</span>
+                    </a>
+                  {/if}
+                  {#if project.id === 'worldexams'}
+                    <a
+                      href={baseUrl('worldexams-timeline/')}
+                      class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-mono text-secondary bg-secondary/10 border border-secondary/30 hover:bg-secondary/20 transition-colors"
+                      onclick={(e) => e.stopPropagation()}
+                      aria-label="Abrir la timeline 3D y caso de estudio de WorldExams"
+                    >
+                      <span>3D Timeline &amp; Case Study</span>
                       <span class="text-[10px]">↗</span>
                     </a>
                   {/if}

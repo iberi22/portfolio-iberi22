@@ -1,0 +1,121 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.svelte';
+import Footer from '../components/Footer.svelte';
+import WorldExamsTimeline3D from '../components/WorldExamsTimeline3D.svelte';
+import { baseUrl } from '../lib/baseUrl';
+
+const blogHref = baseUrl('blog/worldexams-evolucion-arquitectura-3d/');
+
+const kpis = [
+  { label: 'Ventana verificada', value: '278 días', sub: '2026-03-14 → 2026-12-17 · 9 meses y 3 días' },
+  { label: 'Commits totales', value: '2,138', sub: '1,744 no-merge · 394 merge · 151 días activos' },
+  { label: 'Horas estimadas', value: '~597.2 h', sub: 'Realista span+45min · tope 8h 524.2 h · piso 208.5 h' },
+  { label: 'Sesiones', value: '278', sub: 'Gap ≤ 2 h · promedio 128.9 min · 1,687 instantes únicos' },
+  { label: 'Autoría', value: '28 identidades', sub: 'Owner 66.1% (1,413) · agentes/bots/cron 33.9% (725)' },
+  { label: 'Producto', value: '20 países', sub: '75,156 preguntas · 52 migraciones · 5,163 packs' },
+];
+---
+
+<Layout
+  title="WorldExams / SaberParaTodos — Timeline 3D de 278 días | Brahyan Belalcázar (iberi22)"
+  description="Timeline 3D interactiva y caso de estudio honesto de WorldExams / SaberParaTodos.space + Campus LMS: 278 días, 2,138 commits, ~597.2 h estimadas (208.5–597.2 h), 12 hitos, review externo y hoja de ruta P0/P1/P2."
+>
+  <Nav client:load />
+  <main class="min-h-screen pt-24 pb-24">
+    <section class="px-6 pt-10 pb-10 text-center">
+      <div class="max-w-4xl mx-auto">
+        <span class="text-accent text-sm tracking-widest mb-4 block"># worldexams · spatial lab · case study</span>
+        <h1 class="section-title">
+          SaberParaTodos en 3D: <span class="text-accent">278 días</span> de decisiones sin maquillaje
+        </h1>
+        <p class="text-text-secondary text-base md:text-lg mt-5 max-w-2xl mx-auto leading-relaxed">
+          De un monorepo «Colombia product» con Supabase a un portal pan-hispánico gratis + Campus LMS B2B,
+          Campus Hub local-first en Rust y 2,138 commits con 12 hitos. Un caso de estudio forense que muestra
+          también las cicatrices: fail-open, deuda legacy y lock-in Cloudflare.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <a href={blogHref} class="btn-primary text-sm">Leer el caso de estudio técnico →</a>
+          <a
+            href="https://saberparatodos.space"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary text-sm"
+          >
+            saberparatodos.space ↗
+          </a>
+        </div>
+        <div class="mt-5 font-mono text-[11px] text-text-muted">
+          Corte 2026-12-17 · pin f73c57aa8 · ventana verificable 2026-03-14 → 2026-12-17 (278 días, no «1 año»)
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 pb-10" aria-label="Indicadores clave de WorldExams">
+      <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        {kpis.map((k) => (
+          <div class="glass-card p-4">
+            <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-text-muted">{k.label}</div>
+            <div class="mt-1 text-xl md:text-2xl font-bold text-text-primary">{k.value}</div>
+            <div class="mt-1.5 font-mono text-[10px] leading-relaxed text-text-muted">{k.sub}</div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="px-4 sm:px-6 pb-14">
+      <div class="max-w-6xl mx-auto">
+        <WorldExamsTimeline3D client:load />
+      </div>
+    </section>
+
+    <section class="px-6 pb-10">
+      <div class="max-w-6xl mx-auto glass-card p-6 md:p-8">
+        <div class="grid gap-6 md:grid-cols-[1.35fr_1fr] md:items-center">
+          <div class="space-y-3">
+            <span class="text-accent font-mono text-xs uppercase tracking-[0.18em]"># propuesta y contexto</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-text-primary leading-tight">
+              Estudiantes, familias y colegios oficiales: <span class="text-accent">$0 siempre</span>. Colegios privados y academias: licencia anual.
+            </h2>
+            <p class="text-text-muted text-sm leading-relaxed">
+              <strong class="text-text-secondary">SaberParaTodos.space</strong> es la PWA gratuita de práctica y exámenes por país
+              (20 países hispanohablantes, 75,156 preguntas validadas al corte). <strong class="text-text-secondary">Campus LMS</strong> es
+              la plataforma institucional B2B multi-rol (D1 + R2 + Cloudflare Pages) con trial universal de 90 días, sin cobro por alumno
+              y sin secuestro de datos al día 91. El cobro institucional corre por Wompi en Colombia y activación asistida fuera de Colombia.
+            </p>
+          </div>
+          <div class="flex flex-col gap-3">
+            <a href={blogHref} class="glass-card p-4 block transition-transform hover:-translate-y-0.5 group">
+              <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-accent">Blog · caso de estudio</div>
+              <div class="mt-1 text-sm font-bold text-text-primary group-hover:text-accent transition-colors">
+                WorldExams: 278 días de evolución arquitectónica →
+              </div>
+              <div class="mt-1 text-[11px] text-text-muted">Fórmula de horas, pivotes Supabase→D1 y Stripe→Wompi, agentes, review externo y P0/P1/P2.</div>
+            </a>
+            <a
+              href="https://saberparatodos.space"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="glass-card p-4 block transition-transform hover:-translate-y-0.5 group"
+            >
+              <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-secondary">Producto en producción</div>
+              <div class="mt-1 text-sm font-bold text-text-primary group-hover:text-secondary transition-colors">
+                saberparatodos.space ↗
+              </div>
+              <div class="mt-1 text-[11px] text-text-muted">Portal pan-hispánico gratis con práctica offline (PWA), Ranked y simulacros por currículo.</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 pb-6 text-center">
+      <p class="max-w-3xl mx-auto font-mono text-[11px] leading-relaxed text-text-muted">
+        Metodología transparente: 1,744 commits no-merge deduplicados a 1,687 timestamps únicos → 278 sesiones (gap ≤ 2 h) →
+        span 388.7 h + 45 min/sesión (208.5 h) = 597.2 h realistas; con tope de 8 h/sesión: 524.2 h; piso conservador: 208.5 h.
+        Los timestamps de git no son nómina: incluyen automatización por cron.
+      </p>
+    </section>
+  </main>
+  <Footer client:load />
+</Layout>

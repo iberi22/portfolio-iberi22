@@ -1,28 +1,28 @@
-# Portfolio iberi22
+# Portfolio — Brahyan Belalcázar (@iberi22)
 
-Mi portafolio personal y showcase de proyectos Open Source, investigación y herramientas de inteligencia artificial desarrolladas en **Southwest AI Labs (SWAL)**.
+Personal software engineering portfolio of **Brahyan Belalcázar (`@iberi22`)** — Senior Full-Stack & Systems Software Engineer (Rust, TypeScript, Svelte 5, Astro, Cloudflare Edge, and AI Automation).
 
-## Tecnologías Principales
+- **Canonical URL:** `https://iberi22.github.io/`
+- **GitHub:** `https://github.com/iberi22`
+- **LinkedIn:** `https://www.linkedin.com/in/brahyansbr`
+
+> Note: Independent open-source R&D experiments live separately under the [SouthWest AI Labs](https://github.com/southwest-ai-labs) organization.
+
+## Stack
+
 - Astro
+- Svelte 5
 - Tailwind CSS
 - TypeScript
 
-## Proyectos Destacados
-Para explorar el ecosistema completo de repositorios que construyen este portafolio, puedes revisar otros repositorios en mi perfil como:
-- [GitCore](https://github.com/iberi22/GitCore)
-- [OrionHealth](https://github.com/iberi22/OrionHealth)
-- [Xavier](https://github.com/iberi22/xavier)
-- Y muchos más...
-
-## Desarrollo
+## Local Development
 
 ```bash
-# Instalar dependencias
 pnpm install
-
-# Iniciar servidor de desarrollo
 pnpm run dev
+pnpm run build
 ```
 
-## Licencia
-Distribuido bajo la licencia MIT. Ver [LICENSE](LICENSE) para más detalles.
+## License
+
+MIT License — see [LICENSE](LICENSE).

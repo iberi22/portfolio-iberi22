@@ -49,7 +49,14 @@ export function updateDocumentDirection(locale?: Locale) {
 /** Detect browser language or fall back to localStorage -> es / en */
 export function detectLocale(): Locale {
   if (typeof window === 'undefined') return 'en';
-  const stored = (localStorage.getItem('portfolio_lang') || localStorage.getItem('swal-locale')) as Locale | null;
+  let stored: Locale | null = null;
+  try {
+    if (typeof localStorage !== 'undefined' && typeof localStorage.getItem === 'function') {
+      stored = (localStorage.getItem('portfolio_lang') || localStorage.getItem('swal-locale')) as Locale | null;
+    }
+  } catch {
+    stored = null;
+  }
   if (stored && stored in locales) return stored;
 
   const nav = navigator.languages?.map(l => l.split('-')[0].toLowerCase()) ?? [navigator.language?.split('-')[0].toLowerCase()];
@@ -61,8 +68,14 @@ export function detectLocale(): Locale {
 
 export function setLocale(locale: Locale) {
   if (typeof window !== 'undefined') {
-    localStorage.setItem('portfolio_lang', locale);
-    localStorage.setItem('swal-locale', locale);
+    try {
+      if (typeof localStorage !== 'undefined' && typeof localStorage.setItem === 'function') {
+        localStorage.setItem('portfolio_lang', locale);
+        localStorage.setItem('swal-locale', locale);
+      }
+    } catch {
+      // Ignore storage errors in restricted browser contexts
+    }
     updateDocumentDirection(locale);
   }
 }

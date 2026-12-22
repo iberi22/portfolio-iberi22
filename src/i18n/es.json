@@ -607,12 +607,12 @@
       "metrics": [
         "Monitoreo continuo de sensores en plantas mineras",
         "Conversión de telemetría en bruto en analítica predictiva",
-        "Aplicación web CGP San Patricio desplegada con la pasarela de pagos Flow"
+        "Aplicación web desplegada con la pasarela de pagos Flow"
       ],
       "timeline": [
         {
           "date": "Jun. 2025 - Oct. 2025",
-          "label": "Sitio con Astro + Flow, aplicación web CGP San Patricio y bot de soporte multisitio con n8n/Python"
+          "label": "Sitio con Astro + Flow, aplicación web y bot de soporte multisitio con n8n/Python"
         },
         {
           "date": "Ene. 2026 - May. 2026",

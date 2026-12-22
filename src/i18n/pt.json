@@ -347,12 +347,12 @@
       "metrics": [
         "Monitoramento contínuo de sensores em usinas de mineração",
         "Conversão de telemetria bruta em analítica preditiva",
-        "Web App CGP San Patricio implantado com gateway Flow"
+        "Web App implantado com gateway Flow"
       ],
       "timeline": [
         {
           "date": "Jun 2025 - Out 2025",
-          "label": "Site Astro + Flow, Web App CGP San Patricio e bot n8n/Python"
+          "label": "Site Astro + Flow, Web App e bot n8n/Python"
         },
         {
           "date": "Jan 2026 - Mai 2026",

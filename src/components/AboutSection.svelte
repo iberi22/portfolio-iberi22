@@ -12,7 +12,7 @@
     },
     {
       catKey: 'cat3',
-      items: ['PostgreSQL', 'MySQL / MariaDB', 'SQLite', 'pgvector', 'SQLite-vec', 'SurrealDB', 'Redis', 'HNSW Cosine Search']
+      items: ['PostgreSQL', 'MySQL / MariaDB', 'SQLite', 'pgvector', 'SQLite-vec', 'Redis']
     },
     {
       catKey: 'cat4',
@@ -27,7 +27,6 @@
   const esItems: Record<string, string> = {
     'WordPress (Custom Plugins & Themes)': 'WordPress (plugins y temas a medida)',
     'REST APIs / Webhooks': 'APIs REST / Webhooks',
-    'HNSW Cosine Search': 'Búsqueda coseno HNSW',
     'Smart API Key Management': 'Gestión inteligente de claves API',
     'Custom Skills Authoring': 'Creación de skills a medida',
     'PHP-FPM Tuning': 'Ajuste de PHP-FPM',

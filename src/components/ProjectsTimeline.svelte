@@ -59,7 +59,7 @@
       category: 'production',
       status: 'active',
       isFlagship: true,
-      tech: ['Rust', 'Docker', 'SQLite-vec', 'pgvector', 'HNSW', 'SurrealDB', 'REST API', 'MCP'],
+      tech: ['Rust', 'Docker', 'SQLite-vec', 'pgvector', 'REST API', 'MCP'],
       github: 'https://github.com/southwest-ai-labs/xavier',
       demoUrl: 'https://xavier.swal.network',
       color: 'var(--color-accent)'
@@ -203,7 +203,7 @@
       version: 'v0.4.0',
       category: 'opensource',
       status: 'active',
-      tech: ['Rust', 'SurrealDB', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
+      tech: ['Rust', 'SQLite', 'Tokio Async', 'CLI Tools', 'Multi-Agent Protocols'],
       github: 'https://github.com/southwest-ai-labs/gestalt',
       color: 'var(--color-accent-light)'
     },

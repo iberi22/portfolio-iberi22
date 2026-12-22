@@ -129,7 +129,7 @@
       },
       "0x04": {
         "title": "Relational & Vector Databases",
-        "desc": "Schema design in PostgreSQL/MySQL and local semantic search engines with pgvector, SQLite-vec, and HNSW episodic memory."
+        "desc": "Schema design in PostgreSQL/MySQL and local semantic search with SQLite-vec and pgvector."
       },
       "0x05": {
         "title": "VPS Infrastructure, cPanel & Hosting",
@@ -197,11 +197,11 @@
       "tagline": "AI Cognitive Memory Core",
       "companyOrContext": "SouthWest AI Labs",
       "period": "2025 - Present",
-      "description": "Persistent local cognitive memory core for AI agents built in Rust. Containerized Docker microservice providing vector storage, HNSW semantic search index, and unified knowledge graphs.",
-      "architecture": "Native Rust engine with SQLite-vec and pgvector. Cosine similarity vector search with local embeddings without external cloud dependency. High-speed REST and RPC APIs.",
+      "description": "Persistent local memory for AI agents, built in Rust. It stores memories, knowledge graphs and a code graph, and serves them over HTTP, CLI and MCP.",
+      "architecture": "Native Rust engine on SQLite with sqlite-vec, plus an optional PostgreSQL/pgvector backend. Hybrid search combines vector similarity and BM25, with local embeddings.",
       "metrics": [
-        "Search latency <10ms on local indices",
-        "Zero cloud lock-in: 100% on-device",
+        "Hybrid vector and lexical search over SQLite",
+        "Runs on your own machine; cloud is optional",
         "Unified integration with Hermes and Gestalt"
       ],
       "timeline": [
@@ -215,7 +215,7 @@
         },
         {
           "date": "2026 Q2",
-          "label": "v0.2.x - HNSW indices, Dockerization, and episodic memory"
+          "label": "v0.2.x - Hybrid search, Dockerization, and episodic memory"
         },
         {
           "date": "2026 Q3",
@@ -232,7 +232,7 @@
       "architecture": "Dart/Flutter native package with Isar DB persistent storage. Real-time HNSW cosine similarity embeddings and bi-directional graph node linkages on device.",
       "metrics": [
         "100% on-device zero cloud latency",
-        "Sub-5ms local vector search on Isar DB",
+        "Local vector search on Isar DB, with a published benchmark report",
         "Semantic graph retrieval for mobile AI agents"
       ],
       "timeline": [
@@ -283,20 +283,20 @@
     },
     "gestalt": {
       "name": "Gestalt",
-      "tagline": "Multi-Agent Swarm Orchestrator CLI",
+      "tagline": "Multi-Agent Orchestrator CLI",
       "companyOrContext": "SouthWest AI Labs",
       "period": "2025 - Present",
-      "description": "Autonomous swarm orchestrator and multi-role agent CLI routing in Rust. Uses SurrealDB for state persistence, role-based task routing, and custom inter-agent communication protocols.",
-      "architecture": "Native Rust CLI with Tokio async integration. Graph and state persistence in SurrealDB. Deterministic sandboxes for testing LLM-generated code.",
+      "description": "Rust CLI that coordinates several AI coding agents on one codebase. Each agent works in its own git worktree, and results are integrated in order after an overlap check.",
+      "architecture": "Native Rust CLI on Tokio. State and event timeline in SQLite, an event bus over HTTP, and sequential integration with git merge-tree.",
       "metrics": [
         "Agent execution in isolated sandboxes",
-        "Reactive state persistence in SurrealDB",
+        "State and event timeline persisted in SQLite",
         "Dynamic routing by domain specialty"
       ],
       "timeline": [
         {
           "date": "2025 Q4",
-          "label": "Prototype and state schema in SurrealDB"
+          "label": "Prototype and state schema"
         },
         {
           "date": "2026 Q1",
@@ -368,7 +368,7 @@
       "metrics": [
         "Zero central server dependency",
         "Post-quantum resistant ML-DSA-65 cryptography",
-        "P2P latency <15ms"
+        "Direct device-to-device sync over WebRTC"
       ],
       "timeline": [
         {
@@ -794,7 +794,7 @@
   "locale": {
     "label": "Language",
     "announcement": "This site speaks your language. Language is not a barrier to building software in community.",
-    "mission": "SouthWest AI Labs is an ideas lab for community-integrated solutions. Our mission: give everyone access to cutting-edge tools for designing information systems that improve quality of life.",
+    "mission": "SouthWest AI Labs is an independent R&D lab in Cali, Colombia. We build local-first infrastructure for AI agents, and run it in our own products.",
     "accelerate": "We accelerate systems that bring quality of life to people."
   },
   "agenda": {

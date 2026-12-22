@@ -129,7 +129,7 @@
       },
       "0x04": {
         "title": "Bases de Datos Relacionales y Vectoriales",
-        "desc": "Diseño de esquemas en PostgreSQL/MySQL y motores locales de búsqueda semántica con pgvector, SQLite-vec y memoria episódica HNSW."
+        "desc": "Diseño de esquemas en PostgreSQL/MySQL y búsqueda semántica local con SQLite-vec y pgvector."
       },
       "0x05": {
         "title": "Infraestructura VPS, cPanel y Hosting",
@@ -197,11 +197,11 @@
       "tagline": "Núcleo de Memoria Cognitiva para IA",
       "companyOrContext": "SouthWest AI Labs",
       "period": "2025 - Presente",
-      "description": "Núcleo de memoria cognitiva persistente y local para agentes de IA, construido en Rust. Microservicio contenedorizado en Docker que ofrece almacenamiento vectorial, índice de búsqueda semántica HNSW y grafos de conocimiento unificados.",
-      "architecture": "Motor nativo en Rust con SQLite-vec y pgvector. Búsqueda vectorial por similitud coseno con embeddings locales sin dependencia de la nube externa. APIs REST y RPC de alta velocidad.",
+      "description": "Memoria local y persistente para agentes de IA, construida en Rust. Guarda recuerdos, grafos de conocimiento y un grafo de código, y los sirve por HTTP, CLI y MCP.",
+      "architecture": "Motor nativo en Rust sobre SQLite con sqlite-vec, y un backend opcional PostgreSQL/pgvector. La búsqueda híbrida combina similitud vectorial y BM25, con embeddings locales.",
       "metrics": [
-        "Latencia de búsqueda <10ms en índices locales",
-        "Sin dependencia de la nube: 100% en el dispositivo",
+        "Búsqueda híbrida, vectorial y léxica, sobre SQLite",
+        "Funciona en tu propia máquina; la nube es opcional",
         "Integración unificada con Hermes y Gestalt"
       ],
       "timeline": [
@@ -215,7 +215,7 @@
         },
         {
           "date": "2026 Q2",
-          "label": "v0.2.x - Índices HNSW, contenedorización Docker y memoria episódica"
+          "label": "v0.2.x - Búsqueda híbrida, contenedorización Docker y memoria episódica"
         },
         {
           "date": "2026 Q3",
@@ -232,7 +232,7 @@
       "architecture": "Paquete nativo Dart/Flutter con almacenamiento persistente en Isar DB. Embeddings con similitud coseno HNSW en tiempo real y enlaces bidireccionales entre nodos del grafo en el dispositivo.",
       "metrics": [
         "100% en el dispositivo, sin latencia de nube",
-        "Búsqueda vectorial local en menos de 5ms sobre Isar DB",
+        "Búsqueda vectorial local sobre Isar DB, con informe de rendimiento publicado",
         "Recuperación en grafos semánticos para agentes de IA móviles"
       ],
       "timeline": [
@@ -286,17 +286,17 @@
       "tagline": "CLI Orquestador de Enjambres Multiagente",
       "companyOrContext": "SouthWest AI Labs",
       "period": "2025 - Presente",
-      "description": "Orquestador de enjambres autónomos y enrutamiento de agentes multirrol por línea de comandos en Rust. Usa SurrealDB para persistir estados, enrutamiento de tareas basado en roles y protocolos propios de comunicación entre agentes.",
-      "architecture": "CLI nativa en Rust con integración asíncrona Tokio. Persistencia de grafos y estados en SurrealDB. Sandboxes deterministas para probar código generado por LLM.",
+      "description": "CLI en Rust que coordina varios agentes de programación sobre un mismo código. Cada agente trabaja en su propio git worktree y los resultados se integran en orden, tras comprobar solapamientos.",
+      "architecture": "CLI nativa en Rust sobre Tokio. Estado y línea de tiempo de eventos en SQLite, bus de eventos por HTTP e integración secuencial con git merge-tree.",
       "metrics": [
         "Ejecución de agentes en sandboxes aislados",
-        "Persistencia reactiva de estados en SurrealDB",
+        "Estado y línea de tiempo de eventos en SQLite",
         "Enrutamiento dinámico según la especialidad del dominio"
       ],
       "timeline": [
         {
           "date": "2025 Q4",
-          "label": "Prototipo y esquema de estados en SurrealDB"
+          "label": "Prototipo y esquema de estados"
         },
         {
           "date": "2026 Q1",
@@ -368,7 +368,7 @@
       "metrics": [
         "Sin dependencia de un servidor central",
         "Criptografía ML-DSA-65 resistente a ataques post-cuánticos",
-        "Latencia P2P <15ms"
+        "Sincronización directa entre dispositivos por WebRTC"
       ],
       "timeline": [
         {
@@ -794,7 +794,7 @@
   "locale": {
     "label": "Idioma",
     "announcement": "Este sitio habla tu idioma. El idioma no es una barrera para construir software en comunidad.",
-    "mission": "SouthWest AI Labs es un laboratorio de ideas para soluciones con integración comunitaria. Nuestra misión: darle a todos acceso a herramientas de última tecnología para diseñar sistemas de información que mejoren la calidad de vida.",
+    "mission": "SouthWest AI Labs es un laboratorio independiente de I+D en Cali, Colombia. Construimos infraestructura local-first para agentes de IA y la usamos en nuestros propios productos.",
     "accelerate": "Aceleramos sistemas que brindan calidad de vida a las personas."
   },
   "agenda": {

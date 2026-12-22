@@ -296,7 +296,9 @@ Si quieres discutir tu caso (tu repo, tu estándar curricular o tu pipeline), ag
 
 ---
 
-## 7. Prompt diagnóstico — copia, pega y audita tu repo en 30 segundos {#prompt-diagnostico}
+<a id="prompt-diagnostico"></a>
+
+## 7. Prompt diagnóstico — copia, pega y audita tu repo en 30 segundos
 
 Copia este prompt a tu LLM favorito (Claude Code, Agy, Hermes, ChatGPT), pega tu `AGENTS.md` + 1 issue real y deja que te devuelva el plan.
 
@@ -330,7 +332,9 @@ Restricción: no inventes archivos. Si falta info, pide el archivo.
 
 ---
 
-## 8. Skill auditor — escanea tu arnés y genera la plantilla {#skill-auditor}
+<a id="skill-auditor"></a>
+
+## 8. Skill auditor — escanea tu arnés y genera la plantilla
 
 Acabo de publicar un **skill instalable** que hace exactamente lo que describe este post, sin depender de un LLM:
 

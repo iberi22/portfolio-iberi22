@@ -195,4 +195,4 @@ Google Jules, backed by Gemini and orchestrated by a deterministic harness like 
 
 ## Keep reading
 
-The **waves of 15 parallel issues** mentioned in this post (Wave 1, Wave 2, Wave 3) have their own article: **[Waves: waves as 30-minute sprints and Gestalt VFS](/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. There I explain why 30 min × N waves beats the classic sprint, and I present Gestalt VFS as the proof of concept that breaks the parallelism ceiling (many agents on the same file, merge in Rust).
+The **waves of 15 parallel issues** mentioned in this post (Wave 1, Wave 2, Wave 3) have their own article: **[Waves: waves as 30-minute sprints and Gestalt VFS](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. There I explain why 30 min × N waves beats the classic sprint, and I present Gestalt VFS as the proof of concept that breaks the parallelism ceiling (many agents on the same file, merge in Rust).

@@ -195,4 +195,4 @@ Google Jules 靠 Gemini 撑着，又由 GitCore 这样的确定性挽具编排�
 
 ## 继续读
 
-这篇里提到的 **15 个并行 issue 的波次**（Wave 1、Wave 2、Wave 3）有一篇专门的文章：**[Waves：把波次当作 30 分钟冲刺，以及 Gestalt VFS](/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**。那里我解释为什么 30 分钟 × N 波胜过经典冲刺，并把 Gestalt VFS 作为打破并行上限的概念验证（多个代理改同一个文件，用 Rust 合并）。
+这篇里提到的 **15 个并行 issue 的波次**（Wave 1、Wave 2、Wave 3）有一篇专门的文章：**[Waves：把波次当作 30 分钟冲刺，以及 Gestalt VFS](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**。那里我解释为什么 30 分钟 × N 波胜过经典冲刺，并把 Gestalt VFS 作为打破并行上限的概念验证（多个代理改同一个文件，用 Rust 合并）。

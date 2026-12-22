@@ -207,4 +207,4 @@ El modelo hace el código. **La arquitectura decide si el código sobrevivirá a
 
 ## Continúa la lectura
 
-**Próximo paso → [Waves: oleadas como sprints de 30 minutos y Gestalt VFS](/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. Cómo los contratos de archivos disjuntos se ejecutan en paralelo (15-50 tareas), por qué los waves reemplazan a los sprints clásicos, y la prueba de concepto que permite a N agentes "tocar el mismo archivo" sin pisarse (merge por Gestalt, experimental).
+**Próximo paso → [Waves: oleadas como sprints de 30 minutos y Gestalt VFS](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. Cómo los contratos de archivos disjuntos se ejecutan en paralelo (15-50 tareas), por qué los waves reemplazan a los sprints clásicos, y la prueba de concepto que permite a N agentes "tocar el mismo archivo" sin pisarse (merge por Gestalt, experimental).

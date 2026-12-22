@@ -9,11 +9,11 @@
   let mobileOpen = $state(false);
 
   const navItems = [
-    { key: 'about', href: '#about' },
-    { key: 'projects', href: '#projects' },
-    { key: 'blog', href: baseUrl('blog') },
-    { key: 'contact', href: '#contact' },
-    { key: 'agenda', href: baseUrl('agenda') },
+    { key: 'about', href: baseUrl('#about') },
+    { key: 'projects', href: baseUrl('#projects') },
+    { key: 'blog', href: baseUrl('blog/') },
+    { key: 'contact', href: baseUrl('#contact') },
+    { key: 'agenda', href: baseUrl('agenda/') },
   ];
 
   function handleScroll() {

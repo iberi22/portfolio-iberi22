@@ -30,7 +30,7 @@ Si vienes de [1 Año Usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/) 
 
 
 
-> **Lee primero la base que hace posible esta escala**: [Arquitectura anti-drift para agentes de código](/blog/anti-drift-coding-agent-architecture/) (micro-fragmentación, files territory, merge reconciler) y [Issues como contratos ejecutables con Xavier CodeGraph](/blog/protocolo-issues-contrato-xavier-codegraph/) (cómo se redacta un issue para que un agente no necesite reinterpretarlo). Si vienes de [1 año usando Jules](/blog/1-ano-usando-jules/), este post es la continuación natural — las waves de 15-30 issues paralelos que se describen allí, las formalizamos aquí y las rompemos con Gestalt VFS.
+> **Lee primero la base que hace posible esta escala**: [Arquitectura anti-drift para agentes de código](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/) (micro-fragmentación, files territory, merge reconciler) y [Issues como contratos ejecutables con Xavier CodeGraph](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/) (cómo se redacta un issue para que un agente no necesite reinterpretarlo). Si vienes de [1 año usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/), este post es la continuación natural — las waves de 15-30 issues paralelos que se describen allí, las formalizamos aquí y las rompemos con Gestalt VFS.
 ## 1. De la recolección silenciosa al despacho en ráfagas
 
 La mayoría de pipelines agénticos empiezan al revés: crean un issue y despachan un agente. Nosotros empezamos **meses antes**, sin agente a la vista.

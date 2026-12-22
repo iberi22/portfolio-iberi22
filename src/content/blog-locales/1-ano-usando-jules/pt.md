@@ -195,4 +195,4 @@ O Google Jules, apoiado pelo Gemini e orquestrado por um arnês determinista com
 
 ## Continua a leitura
 
-As **ondas de 15 issues paralelas** citadas neste post (Wave 1, Wave 2, Wave 3) já têm um artigo próprio: **[Waves: ondas como sprints de 30 minutos e Gestalt VFS](/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. Ali explico por que 30 min × N ondas vencem o sprint clássico, e apresento o Gestalt VFS como a prova de conceito que rompe o teto de paralelismo (vários agentes no mesmo arquivo, merge em Rust).
+As **ondas de 15 issues paralelas** citadas neste post (Wave 1, Wave 2, Wave 3) já têm um artigo próprio: **[Waves: ondas como sprints de 30 minutos e Gestalt VFS](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. Ali explico por que 30 min × N ondas vencem o sprint clássico, e apresento o Gestalt VFS como a prova de conceito que rompe o teto de paralelismo (vários agentes no mesmo arquivo, merge em Rust).

@@ -9,7 +9,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "test": "vitest run"
+    "test": "vitest run",
+    "check:links": "node scripts/check-links.mjs dist /portfolio-iberi22"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.0.0",

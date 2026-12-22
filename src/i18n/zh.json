@@ -347,12 +347,12 @@
       "metrics": [
         "采矿厂重型设备传感器的持续实时监控",
         "将原始遥测数据转化为预测性分析",
-        "CGP San Patricio Web 应用成功部署 Flow 支付网关"
+        "Web 应用成功部署 Flow 支付网关"
       ],
       "timeline": [
         {
           "date": "2025.06 - 2025.10",
-          "label": "Astro + Flow 官网、CGP San Patricio Web 应用及 n8n/Python 多站点 Bot"
+          "label": "Astro + Flow 官网、Web 应用及 n8n/Python 多站点 Bot"
         },
         {
           "date": "2026.01 - 2026.05",

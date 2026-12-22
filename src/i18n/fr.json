@@ -347,12 +347,12 @@
       "metrics": [
         "Surveillance continue des capteurs dans les usines minières",
         "Conversion de la télémétrie brute en analyse prédictive",
-        "Application Web CGP San Patricio déployée avec passerelle Flow"
+        "Application Web déployée avec passerelle Flow"
       ],
       "timeline": [
         {
           "date": "Juin 2025 - Oct 2025",
-          "label": "Site Astro + Flow, Web App CGP San Patricio et bot n8n/Python"
+          "label": "Site Astro + Flow, Web App et bot n8n/Python"
         },
         {
           "date": "Jan 2026 - Mai 2026",

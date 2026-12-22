@@ -607,12 +607,12 @@
       "metrics": [
         "Continuous sensor monitoring in mining plants",
         "Raw telemetry conversion into predictive analytics",
-        "CGP San Patricio Web App deployed with Flow payment gateway"
+        "Web app deployed with Flow payment gateway"
       ],
       "timeline": [
         {
           "date": "Jun 2025 - Oct 2025",
-          "label": "Astro + Flow site, CGP San Patricio Web App, and multi-site n8n/Python support bot"
+          "label": "Astro + Flow site, web app, and multi-site n8n/Python support bot"
         },
         {
           "date": "Jan 2026 - May 2026",

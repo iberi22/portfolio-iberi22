@@ -45,6 +45,15 @@ describe('check-links', () => {
     expect(reasons()).toEqual(['target does not exist']);
   });
 
+  it('ignores links in comments and scripts and decodes entities', () => {
+    page(
+      'blog/index.html',
+      `<!-- <a href="/gone/">a</a> --><script>const a = '<a href="/gone/">a</a>';</script >
+       <a href="${BASE}/blog/post/?a=1&amp;b=2#intro">b</a>`,
+    );
+    expect(checkLinks(dist, BASE)).toEqual({ pages: 3, checked: 1, broken: [] });
+  });
+
   it('rejects anchors that only exist on another page', () => {
     page('blog/index.html', '<a href="#about">a</a>');
     expect(reasons()).toEqual(['missing anchor #about']);

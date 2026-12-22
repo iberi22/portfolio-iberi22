@@ -4,6 +4,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { JSDOM } from 'jsdom';
 
 const ORIGIN = 'https://iberi22.github.io';
 
@@ -15,24 +16,19 @@ function htmlFiles(dir) {
   });
 }
 
-const decode = (value) =>
-  value.replace(/&amp;|&#38;|&#x26;/gi, '&').replace(/&quot;|&#34;/g, '"').replace(/&#39;/g, "'");
-
 export function checkLinks(distDir, base = '/') {
   const dist = resolve(distDir);
   const prefix = `/${base.replace(/^\/+|\/+$/g, '')}/`.replace('//', '/');
   const files = htmlFiles(dist);
-  const html = new Map(files.map((file) => [file, readFileSync(file, 'utf8')]));
+  const documents = new Map(files.map((file) => [file, new JSDOM(readFileSync(file)).window.document]));
   const broken = [];
   let checked = 0;
 
-  for (const [file, source] of html) {
+  for (const [file, document] of documents) {
     const page = relative(dist, file).split(sep).join('/');
     const pageUrl = new URL(prefix + page.replace(/(^|\/)index\.html$/, '$1'), ORIGIN);
-    const markup = source.replace(/<!--[\s\S]*?-->/g, '').replace(/(<script\b[^>]*>)[\s\S]*?<\/script>/gi, '$1');
-
-    for (const [, , raw] of markup.matchAll(/<[a-z][^>]*?\s(?:href|src)=(["'])(.*?)\1/gi)) {
-      const link = decode(raw.trim());
+    for (const element of document.querySelectorAll('[href], [src]')) {
+      const link = (element.getAttribute('href') ?? element.getAttribute('src')).trim();
       const report = (reason) => broken.push({ page, link, reason });
       let url;
       try {
@@ -63,10 +59,9 @@ export function checkLinks(distDir, base = '/') {
         report('target does not exist');
         continue;
       }
-      if (url.hash.length > 1 && html.has(target)) {
+      if (url.hash.length > 1 && documents.has(target)) {
         const id = decodeURIComponent(url.hash.slice(1));
-        const ids = [...html.get(target).matchAll(/\sid=(["'])(.*?)\1/gi)].map((match) => decode(match[2]));
-        if (!ids.includes(id)) report(`missing anchor #${id}`);
+        if (!documents.get(target).getElementById(id)) report(`missing anchor #${id}`);
       }
     }
   }

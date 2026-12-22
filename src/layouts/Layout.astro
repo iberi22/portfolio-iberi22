@@ -144,7 +144,7 @@ const jsonLd = article ? {
     <meta property="og:image:alt" content={imageAlt} />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:site_name" content="Brahyan Belalcazar — iberi22" />
-    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale" content={article ? 'es_ES' : 'en_US'} />
     {article && publishDate && <meta property="article:published_time" content={new Date(publishDate).toISOString()} />}
     {article && modifiedDate && <meta property="article:modified_time" content={new Date(modifiedDate).toISOString()} />}
     {article && <meta property="article:author" content="Brahyan Belalcazar" />}

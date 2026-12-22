@@ -9,7 +9,9 @@
     "agenda": "Agenda",
     "simulator": "Simulator (Beta)",
     "resources": "Resources",
-    "linkedin": "LINKEDIN"
+    "linkedin": "LINKEDIN",
+    "role": "/architect",
+    "toggle": "Toggle navigation"
   },
   "simulator": {
     "badge": "100% SERVERLESS · LOCAL-FIRST PRIVACY · SWAL SIMULATION FRAMEWORK",
@@ -75,7 +77,7 @@
     "section3Title": "3. Pragmatic English Prompts, CLI Scripts & Skills Generator",
     "section3Subtitle": "Deterministic English artifacts optimized for maximum LLM reasoning accuracy",
     "whyEnglishTitle": "Why are all prompts generated strictly in English?",
-    "whyEnglishText": "Foundational models (Claude 3.7/Sonnet, OpenAI o-series/GPT-4o, Gemini 2.5/Pro, DeepSeek R1/V3) have over 85% of their training corpus and reasoning benchmarks in English. Running agent prompts in English increases tool-use success rates and directive adherence by up to 40%, eliminates translation ambiguity, and consumes ~35% fewer BPE tokens.",
+    "whyEnglishText": "Foundational models (Claude 3.7/Sonnet, OpenAI o-series/GPT-4o, Gemini 2.5/Pro, DeepSeek R1/V3) have over 85% of their training corpus and reasoning benchmarks in English. Running agent prompts in English increases tool-use success rates and directive adherence by up to 40%, eliminates translation ambiguity, and uses ~35% less LLM context (BPE encoding).",
     "tabMasterPrompt": "Master Prompt",
     "tabWebSearchPrompt": "Web Search Prompt",
     "tabMetricsPrompt": "Metrics Scanner",
@@ -89,13 +91,13 @@
   "hero": {
     "badge": "Senior Full-Stack Developer · 10+ Years in Production",
     "firstName": "Brahyan",
-    "lastName": "Belalcázar",
+    "lastName": "Belalcazar",
     "tagline": "Senior Full-Stack & AI Systems Engineer shipping production web platforms for 10+ years.",
     "taglineExtra": "Local-first PWAs, TypeScript, PHP and Rust, edge infrastructure on Cloudflare Workers, D1 and R2, and verified AI-assisted engineering workflows. Refined across industrial, tax, publishing, and e-commerce products.",
     "viewProjects": "View Projects",
     "getInTouch": "Get in Touch",
     "scroll": "SCROLL",
-    "availability": "Open to full-time remote/hybrid Senior Full-Stack & AI Engineering roles · SouthWest AI Labs is an independent personal R&D lab",
+    "availability": "Open to full-time remote/hybrid Senior Full-Stack & AI Engineering roles · SouthWest AI Labs (SWAL) is an independent personal R&D lab",
     "linkedin": "LinkedIn"
   },
   "about": {
@@ -103,7 +105,7 @@
     "title": "Web engineering",
     "titleAccent": " Full-Stack",
     "titleSuffix": " with a decade of experience",
-    "bio": "I'm Brahyan Belalcázar, a Full-Stack developer with over 10 years shipping production software across sectors with distinct business models: industrial mining and electricity (Tripro), tax and legal advisory (Restrepo y Londoño), B2B and B2C e-commerce (Siesa Ecommerce), ERP and interactive signage (LogicalSoft), and publishing (Los Tres Editores). Each sector taught me unique architectures, operational constraints, and engineering techniques — enabling me to take complex features to full production functionality. My core stack centers on JavaScript and PHP, mastered at a senior level over the years: from custom WordPress plugin architecture and REST APIs to complete Node.js applications. Today, I combine that track record with AI-assisted engineering to accelerate iteration speed without sacrificing code quality.",
+    "bio": "I'm Brahyan Belalcazar, a Full-Stack developer with over 10 years shipping production software across sectors with distinct business models: industrial mining and electricity (Tripro), tax and legal advisory (Restrepo y Londoño), B2B and B2C e-commerce (Siesa Ecommerce), ERP and interactive signage (LogicalSoft), and publishing (Los Tres Editores). Each sector taught me unique architectures, operational constraints, and engineering techniques — enabling me to take complex features to full production functionality. My core stack centers on JavaScript and PHP, mastered at a senior level over the years: from custom WordPress plugin architecture and REST APIs to complete Node.js applications. Today, I combine that track record with AI-assisted engineering to accelerate iteration speed without sacrificing code quality.",
     "philosophy": "I believe in closing the loop: every feature undergoes simulation, implementation, review, and rigorous testing — always under human engineering control. The open-source code I publish (semantic memory cores, P2P mesh protocols, multi-agent orchestration) serves as my laboratory to validate these techniques:",
     "philosophyAccent": "iterate fast, verify always, ship to production.",
     "statProjects": "Core Projects",
@@ -358,7 +360,7 @@
     },
     "edge-mesh": {
       "name": "edge-mesh",
-      "tagline": "P2P Mesh Network with CRDT & Post-Quantum Crypto",
+      "tagline": "P2P Mesh Network with CRDT & Post-Quantum Cryptography",
       "companyOrContext": "SouthWest AI Labs",
       "period": "2025 - Present",
       "description": "Peer-to-peer (P2P) communication network library featuring Conflict-free Replicated Data Types (CRDTs) and post-quantum cryptographic identity based on ML-DSA-65.",
@@ -454,7 +456,7 @@
     },
     "shelf": {
       "name": "Shelf",
-      "tagline": "Decentralized P2P POS & Inventory with Post-Quantum Crypto",
+      "tagline": "Local-First P2P POS & Inventory with Post-Quantum Cryptography",
       "companyOrContext": "Retail & Edge Computing",
       "period": "2025 - Present",
       "description": "Distributed inventory with CRDT mesh synchronization. Offline-first, peer-to-peer point of sale (POS) and inventory management platform. Combines WebRTC mesh synchronization, CRDT conflict resolution (Yjs), and Zero-Knowledge cryptographic vault.",
@@ -543,15 +545,14 @@
     },
     "gara-g": {
       "name": "GARA-G",
-      "tagline": "DePIN Mobility & V2V Mesh Network",
+      "tagline": "Local-First Mobility & V2V Mesh Network",
       "companyOrContext": "Mobility Tech",
       "period": "2026",
-      "description": "Fleet management and 3D vehicle visualizer. DePIN mobility network and vehicle mesh (V2V) with real-time telemetry, AI co-pilot, and decentralized marketplace for automotive sector.",
+      "description": "Fleet management and 3D vehicle visualizer. Local-first mobility network and vehicle mesh (V2V) with real-time telemetry, AI co-pilot, and peer-to-peer marketplace for automotive sector.",
       "architecture": "Rust backbone for automotive telemetry processing and Flutter mobile frontend. Vehicle mesh protocol for traffic alerts without cellular coverage.",
       "metrics": [
         "Low-latency vehicle telemetry",
-        "On-device automotive diagnostic AI co-pilot",
-        "Polygon network integration"
+        "On-device automotive diagnostic AI co-pilot"
       ],
       "timeline": [
         {
@@ -714,6 +715,22 @@
           "label": "Java EE implementation, FPDF/iReport reporting, and Debian server administration"
         }
       ]
+    },
+    "caseStudy": "3D Timeline & Case Study",
+    "caseStudyAria": "Open the WorldExams 3D timeline and case study",
+    "swal-ui": {
+      "name": "@swal/ui",
+      "tagline": "Svelte 5 Design System and Component Library",
+      "companyOrContext": "SouthWest AI Labs",
+      "period": "2026 - Present",
+      "description": "Official design system of SouthWest AI Labs (SWAL): Svelte 5 components built with runes and a framework-agnostic CSS theme (Bone), published on npm under Apache 2.0.",
+      "architecture": "UI primitives with scoped CSS and no runtime dependencies. Compatible with Astro islands and server-side rendering, with TypeScript types and a Tailwind mapping.",
+      "metrics": [
+        "Color pairings checked against WCAG 2.2 AA contrast",
+        "Zero runtime dependencies",
+        "Companion Flutter package generated from the CSS theme"
+      ],
+      "timeline": []
     }
   },
   "blog": {
@@ -769,7 +786,10 @@
   "footer": {
     "tagline": "Senior Full-Stack Developer",
     "partOf": "Part of",
-    "builtWith": "Built with"
+    "builtWith": "Built with",
+    "friendly": "Friend for Agents & Humans",
+    "architecture": "Markdown-Native & Local-First Architecture",
+    "manifesto": "Designed for humans, optimized for autonomous coding agents (Jules, Claude Code, Hermes, OpenCode)."
   },
   "locale": {
     "label": "Language",
@@ -812,7 +832,7 @@
     "fmtMod": "Format",
     "fmtModV": "1-on-1 Video Call (Remote via Meet)",
     "fmtLang": "Languages",
-    "fmtLangV": "English / Español / 中文 +7",
+    "fmtLangV": "English / Español",
     "fmtFol": "Focus",
     "fmtFolV": "Professional networking, technical exchange, and mutual feedback",
     "topTitle": "Common Topics to Discuss",
@@ -820,7 +840,7 @@
     "top2": "Distributed systems architecture, offline-first apps, and vector databases",
     "top3": "Transitioning and integrating autonomous AI agents into daily engineering workflows",
     "top4": "Configuring deterministic agentic harnesses (Hermes, OpenClaw, GitCore, Jules, Ollama/vLLM)",
-    "top5": "Smart multi-provider routing (OpenRouter, Bedrock, Vertex) and token cost optimization",
+    "top5": "Smart multi-provider routing (OpenRouter, Bedrock, Vertex) and compute cost optimization",
     "top6": "Exploring potential collaboration, joint initiatives, and professional advice",
     "slotsLabel": "Availability",
     "slot1": "1 day per week (Fridays) · GMT-5",
@@ -833,7 +853,7 @@
     "m1t": "1. Autonomous 1-Step Agentic Audit",
     "m1d": "Your local coding agent (Claude Code, Hermes, Jules) autonomously inspects hardware, repositories, and environment variables without transmitting secrets or filling manual forms.",
     "m2Label": "02 / ANALYSIS",
-    "m2t": "2. Latency, Routing & Token Budgeting",
+    "m2t": "2. Latency, Routing & LLM Context Budgeting",
     "m2d": "Quota diagnostics and smart model assignment (lightweight fast models for triage/lints vs. frontier reasoning models for architectural refactoring).",
     "m3Label": "03 / SKILLS",
     "m3t": "3. Canonical SKILL.md Generation",
@@ -876,5 +896,36 @@
     "mailFooter1": "Modality: 1 weekly networking/advisory session (Fridays), scheduled 1 week in advance.",
     "mailFooter2": "Tools / Ecosystem: Hermes, OpenClaw, GitCore, Gestalt, Jules, Ollama/vLLM",
     "fmtLangNote": "Translation platforms supported. If you don't speak Spanish, we meet in English."
+  },
+  "resources": {
+    "badgeFriendly": "🤖 Friend for Agents & Humans",
+    "badgeMarkdown": "⚡ Markdown-Native & Zero-Drift",
+    "badgeClient": "🔒 100% Client-Side / Read-Only",
+    "title": "Agentic Resources, Skills & Protocols",
+    "introLead": "Canonical collection of specifications,",
+    "introMid": "directives and diagnostic prompts designed to be consumed by both developers and autonomous coding agents",
+    "catalog": "Canonical Skills Catalog",
+    "count": "3 Skills Available · Markdown (.md) Format",
+    "viewOnGitHub": "View on GitHub",
+    "copied": "✓ .md Copied!",
+    "copyForAgent": "📋 Copy for Agent (.md)",
+    "compatibility": "Compatibility:",
+    "skills": {
+      "pre-meet-diagnostic": {
+        "title": "Pre-Meet Pipeline & Hardware Diagnostic Skill",
+        "tag": "DIAGNOSTIC & AUDIT",
+        "description": "Lets any local agent (Claude Code, Hermes, Jules, OpenCode) autonomously audit hardware, repositories, dependencies and .env configuration without exposing secrets or requiring manual data entry."
+      },
+      "swal-issue-contract": {
+        "title": "Canonical Issue-as-a-Contract Protocol for Coding Agents",
+        "tag": "AGENT ORCHESTRATION",
+        "description": "Canonical template and protocol for writing high-precision issues with command-verifiable acceptance criteria and disjoint batches for parallel micro-tasks."
+      },
+      "model-routing-strategy": {
+        "title": "Smart Multi-Provider Routing & LLM Compute Budgeting",
+        "tag": "LLM COST & CONTEXT",
+        "description": "Deterministic smart-routing strategy for LLM models: quick tasks and lints go to lightweight models, dense architectural reasoning goes to frontier models."
+      }
+    }
   }
 }

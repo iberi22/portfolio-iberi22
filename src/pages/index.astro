@@ -17,6 +17,12 @@ for (const entry of localeEntries) {
   localeBySlug[slug] ??= {};
   localeBySlug[slug][entry.data.locale] = { title: entry.data.title, excerpt: entry.data.excerpt };
 }
+for (const { id, data } of rawPosts) {
+  if (data.titleEn && data.excerptEn) {
+    localeBySlug[id] ??= {};
+    localeBySlug[id].en ??= { title: data.titleEn, excerpt: data.excerptEn };
+  }
+}
 const posts = rawPosts.map((p) => ({
   slug: p.id,
   title: p.data.title,

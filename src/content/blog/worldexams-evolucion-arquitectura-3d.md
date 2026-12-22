@@ -1,6 +1,8 @@
 ---
 title: 'WorldExams: 278 días de evolución arquitectónica — de prototipos cloud a una plataforma educativa edge + local-first con 2.138 commits'
 excerpt: 'Caso de estudio de WorldExams / SaberParaTodos.space: 278 días (mar–dic 2026), 2.138 commits, 151 días activos, ~524–597 h estimadas con fórmula reproducible, 66,1% autoría humana / 33,9% asistida por agentes, pivotes de arquitectura, orquestación multi-agente determinista y principios SWAL de gobernanza de datos.'
+titleEn: 'WorldExams: 278 Days of Architectural Evolution — from Cloud Prototypes to an Edge + Local-First Education Platform in 2,138 Commits'
+excerptEn: 'Case study of WorldExams / SaberParaTodos.space: 278 days (Mar–Dec 2026), 2,138 commits, 151 active days, an estimated ~524–597 h using a reproducible formula, 66.1% human authorship / 33.9% agent-assisted, architecture pivots, deterministic multi-agent orchestration, and SWAL data-governance principles. (Article in Spanish.)'
 date: '2026-12-17'
 tags: ['WorldExams', 'Svelte 5', 'Cloudflare D1', 'AI Agents', 'Architecture', 'Offline-First', 'Security', 'Multi-Agent']
 draft: false

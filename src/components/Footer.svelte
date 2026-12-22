@@ -31,13 +31,13 @@
       <div class="flex items-center gap-2">
         <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-[11px]">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>Friend for Agents & Humans</span>
+          <span>{t('footer.friendly')}</span>
         </span>
         <span class="text-text-muted hidden sm:inline">·</span>
-        <span class="text-text-muted hidden sm:inline">Markdown-Native & Local-First Architecture</span>
+        <span class="text-text-muted hidden sm:inline">{t('footer.architecture')}</span>
       </div>
       <p class="text-center md:text-right text-[11px] text-text-muted max-w-md">
-        Diseñado para humanos, optimizado para agentes de codificación autónomos (Jules, Claude Code, Hermes, OpenCode).
+        {t('footer.manifesto')}
       </p>
     </div>
 

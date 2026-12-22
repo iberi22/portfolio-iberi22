@@ -2,7 +2,7 @@
 name: swal-issue-contract-auditor
 description: Audita tu arnés de issues/contratos de delegación agéntica y genera un plan de mejora accionable con scoring 0-100 y plantilla canónica lista para copiar.
 version: 1.0.0
-author: Brahyan Belalcázar (iberi22) · SouthWest AI Labs
+author: Brahyan Belalcazar (iberi22) · SouthWest AI Labs
 tags: [issues, contracts, delegation, audit, xavier, codegraph, gitcore, waves, gestalt]
 license: CC BY-SA 4.0
 ---

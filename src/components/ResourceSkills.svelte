@@ -7,9 +7,6 @@
   interface SkillItem {
     id: string;
     name: string;
-    title: string;
-    tag: string;
-    description: string;
     cliCompatibility: string[];
     githubUrl: string;
     rawContent: string;
@@ -19,9 +16,6 @@
     {
       id: 'pre-meet-diagnostic',
       name: 'pre-meet-diagnostic',
-      title: 'Pre-Meet Pipeline & Hardware Diagnostic Skill',
-      tag: 'DIAGNOSTIC & AUDIT',
-      description: 'Permite a cualquier agente local (Claude Code, Hermes, Jules, OpenCode) auditar autónomamente el hardware, repositorios, dependencias y configuración .env sin exponer secretos ni requerir ingreso manual de datos.',
       cliCompatibility: ['Claude Code', 'Google Jules', 'Hermes Agent', 'OpenCode', 'GitCore'],
       githubUrl: 'https://github.com/iberi22/portfolio-iberi22/tree/main',
       rawContent: `---
@@ -36,7 +30,7 @@ version: 1.0.0
 Execute a 100% automated, read-only diagnostic of the local development environment to extract architectural metrics, active model subscriptions, and system capabilities prior to the 1-on-1 technical session.
 
 ## Guardrails
-- ZERO SECRET LEAKS: Never read, print, or transmit raw API keys or tokens. Only list variable names (e.g., \`ANTHROPIC_API_KEY=PRESENT\`).
+- ZERO SECRET LEAKS: Never read, print, or transmit raw API keys or credentials. Only list variable names (e.g., \`ANTHROPIC_API_KEY=PRESENT\`).
 - READ ONLY: Do not modify or delete files.
 
 ## 1. Hardware & Local Runtime Audit (Shell)
@@ -73,9 +67,6 @@ Generate a clean Markdown summary outlining:
     {
       id: 'swal-issue-contract',
       name: 'gitcore-jules-issues',
-      title: 'Canonical Issue-as-a-Contract Protocol for Coding Agents',
-      tag: 'AGENT ORCHESTRATION',
-      description: 'Plantilla y protocolo canónico para formular issues de alta precisión con criterios de aceptación verificables por comando y lotes disjuntos para micro-tareas paralelas.',
       cliCompatibility: ['Google Jules', 'Claude Code', 'Hermes', 'Gestalt'],
       githubUrl: 'https://github.com/iberi22/portfolio-iberi22/tree/main',
       rawContent: `---
@@ -103,9 +94,6 @@ version: 3.8.0
     {
       id: 'model-routing-strategy',
       name: 'model-routing-strategy',
-      title: 'Smart Multi-Provider Routing & Token Budgeting',
-      tag: 'TOKEN ECONOMICS',
-      description: 'Estrategia determinista de ruteo inteligente de modelos LLM: asignación de tareas rápidas/lints a modelos ligeros y razonamiento arquitectónico denso a modelos de frontera.',
       cliCompatibility: ['OpenRouter', 'Amazon Bedrock', 'Google Vertex AI', 'Ollama Local'],
       githubUrl: 'https://github.com/iberi22/portfolio-iberi22/tree/main',
       rawContent: `---
@@ -118,7 +106,7 @@ version: 2.0.0
 
 ## 1. Fast Tier (Triage, Micro-Edits, Linters, Summaries)
 - Primary: Gemini Flash / DeepSeek-V3 / Groq LPU / Local Ollama (Qwen 2.5)
-- Characteristics: Sub-second latency, zero or fractional token cost.
+- Characteristics: Sub-second latency, zero or fractional compute cost.
 
 ## 2. Reasoning & Deep Architectural Tier
 - Primary: Claude 3.7 Sonnet / OpenAI o3-mini / DeepSeek R1
@@ -144,21 +132,21 @@ version: 2.0.0
     <div class="flex flex-wrap items-center gap-3">
       <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        🤖 Friend for Agents & Humans
+        {t('resources.badgeFriendly')}
       </span>
       <span class="px-3 py-1 rounded-full text-xs font-mono bg-accent/10 border border-accent/30 text-accent">
-        ⚡ Markdown-Native & Zero-Drift
+        {t('resources.badgeMarkdown')}
       </span>
       <span class="px-3 py-1 rounded-full text-xs font-mono bg-white/5 border border-white/10 text-text-muted">
-        🔒 100% Client-Side / Read-Only
+        {t('resources.badgeClient')}
       </span>
     </div>
 
     <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white">
-      Recursos, Skills & Protocolos Agénticos
+      {t('resources.title')}
     </h1>
     <p class="text-text-muted max-w-3xl text-sm md:text-base leading-relaxed">
-      Colección canónica de especificaciones, directivas <span class="font-mono text-accent">SKILL.md</span> y prompts de diagnóstico diseñados para ser consumidos tanto por desarrolladores como por agentes autónomos de codificación (<span class="text-white">Claude Code, Jules, Hermes, OpenCode</span>).
+      {t('resources.introLead')} <span class="font-mono text-accent">SKILL.md</span> {t('resources.introMid')} (<span class="text-white">Claude Code, Jules, Hermes, OpenCode</span>).
     </p>
 
     <!-- Manifesto Box (Comentado temporalmente)
@@ -187,10 +175,10 @@ version: 2.0.0
   <div class="space-y-10">
     <div class="flex items-center justify-between border-b border-white/10 pb-4">
       <h2 class="text-xl font-bold text-text-primary font-mono flex items-center gap-2">
-        <span>📦</span> Catálogo de Skills Canónicos
+        <span>📦</span> {t('resources.catalog')}
       </h2>
       <span class="text-xs font-mono text-text-muted">
-        3 Skills Disponibles · Formato Markdown (.md)
+        {t('resources.count')}
       </span>
     </div>
 
@@ -201,7 +189,7 @@ version: 2.0.0
             <div class="flex flex-wrap items-center justify-between gap-3">
               <div class="flex items-center gap-2">
                 <span class="px-2.5 py-1 rounded text-[10px] font-mono font-bold uppercase bg-accent/10 text-accent border border-accent/30">
-                  {skill.tag}
+                  {t(`resources.skills.${skill.id}.tag`)}
                 </span>
                 <span class="text-xs font-mono text-text-muted">skill: {skill.name}</span>
               </div>
@@ -211,10 +199,10 @@ version: 2.0.0
                   target="_blank"
                   rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-text-secondary text-xs font-mono hover:text-white hover:border-white/20 transition-all"
-                  title="Ver en GitHub"
+                  title={t('resources.viewOnGitHub')}
                 >
                   <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                  <span>Ver en GitHub</span>
+                  <span>{t('resources.viewOnGitHub')}</span>
                   <span class="text-[10px]">↗</span>
                 </a>
                 <button
@@ -222,24 +210,24 @@ version: 2.0.0
                   class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-accent text-black text-xs font-mono font-bold hover:bg-accent-light transition-all shadow cursor-pointer"
                 >
                   {#if copiedKey === skill.id}
-                    <span>✓ ¡Copiado .md!</span>
+                    <span>{t('resources.copied')}</span>
                   {:else}
-                    <span>📋 Copiar para Agente (.md)</span>
+                    <span>{t('resources.copyForAgent')}</span>
                   {/if}
                 </button>
               </div>
             </div>
 
             <h3 class="text-xl font-bold text-text-primary">
-              {skill.title}
+              {t(`resources.skills.${skill.id}.title`)}
             </h3>
             <p class="text-text-secondary text-sm leading-relaxed">
-              {skill.description}
+              {t(`resources.skills.${skill.id}.description`)}
             </p>
 
             <!-- Agent Compatibility Badges -->
             <div class="flex flex-wrap items-center gap-2 pt-2">
-              <span class="text-xs font-mono text-text-muted">Compatibilidad:</span>
+              <span class="text-xs font-mono text-text-muted">{t('resources.compatibility')}</span>
               {#each skill.cliCompatibility as agent}
                 <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-white/5 border border-white/10 text-text-secondary">
                   {agent}

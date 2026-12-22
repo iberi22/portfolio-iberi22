@@ -21,10 +21,10 @@ interface Props {
 }
 
 const {
-  title = "Brahyan Belalcázar — iberi22 | Full-Stack Engineer & AI Orchestration",
-  description = "Brahyan Belalcázar — iberi22. Full-Stack Engineer & AI Orchestration Specialist. Software en producción con tubería de desarrollo orquestada por IA.",
+  title = "Brahyan Belalcazar — iberi22 | Senior Full-Stack & AI Systems Engineer",
+  description = "Brahyan Belalcazar — Senior Full-Stack & AI Systems Engineer shipping production web, mobile, and local-first software with TypeScript, Rust, Python, and Cloudflare Workers.",
   image = siteUrl("og/default.png"),
-  imageAlt = "Brahyan Belalcázar — iberi22 | Portfolio, arquitectura y sistemas agénticos",
+  imageAlt = "Brahyan Belalcazar — Senior Full-Stack & AI Systems Engineer Portfolio",
   imageWidth = "1200",
   imageHeight = "630",
   article = false,
@@ -87,12 +87,12 @@ const jsonLd = article ? {
   ...(paywalled ? { "hasPart": { "@type": "WebPageElement", "isAccessibleForFree": false, "cssSelector": paywallSelector } } : {}),
   "author": {
     "@type": "Person",
-    "name": "Brahyan Belalcázar",
+    "name": "Brahyan Belalcazar",
     "url": siteRoot
   },
   "publisher": {
     "@type": "Person",
-    "name": "Brahyan Belalcázar"
+    "name": "Brahyan Belalcazar"
   },
   "url": canonicalUrl.toString(),
   "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl.toString() },
@@ -104,19 +104,19 @@ const jsonLd = article ? {
 } : {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Brahyan Belalcázar",
+  "name": "Brahyan Belalcazar",
   "alternateName": "iberi22",
   "url": siteRoot,
-  "jobTitle": "Full-Stack Engineer & AI Orchestration Architect",
+  "jobTitle": "Senior Full-Stack & AI Systems Engineer",
   "sameAs": [
     "https://github.com/iberi22",
-    "https://linkedin.com/in/brahyan-belalcazar",
+    "https://www.linkedin.com/in/brahyansbr/",
     "https://x.com/iberi22"
   ]
 };
 ---
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href={baseUrl('favicon.svg')} />
@@ -129,9 +129,6 @@ const jsonLd = article ? {
     <!-- Paywall metering (Flexible Sampling) — client-side, Googlebot sees full HTML + isAccessibleForFree schema -->
     {paywalled && <script is:inline src={baseUrl('scripts/paywall-meter.js')} defer></script>}
     {paywalled && <link rel="stylesheet" href={baseUrl('scripts/paywall.css')} />}
-
-    <!-- Google Search Console verification (replace content with property token) -->
-    <meta name="google-site-verification" content="REPLACE_WITH_GSC_TOKEN" />
 
     <!-- RSS / Atom syndication feed -->
     <link rel="alternate" type="application/rss+xml" title="iberi22 Engineering Blog" href={siteUrl('rss.xml')} />
@@ -146,11 +143,11 @@ const jsonLd = article ? {
     <meta property="og:image:height" content={imageHeight} />
     <meta property="og:image:alt" content={imageAlt} />
     <meta property="og:image:type" content="image/png" />
-    <meta property="og:site_name" content="Brahyan Belalcázar — iberi22" />
-    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Brahyan Belalcazar — iberi22" />
+    <meta property="og:locale" content={article ? 'es_ES' : 'en_US'} />
     {article && publishDate && <meta property="article:published_time" content={new Date(publishDate).toISOString()} />}
     {article && modifiedDate && <meta property="article:modified_time" content={new Date(modifiedDate).toISOString()} />}
-    {article && <meta property="article:author" content="Brahyan Belalcázar" />}
+    {article && <meta property="article:author" content="Brahyan Belalcazar" />}
     {article && <meta property="article:section" content={section} />}
     {article && tags.map((tag) => <meta property="article:tag" content={tag} />)}
 

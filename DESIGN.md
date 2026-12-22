@@ -1,8 +1,8 @@
-# Portfolio Redesign Brief — Brahyan Belalcázar (@iberi22)
+# Portfolio Redesign Brief — Brahyan Belalcazar (@iberi22)
 
 ## Identity & Positioning (Canonical — Do Not Deviate)
 
-- **Name:** Brahyan Belalcázar (never use "Samuel Belalcazar" or "Belal")
+- **Name:** Brahyan Belalcazar (never use "Samuel Belalcazar" or "Belal")
 - **Handle:** `@iberi22`
 - **Role:** Senior Full-Stack & Systems Software Engineer (Rust · TypeScript · AI Automation)
 - **Goal:** Present verifiable production engineering work for full-time engineering roles and technical consulting, clearly separated from SouthWest AI Labs (personal open-source R&D).

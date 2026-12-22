@@ -12,7 +12,7 @@ export async function GET(context: APIContext) {
   return rss({
     title: 'iberi22 Engineering Blog',
     description:
-      'Análisis técnicos, arquitecturas de sistemas, infraestructura de IA y metodologías de ingeniería agéntica en producción por Brahyan Belalcázar (iberi22).',
+      'Análisis técnicos, arquitecturas de sistemas, infraestructura de IA y metodologías de ingeniería agéntica en producción por Brahyan Belalcazar (iberi22).',
     site: context.site ? siteUrl() : siteUrl(),
     trailingSlash: true,
     items: posts.map((post) => ({
@@ -20,7 +20,7 @@ export async function GET(context: APIContext) {
       description: post.data.description ?? post.data.excerpt,
       pubDate: new Date(post.data.date),
       link: siteUrl(`blog/${post.id}/`),
-      author: 'Brahyan Belalcázar <iberi22@gmail.com> (Brahyan Belalcázar)',
+      author: 'Brahyan Belalcazar <iberi22@gmail.com> (Brahyan Belalcazar)',
       categories: post.data.tags,
     })),
     customData: [

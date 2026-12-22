@@ -320,7 +320,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
                 <label for="agenda-name" class="block text-xs font-mono text-text-muted mb-2 uppercase tracking-wider">{t('agenda.formName')}</label>
-                <input id="agenda-name" type="text" name="name" required placeholder="Brahyans B." class="field w-full" />
+                <input id="agenda-name" type="text" name="name" required placeholder="Brahyan Belalcazar" class="field w-full" />
               </div>
               <div>
                 <label for="agenda-email" class="block text-xs font-mono text-text-muted mb-2 uppercase tracking-wider">{t('agenda.formEmail')}</label>

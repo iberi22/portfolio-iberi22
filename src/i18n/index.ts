@@ -1,32 +1,33 @@
 import en from './en.json';
 import es from './es.json';
-import zh from './zh.json';
-import hi from './hi.json';
-import ar from './ar.json';
-import fr from './fr.json';
-import pt from './pt.json';
-import bn from './bn.json';
-import ru from './ru.json';
-import ur from './ur.json';
+// Otros idiomas deshabilitados para mantener separación estricta EN / ES sin mezclas:
+// import zh from './zh.json';
+// import hi from './hi.json';
+// import ar from './ar.json';
+// import fr from './fr.json';
+// import pt from './pt.json';
+// import bn from './bn.json';
+// import ru from './ru.json';
+// import ur from './ur.json';
 
-const locales = { en, es, zh, hi, ar, fr, pt, bn, ru, ur };
+const locales = { en, es };
 
 export type Locale = keyof typeof locales;
 
 export const localeNames: Record<Locale, string> = {
   en: 'English',
   es: 'Español',
-  zh: '中文',
-  hi: 'हिन्दी',
-  ar: 'العربية',
-  fr: 'Français',
-  pt: 'Português',
-  bn: 'বাংলা',
-  ru: 'Русский',
-  ur: 'اردو',
+  // zh: '中文',
+  // hi: 'हिन्दी',
+  // ar: 'العربية',
+  // fr: 'Français',
+  // pt: 'Português',
+  // bn: 'বাংলা',
+  // ru: 'Русский',
+  // ur: 'اردو',
 };
 
-export const rtlLocales: Locale[] = ['ar', 'ur'];
+export const rtlLocales: Locale[] = [];
 
 export function isRTL(locale?: Locale): boolean {
   const l = locale ?? current;
@@ -46,7 +47,7 @@ export function updateDocumentDirection(locale?: Locale) {
   }
 }
 
-/** Detect browser language or fall back to localStorage -> es / en */
+/** Detect browser language or fall back to localStorage -> en / es */
 export function detectLocale(): Locale {
   if (typeof window === 'undefined') return 'en';
   let stored: Locale | null = null;
@@ -101,14 +102,6 @@ function getNested(obj: any, keys: string[]): any {
 export function tRaw(key: string, locale?: Locale): any {
   const keys = key.split('.');
   const l = locale ?? current;
-
-  // Fuerza técnico a inglés: toda interconexión de conocimientos en inglés
-  // agenda, projects, about (stack/specialties), simulator, hero técnico
-  const technicalPrefixes = ['agenda.', 'projects.', 'about.specialties', 'about.stackCategories', 'about.competencies', 'about.stackIndex', 'simulator.', 'hero.tagline', 'hero.badge'];
-  if (technicalPrefixes.some(p => key.startsWith(p))) {
-    const enVal = getNested(locales['en'], keys);
-    if (enVal !== undefined) return enVal;
-  }
 
   let val = getNested(locales[l], keys);
   if (val !== undefined) return val;

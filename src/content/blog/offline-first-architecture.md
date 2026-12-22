@@ -1,6 +1,8 @@
 ---
 title: 'Arquitectura Offline-First para Aplicaciones Móviles Críticas'
 excerpt: 'Patrones de resiliencia, sincronización CRDT y almacenamiento cifrado local con Flutter implementados en OrionHealth.'
+titleEn: 'Offline-First Architecture for Critical Mobile Applications'
+excerptEn: 'Resilience patterns, CRDT synchronization, and encrypted local storage with Flutter, as implemented in OrionHealth. (Article in Spanish.)'
 date: '2026-05-07'
 tags: ['Flutter', 'Mobile', 'Offline-First', 'SQLite', 'Security']
 draft: false

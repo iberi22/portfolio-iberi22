@@ -6,6 +6,9 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     excerpt: z.string(),
+    // English card copy for posts whose body only exists in Spanish
+    titleEn: z.string().optional(),
+    excerptEn: z.string().optional(),
     date: z.string(),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),

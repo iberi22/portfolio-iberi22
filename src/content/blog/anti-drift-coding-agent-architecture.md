@@ -1,6 +1,8 @@
 ---
 title: 'Arquitectura Anti-Drift para Agentes de Código: Micro-Fragmentación (<150 LOC) e Islas de Archivos Disjuntas'
 excerpt: 'Cómo diseñar tuberías de software deterministas para agentes autónomos: la hipótesis del drift como fallo arquitectónico (no del modelo), reglas de micro-fragmentación de tareas por debajo de 150 líneas de código, islas de archivos disjuntas por construcción, y el rol del reconciliador neutral de merges.'
+titleEn: 'Anti-Drift Architecture for Coding Agents: Micro-Fragmentation (<150 LOC) and Disjoint File Islands'
+excerptEn: 'How to design deterministic software pipelines for autonomous agents: drift as an architectural failure rather than a model failure, micro-fragmentation rules for tasks under 150 lines of code, file islands that are disjoint by construction, and the role of a neutral merge reconciler. (Article in Spanish.)'
 description: 'Guía de diseño de pipelines deterministas para coding agents: micro-fragmentación (<150 LOC), disjoint file islands, contratos de interfaz explícitos y verificación mecánica anti-drift, con métricas empíricas de un ecosistema de 80+ repositorios.'
 date: '2026-08-29'
 tags: ['AI Agents', 'Architecture', 'Software Engineering', 'DevOps', 'Multi-Agent']

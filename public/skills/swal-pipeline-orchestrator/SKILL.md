@@ -2,7 +2,7 @@
 name: swal-pipeline-orchestrator
 description: Unified multi-agent pipeline orchestrator with dynamic subscription rate-limiting, local hardware offloading, and deterministic code micro-fragmentation.
 version: 1.0.0
-author: Brahyan Belalcázar (iberi22)
+author: Brahyan Belalcazar (iberi22)
 tags: [ai-orchestration, jules, claude-code, openrouter, rate-limiter, local-first]
 ---
 

@@ -35,7 +35,7 @@
   <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
     <a href={import.meta.env.BASE_URL} class="text-xl font-bold tracking-tight group">
       <span class="text-accent group-hover:text-accent-light transition-colors">iberi22</span>
-      <span class="text-text-muted text-xs ml-2">/architect</span>
+      <span class="text-text-muted text-xs ml-2">{t('nav.role')}</span>
     </a>
 
     <div class="hidden md:flex items-center gap-8">
@@ -66,7 +66,7 @@
 
     <button
       class="md:hidden text-text-muted hover:text-accent transition-colors"
-      aria-label="Toggle navigation"
+      aria-label={t('nav.toggle')}
       aria-expanded={mobileOpen}
       onclick={() => (mobileOpen = !mobileOpen)}
     >

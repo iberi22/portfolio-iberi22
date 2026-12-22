@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { t, tArray } from '../i18n/index';
+  import { t, tArray, getCurrentLocale } from '../i18n/index';
   import { baseUrl } from '../lib/baseUrl';
 
   let selectedCategory = $state<'all' | 'production' | 'opensource'>('all');
@@ -19,6 +19,37 @@
     researchUrls?: { url: string }[];
     isFlagship?: boolean;
   }
+
+  const esTech: Record<string, string> = {
+    'Kitchen KDS': 'KDS Cocina',
+    'PWA Offline': 'PWA sin conexión',
+    'Fleet Management': 'Gestión de flotas',
+    'Health Metrics': 'Métricas de salud',
+    'Open Standard': 'Estándar abierto',
+    'Physics Sim': 'Simulación física',
+    'Steganography': 'Esteganografía',
+    'Rayon Parallelism': 'Paralelismo con Rayon',
+    'Optical Voxel Math': 'Matemática de vóxeles ópticos',
+    'Graph Memory': 'Memoria de grafos',
+    'Semantic Search': 'Búsqueda semántica',
+    'Vector Embeddings': 'Embeddings vectoriales',
+    'Temporal Graph': 'Grafo temporal',
+    'Linux Security': 'Seguridad Linux',
+    'Patch Intelligence': 'Inteligencia de parches',
+    'Code Retrieval': 'Recuperación de código',
+    'Agent Orchestration': 'Orquestación de agentes',
+    'Multi-Agent Waves': 'Oleadas multiagente',
+    'Automated QA': 'QA automatizado',
+    'Multi-Agent Protocols': 'Protocolos multiagente',
+    'CLI Tools': 'Herramientas CLI',
+    'ML-KEM-768 Cryptography': 'Criptografía ML-KEM-768',
+    'WordPress Plugins': 'Plugins de WordPress',
+    'PDF Engine': 'Motor PDF',
+    'Android SDK Compliance': 'Cumplimiento de Android SDK',
+    'Flow Payments': 'Pagos con Flow',
+    'Bone Warm Theme': 'Tema Bone Warm',
+    'Design System': 'Sistema de diseño'
+  };
 
   const baseProjects: BaseProject[] = [
     {
@@ -51,8 +82,7 @@
       version: 'v1.0.0-prod',
       category: 'production',
       status: 'production',
-      isFlagship: true,
-      tech: ['Astro SSR', 'Svelte 5', 'Cloudflare Workers', 'Offline-First', 'KDS Cocina', 'WhatsApp POS'],
+      tech: ['Astro SSR', 'Svelte 5', 'Cloudflare Workers', 'Offline-First', 'Kitchen KDS', 'WhatsApp POS'],
       demoUrl: 'https://fize.swal.network',
       isPrivate: true,
       color: 'var(--color-accent)'
@@ -75,7 +105,6 @@
       version: 'v1.0.0-prod',
       category: 'production',
       status: 'production',
-      isFlagship: true,
       tech: ['Cloudflare Workers SSR', 'D1 SQL', 'R2 Vault', 'Three.js 3D', 'Fleet Management'],
       demoUrl: 'https://gara-g.swal.network',
       isPrivate: true,
@@ -97,7 +126,7 @@
       version: 'v0.5.0',
       category: 'production',
       status: 'production',
-      tech: ['Rust', 'TypeScript', 'CRDT', 'P2P Mesh', 'ML-KEM-768 Crypto', 'WebRTC'],
+      tech: ['Rust', 'TypeScript', 'CRDT', 'P2P Mesh', 'ML-KEM-768 Cryptography', 'WebRTC'],
       github: 'https://github.com/southwest-ai-labs/edge-mesh',
       color: 'var(--color-secondary)'
     },
@@ -114,7 +143,7 @@
     {
       id: 'tripro-mining',
       name: 'Tripro SPA (Chile)',
-      version: 'Producción',
+      version: t('projects.status.production'),
       category: 'production',
       status: 'production',
       tech: ['PostgreSQL', 'Next.js', 'React', 'Astro', 'Python', 'n8n', 'Node.js', 'Flow Payments', 'Tailwind CSS'],
@@ -124,7 +153,7 @@
     {
       id: 'smartax-mobile',
       name: 'Restrepo y Londoño / Smartax',
-      version: 'Producción',
+      version: t('projects.status.production'),
       category: 'production',
       status: 'production',
       tech: ['REST APIs', 'Google Play Console', 'Android SDK Compliance', 'PHP', 'WordPress Plugins', 'PDF Engine', 'JavaScript'],
@@ -134,7 +163,7 @@
     {
       id: 'siesa-ecommerce',
       name: 'Siesa Ecommerce (E-Solutions)',
-      version: 'Producción',
+      version: t('projects.status.production'),
       category: 'production',
       status: 'production',
       tech: ['PHP (Yii2)', 'Angular', 'Linux (CentOS 7)', 'LAMP Stack', 'CI/CD Git', 'SSL & VPN', 'MySQL'],
@@ -143,7 +172,7 @@
     {
       id: 'logicalsoft-siip',
       name: 'LogicalSoft',
-      version: 'Producción',
+      version: t('projects.status.production'),
       category: 'production',
       status: 'production',
       tech: ['PHP', 'JavaScript', 'MySQL', 'ReactJS', 'Electron', 'Android Play Store', 'IndexedDB', 'AWS & GCP'],
@@ -152,7 +181,7 @@
     {
       id: 'los-tres-editores',
       name: 'Los Tres Editores SAS',
-      version: 'Producción',
+      version: t('projects.status.production'),
       category: 'production',
       status: 'production',
       tech: ['PostgreSQL (Triggers/Functions)', 'Java EE', 'PHP (FPDF)', 'Moodle', 'Linux Debian', 'iReport'],
@@ -164,7 +193,7 @@
       version: 'v0.2.0',
       category: 'opensource',
       status: 'production',
-      tech: ['Svelte 5', 'Tailwind CSS 4', 'Design Tokens', 'Bone Warm Theme'],
+      tech: ['Svelte 5', 'Tailwind CSS 4', 'Design System', 'Bone Warm Theme'],
       github: 'https://github.com/southwest-ai-labs/swal-ui',
       color: 'var(--color-accent)'
     },
@@ -231,6 +260,7 @@
     const nameVal = t(`${key}.name`);
     return {
       ...p,
+      tech: getCurrentLocale() === 'es' ? p.tech.map((x) => esTech[x] ?? x) : p.tech,
       name: nameVal !== `${key}.name` ? nameVal : p.name,
       tagline: t(`${key}.tagline`),
       companyOrContext: t(`${key}.companyOrContext`),
@@ -400,9 +430,9 @@
                       href={baseUrl('worldexams-timeline/')}
                       class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded text-[11px] font-mono text-secondary bg-secondary/10 border border-secondary/30 hover:bg-secondary/20 transition-colors"
                       onclick={(e) => e.stopPropagation()}
-                      aria-label="Abrir la timeline 3D y caso de estudio de WorldExams"
+                      aria-label={t('projects.caseStudyAria')}
                     >
-                      <span>3D Timeline &amp; Case Study</span>
+                      <span>{t('projects.caseStudy')}</span>
                       <span class="text-[10px]">↗</span>
                     </a>
                   {/if}
@@ -554,6 +584,7 @@
                 {/if}
 
                 <!-- Timeline & Milestones -->
+                {#if project.timeline.length > 0}
                 <div class="pt-6 border-t border-white/5">
                   <h4 class="text-xs font-mono text-text-muted mb-4 uppercase tracking-wider">{t('projects.label.timeline')}</h4>
                   <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -565,6 +596,7 @@
                     {/each}
                   </div>
                 </div>
+                {/if}
               </div>
             {/if}
           </div>

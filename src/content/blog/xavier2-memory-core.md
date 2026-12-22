@@ -1,6 +1,8 @@
 ---
 title: 'Construyendo Xavier: Núcleo de Memoria Cognitiva Persistente en Rust'
 excerpt: 'Diseño de un sistema de memoria cognitiva para agentes autónomos con búsqueda semántica vectorial, grafos de conocimiento y API en Rust.'
+titleEn: 'Building Xavier: A Persistent Cognitive Memory Core in Rust'
+excerptEn: 'Design of a cognitive memory system for autonomous agents with semantic vector search, knowledge graphs, and an API in Rust. (Article in Spanish.)'
 date: '2026-05-07'
 tags: ['Rust', 'AI', 'Vector-DB', 'Xavier', 'Architecture', 'Systems']
 draft: false

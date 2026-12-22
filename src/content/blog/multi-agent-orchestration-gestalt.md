@@ -1,6 +1,8 @@
 ---
 title: 'Orquestación Multi-Agente con Gestalt: Coordinación Determinista en Rust'
 excerpt: 'Diseño y fundamentos de un orquestador CLI en Rust para coordinar enjambres de agentes autónomos con estado persistente en SurrealDB y protocolos inter-agente.'
+titleEn: 'Multi-Agent Orchestration with Gestalt: Deterministic Coordination in Rust'
+excerptEn: 'Design and foundations of a Rust CLI orchestrator that coordinates swarms of autonomous agents with persistent state in SurrealDB and inter-agent protocols. (Article in Spanish.)'
 date: '2026-05-07'
 tags: ['Rust', 'Multi-Agent', 'SurrealDB', 'Architecture', 'Systems']
 draft: false

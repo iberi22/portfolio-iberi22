@@ -1,6 +1,8 @@
 ---
 title: 'Issues como Contratos Ejecutables: La Plantilla Canónica que Elimina el Drift en Agentes — Caso #1128 WorldeXams'
 excerpt: 'Cómo convertir un GitHub Issue en un contrato determinista para agentes: anatomía completa de 12 secciones, por qué cada una existe, caso real #1128 (WorldeXams W32-W40, 9 bundles), métricas de Drift Tax y la evolución hacia contratos línea:cáracter con Xavier + CodeGraph.'
+titleEn: 'Issues as Executable Contracts: The Canonical Template that Removes Drift in Agents — Case #1128 WorldeXams'
+excerptEn: 'How to turn a GitHub Issue into a deterministic contract for agents: full anatomy of its 12 sections, why each one exists, real case #1128 (WorldeXams W32-W40, 9 bundles), Drift Tax metrics, and the evolution towards line:character contracts with Xavier + CodeGraph. (Article in Spanish.)'
 description: 'Guía completa del protocolo de issues-contrato para orquestación agéntica: del issue ambiguo al contrato verificable por comando. Desglose del issue #1128 de WorldeXams (9 bundles v5.2), 12 secciones obligatorias, file islands, anti-hallucination guards y validación de la idea de contratos línea:cáracter con Xavier CodeGraph (tree-sitter + SQLite <10ms).'
 date: '2026-08-29'
 tags: ['AI Agents', 'Architecture', 'GitOps', 'Xavier', 'CodeGraph', 'Jules', 'WorldeXams', 'DevOps']
@@ -18,7 +20,7 @@ ogImage: 'https://iberi22.github.io/portfolio-iberi22/og/protocolo-issues-contra
 
 Este post desglosa el protocolo real que usamos en el ecosistema SWAL/WorldeXams, con el issue **#1128** como caso vivo: `Colombia — sociales-ciudadanas 11 — W32-W40 (9 bundles, 180 preguntas)`.
 
-> **Reseña del autor — Brahyan Belalcázar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Vi fallar demasiadas veces el mismo patrón: issues ambiguos que cada agente interpretaba distinto, PRs que colisionaban por tocar el mismo archivo y horas de reconcilio manual que anulaban el ahorro de tokens. Este rigor — 12 secciones, territory, acceptance por comando — no es burocracia: es la tubería que hace que 15 VMs no se pisen. Lo documento en abierto para que cualquiera pueda auditar su arnés y mejorarlo. La historia completa de cómo pasé de recolección silenciosa a waves está en [Waves: Oleadas como Sprints de 30 Minutos](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/).*
+> **Reseña del autor — Brahyan Belalcazar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Vi fallar demasiadas veces el mismo patrón: issues ambiguos que cada agente interpretaba distinto, PRs que colisionaban por tocar el mismo archivo y horas de reconcilio manual que anulaban el ahorro de tokens. Este rigor — 12 secciones, territory, acceptance por comando — no es burocracia: es la tubería que hace que 15 VMs no se pisen. Lo documento en abierto para que cualquiera pueda auditar su arnés y mejorarlo. La historia completa de cómo pasé de recolección silenciosa a waves está en [Waves: Oleadas como Sprints de 30 Minutos](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/).*
 
 ---
 
@@ -416,5 +418,5 @@ Si quieres que te paguen por contenido técnico sin matar tu SEO: **no ocultes e
 
 ---
 
-*— Brahyan Belalcázar @iberi22 · SouthWest AI Labs · 2026-08-29 · CC BY-SA · WorldeXams · Xavier CodeGraph v5.2 · Serie Waves #2/3*
+*— Brahyan Belalcazar @iberi22 · SouthWest AI Labs · 2026-08-29 · CC BY-SA · WorldeXams · Xavier CodeGraph v5.2 · Serie Waves #2/3*
 

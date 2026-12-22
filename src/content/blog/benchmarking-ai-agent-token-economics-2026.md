@@ -1,7 +1,9 @@
 ---
-title: 'Token Economics 2026: Benchmarking Google Jules 15-Wave Parallelism, Claude Code CLI Subagents, and Local Ollama Qwen 2.5 Coder'
-excerpt: 'Doce meses midiendo el coste real por feature entregada en tres arquitecturas de agentes de código: orquestación asíncrona por oleadas con Jules, subagentes sincrónicos con Claude Code CLI y inferencia local gratuita con Ollama + Qwen 2.5 Coder. Métricas de tokens, wall-clock time, tasa de aceptación de PRs y coste efectivo por línea de código producción-ready.'
-description: 'Comparativa técnica empírica de token economics entre Google Jules (15 oleadas paralelas), Claude Code CLI (subagentes) y Ollama Qwen 2.5 Coder (local): coste por PR fusionada, tokens desperdiciados en re-drift, wall-clock time y trade-offs de cada arquitectura.'
+title: 'Costo real de los agentes de código 2026: oleadas paralelas con Google Jules, subagentes de Claude Code CLI y Ollama local con Qwen 2.5 Coder'
+excerpt: 'Doce meses midiendo el coste real por feature entregada en tres arquitecturas de agentes de código: orquestación asíncrona por oleadas con Jules, subagentes sincrónicos con Claude Code CLI y inferencia local gratuita con Ollama + Qwen 2.5 Coder. Métricas de contexto LLM, tiempo total de ejecución, tasa de aceptación de PRs y coste efectivo por línea de código producción-ready.'
+titleEn: 'The Real Cost of Coding Agents 2026: Google Jules Parallel Waves, Claude Code CLI Subagents, and Local Ollama with Qwen 2.5 Coder'
+excerptEn: 'Twelve months measuring the real cost per delivered feature across three coding-agent architectures: asynchronous wave orchestration with Jules, synchronous subagents with Claude Code CLI, and free local inference with Ollama + Qwen 2.5 Coder. LLM context metrics, wall-clock time, PR acceptance rate, and effective cost per production-ready line of code. (Article in Spanish.)'
+description: 'Comparativa técnica empírica de costo de cómputo LLM entre Google Jules (15 oleadas paralelas), Claude Code CLI (subagentes) y Ollama Qwen 2.5 Coder (local): coste por PR fusionada, contexto LLM desperdiciado en re-drift, tiempo total de ejecución y trade-offs de cada arquitectura.'
 date: '2026-08-29'
 tags: ['AI Agents', 'LLM', 'Benchmarking', 'Jules', 'Claude Code', 'Ollama', 'DevOps']
 draft: false

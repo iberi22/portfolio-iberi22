@@ -261,6 +261,6 @@
   <text x="48" y="1572" class="mono" font-size="12" fill="white">1) No toques lo que no está en <tspan fill="#22d3ee">Files to Modify</tspan>  ·  2) No inventes forma: copia <tspan fill="#a78bfa">Existing Code Patterns</tspan>  ·  3) No abras PR si <tspan fill="#00ff88">validate ≠ 0 errores</tspan></text>
   <text x="48" y="1596" class="mono" font-size="12" fill="white">4) Documenta DBA/EBC + eje ICFES por pregunta  ·  5) Comenta <tspan fill="#fbbf24">[OK] Generados N bundles: …</tspan> con IDs reales  ·  6) Deja los packs para el post-merge</text>
   <text x="48" y="1628" class="mono" font-size="10" fill="#9ca3af">Plantilla canónica: .github/scripts/generate-jules-issue-matrix.mjs  ·  Skill: skills/worldexams-bundle-generator/SKILL.md  ·  Validador: saberparatodos/scripts/validate_content.js</text>
-  <text x="48" y="1646" class="mono small" font-size="9" fill="#6b7280">diseño: Brahyan Belalcázar @iberi22 — SouthWest AI Labs · CC BY-SA · 2026-08-29 · 1200×1680 · para agentes y humanos</text>
+  <text x="48" y="1646" class="mono small" font-size="9" fill="#6b7280">diseño: Brahyan Belalcazar @iberi22 — SouthWest AI Labs · CC BY-SA · 2026-08-29 · 1200×1680 · para agentes y humanos</text>
 </g>
 </svg>

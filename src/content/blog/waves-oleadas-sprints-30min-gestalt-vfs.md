@@ -1,6 +1,8 @@
 ---
 title: 'Waves: Oleadas como Sprints de 30 Minutos — De 15 Tareas Paralelas a Cientos con Gestalt VFS'
 excerpt: 'Cómo pasé de recopilar manualmente incidencias y sprints a orquestar oleadas deterministas de 15 agentes en 30 minutos con GitCore + Hermes + Xavier — y por qué Gestalt VFS es la pieza experimental que permitirá que cientos de agentes toquen el mismo archivo sin colisionar.'
+titleEn: 'Waves as 30-Minute Sprints: From 15 Parallel Tasks to Hundreds with Gestalt VFS'
+excerptEn: 'How I went from manually collecting issues and sprints to orchestrating deterministic waves of 15 agents in 30 minutes with GitCore + Hermes + Xavier, and why Gestalt VFS is the experimental piece meant to let hundreds of agents touch the same file without colliding. (Article in Spanish.)'
 description: 'Guía completa del sistema de Waves de SouthWest AI Labs: cómo recolecto incidencias via tests y GitCore para preparar sprints que ejecuto como oleadas de 30 minutos en Jules, la triada GitCore-Hermes-Xavier, de 15 tareas paralelas con islas disjuntas a N tareas con Gestalt VFS (OverlayFs + StateDbVfs + SerialMergeQueue + merge-tree) — estado experimental y roadmap.'
 date: '2026-08-29'
 tags: ['Waves', 'GitCore', 'Gestalt', 'VFS', 'AI Agents', 'Jules', 'Architecture', 'DevOps']
@@ -14,7 +16,7 @@ ogImage: 'https://iberi22.github.io/portfolio-iberi22/og/waves-oleadas-sprints-3
 
 # Waves: Oleadas como Sprints de 30 Minutos
 
-> **Reseña del autor — Brahyan Belalcázar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Este post documenta cómo llegamos ahí, qué sostiene la tubería hoy y hacia dónde vamos con Gestalt VFS: que muchos agentes puedan tocar el mismo archivo en versiones diferentes y que el sistema las mergee con lógica propia. Es experimental — y precisamente por eso lo documento en abierto.*
+> **Reseña del autor — Brahyan Belalcazar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Este post documenta cómo llegamos ahí, qué sostiene la tubería hoy y hacia dónde vamos con Gestalt VFS: que muchos agentes puedan tocar el mismo archivo en versiones diferentes y que el sistema las mergee con lógica propia. Es experimental — y precisamente por eso lo documento en abierto.*
 
 Si vienes de [1 Año Usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/) o de [Arquitectura Anti-Drift](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/), este artículo es el eslabón que conecta ambos: **cómo convierto incidencias reales en oleadas ejecutables**.
 
@@ -251,4 +253,4 @@ Cuando eso te dé 2 PRs sin conflicto, repite con 5, luego 10. **La wave se apre
 
 *¿Quieres tu wave 0? Agenda una sesión y la diseñamos con tus incidentes reales. Mientras tanto, prueba el [skill auditor del post de contratos](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/#skill-auditor) — te dice en 10 segundos si tu repo está listo para oleadas.*
 
-*— Brahyan Belalcázar @iberi22 · SouthWest AI Labs · 2026-08-29 · CC BY-SA*
+*— Brahyan Belalcazar @iberi22 · SouthWest AI Labs · 2026-08-29 · CC BY-SA*

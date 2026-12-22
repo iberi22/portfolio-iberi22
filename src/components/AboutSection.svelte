@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { t } from '../i18n/index';
+  import { t, getCurrentLocale } from '../i18n/index';
 
   const baseStackCategories = [
     {
@@ -24,10 +24,21 @@
     }
   ];
 
+  const esItems: Record<string, string> = {
+    'WordPress (Custom Plugins & Themes)': 'WordPress (plugins y temas a medida)',
+    'REST APIs / Webhooks': 'APIs REST / Webhooks',
+    'HNSW Cosine Search': 'Búsqueda coseno HNSW',
+    'Smart API Key Management': 'Gestión inteligente de claves API',
+    'Custom Skills Authoring': 'Creación de skills a medida',
+    'PHP-FPM Tuning': 'Ajuste de PHP-FPM',
+    'Vulnerability Scanning': 'Escaneo de vulnerabilidades',
+    'Antivirus & MCP Security Protocols': 'Antivirus y protocolos de seguridad MCP'
+  };
+
   let stackCategories = $derived(
     baseStackCategories.map(c => ({
       category: t(`about.stackCategories.${c.catKey}`),
-      items: c.items
+      items: getCurrentLocale() === 'es' ? c.items.map((x) => esItems[x] ?? x) : c.items
     }))
   );
 

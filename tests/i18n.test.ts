@@ -107,4 +107,14 @@ describe('i18n Top 10 World Languages Integrity', () => {
       }
     }
   });
+
+  it('keeps en and es structurally identical so no page mixes languages through fallback', () => {
+    const paths = (value: unknown, prefix = ''): string[] =>
+      value && typeof value === 'object'
+        ? Object.entries(value).flatMap(([key, child]) => paths(child, `${prefix}.${key}`))
+        : [prefix];
+    const enPaths = paths(en).sort();
+    expect(enPaths.length).toBeGreaterThan(0);
+    expect(paths(es).sort()).toEqual(enPaths);
+  });
 });

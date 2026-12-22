@@ -9,7 +9,9 @@
     "agenda": "Agenda",
     "simulator": "Simulador (Beta)",
     "resources": "Recursos",
-    "linkedin": "LINKEDIN"
+    "linkedin": "LINKEDIN",
+    "role": "/arquitecto",
+    "toggle": "Abrir o cerrar la navegación"
   },
   "simulator": {
     "badge": "100% SERVERLESS · PRIVACIDAD LOCAL-FIRST · SWAL SIMULATION FRAMEWORK",
@@ -74,8 +76,8 @@
     "antiDriftQuality": "Calidad & Resiliencia Anti-Drift",
     "section3Title": "3. Generador de Prompts Pragmáticos en Inglés, Scripts CLI & Skills",
     "section3Subtitle": "Artefactos deterministas optimizados en inglés para máxima precisión de razonamiento en LLMs",
-    "whyEnglishTitle": "¿Por qué todos los prompts se generan strictly en inglés?",
-    "whyEnglishText": "Los modelos fundacionales (Claude 3.7/Sonnet, OpenAI o-series/GPT-4o, Gemini 2.5/Pro, DeepSeek R1/V3) tienen más del 85% de su corpus de entrenamiento y benchmarks de razonamiento en inglés. Ejecutar prompts de agentes en inglés incrementa la tasa de acierto de herramientas y seguimiento de directivas hasta en un 40%, elimina ambigüedades de traducción y consume ~35% menos tokens BPE.",
+    "whyEnglishTitle": "¿Por qué todos los prompts se generan estrictamente en inglés?",
+    "whyEnglishText": "Los modelos fundacionales (Claude 3.7/Sonnet, OpenAI o-series/GPT-4o, Gemini 2.5/Pro, DeepSeek R1/V3) tienen más del 85% de su corpus de entrenamiento y benchmarks de razonamiento en inglés. Ejecutar prompts de agentes en inglés incrementa la tasa de acierto de herramientas y seguimiento de directivas hasta en un 40%, elimina ambigüedades de traducción y consume ~35% menos contexto LLM (codificación BPE).",
     "tabMasterPrompt": "Master Prompt",
     "tabWebSearchPrompt": "Prompt Búsqueda Web",
     "tabMetricsPrompt": "Escáner de Métricas",
@@ -89,13 +91,13 @@
   "hero": {
     "badge": "Desarrollador Full-Stack Senior · 10+ Años en Producción",
     "firstName": "Brahyan",
-    "lastName": "Belalcázar",
+    "lastName": "Belalcazar",
     "tagline": "Ingeniero Senior Full-Stack y de Sistemas de IA, entregando plataformas web en producción desde hace más de 10 años.",
     "taglineExtra": "PWAs local-first, TypeScript, PHP y Rust, infraestructura edge en Cloudflare Workers, D1 y R2, y flujos de ingeniería asistida por IA verificados. Experiencia en productos industriales, tributarios, editoriales y de e-commerce.",
     "viewProjects": "Ver Proyectos",
     "getInTouch": "Contactar",
     "scroll": "DESPLAZAR",
-    "availability": "Disponible para roles full-time remotos/híbridos de Ingeniería Senior Full-Stack e IA · SouthWest AI Labs es un laboratorio personal independiente de I+D",
+    "availability": "Disponible para roles full-time remotos/híbridos de Ingeniería Senior Full-Stack e IA · SouthWest AI Labs (SWAL) es un laboratorio personal independiente de I+D",
     "linkedin": "LinkedIn"
   },
   "about": {
@@ -103,13 +105,48 @@
     "title": "Ingeniería web",
     "titleAccent": " Full-Stack",
     "titleSuffix": " con década de experiencia",
-    "bio": "Soy Brahyan Belalcázar, desarrollador Full-Stack con más de 10 años construyendo software en producción. He trabajado en sectores con modelos de negocio muy distintos: minería y electricidad industrial (Tripro), asesoría fiscal y jurídica (Restrepo y Londoño), comercio electrónico B2B y B2C (Siesa Ecommerce), ERP y signage interactivo (LogicalSoft), y editorial (Los Tres Editores). Cada sector me ha enseñado arquitecturas, restricciones y técnicas diferentes — y esa variedad es lo que me permite llevar features complejas a ser funcionales al 100%. Mi stack base es JavaScript y PHP, dominados a nivel senior a lo largo de los años: desde plugins WordPress propietarios y APIs REST hasta arquitecturas Node.js completas. Hoy combino esa trayectoria con ingeniería asistida por IA para acelerar iteraciones sin sacrificar calidad.",
+    "bio": "Soy Brahyan Belalcazar, desarrollador Full-Stack con más de 10 años construyendo software en producción. He trabajado en sectores con modelos de negocio muy distintos: minería y electricidad industrial (Tripro), asesoría fiscal y jurídica (Restrepo y Londoño), comercio electrónico B2B y B2C (Siesa Ecommerce), ERP y signage interactivo (LogicalSoft), y editorial (Los Tres Editores). Cada sector me ha enseñado arquitecturas, restricciones y técnicas diferentes — y esa variedad es lo que me permite llevar features complejas a ser funcionales al 100%. Mi stack base es JavaScript y PHP, dominados a nivel senior a lo largo de los años: desde plugins WordPress propietarios y APIs REST hasta arquitecturas Node.js completas. Hoy combino esa trayectoria con ingeniería asistida por IA para acelerar iteraciones sin sacrificar calidad.",
     "philosophy": "Creo en cerrar el loop: cada feature pasa por simulación, implementación, revisión y prueba, siempre con control humano. El open source que publico (memoria semántica, mesh P2P, orquestación multi-agente) es el laboratorio donde pruebo estas técnicas:",
     "philosophyAccent": "iterar rápido, verificar siempre, entregar en producción.",
     "statProjects": "Proyectos Clave",
     "statStack": "Stack Principal",
     "competencies": "Competencias Clave",
-    "stackIndex": "Índice de Tecnologías"
+    "stackIndex": "Índice de Tecnologías",
+    "yearsInProduction": "Años en Producción",
+    "fullStackLabel": "Full-Stack JS · PHP · Rust · IA",
+    "specialties": {
+      "0x01": {
+        "title": "Ingeniería Full-Stack y PHP Avanzado",
+        "desc": "10+ años en producción: arquitectura de plugins WordPress a medida, temas propios desde cero, APIs REST, hooks/filtros y arquitecturas Node.js."
+      },
+      "0x02": {
+        "title": "Arneses de IA, Orquestación y Skills",
+        "desc": "Pipelines deterministas con agentes autónomos (Hermes, GitCore, Gestalt, Jules), creación de skills a medida, scripts de QA y ruteo multiproveedor."
+      },
+      "0x03": {
+        "title": "Sistemas, Rust y Móvil Offline-First",
+        "desc": "Servicios de alto rendimiento en Rust, aplicaciones móviles con Flutter, bases de datos locales cifradas y runtimes WebAssembly."
+      },
+      "0x04": {
+        "title": "Bases de Datos Relacionales y Vectoriales",
+        "desc": "Diseño de esquemas en PostgreSQL/MySQL y motores locales de búsqueda semántica con pgvector, SQLite-vec y memoria episódica HNSW."
+      },
+      "0x05": {
+        "title": "Infraestructura VPS, cPanel y Hosting",
+        "desc": "Aprovisionamiento de servidores dedicados/VPS en Linux y NixOS, administración integral de cPanel/WHM, ajuste de Nginx/PHP-FPM y SSL/DNS."
+      },
+      "0x06": {
+        "title": "Seguridad, Hardening y Herramientas MCP",
+        "desc": "Auditorías de código, escaneo de malware y vulnerabilidades, herramientas antivirus propias y servidores de inspección bajo el protocolo MCP."
+      }
+    },
+    "stackCategories": {
+      "cat1": "Lenguajes y Runtimes",
+      "cat2": "Web, CMS y Frameworks",
+      "cat3": "Bases de Datos y Búsqueda Vectorial",
+      "cat4": "Arneses de IA y Orquestación Agéntica",
+      "cat5": "Infraestructura, Servidores y DevSecOps"
+    }
   },
   "projects": {
     "heading": "# proyectos",
@@ -120,123 +157,580 @@
     "techStack": "Stack Tecnológico",
     "timeline": "Cronograma y Roadmap",
     "repository": "Repositorio",
-    "photon-core": {
-      "tagline": "Simulación de Almacenamiento Óptico 5D",
-      "description": "Framework de simulación de física óptica de alto rendimiento en Rust para almacenamiento volumétrico de datos 5D en cristales de sílice fundida. Modela birrefringencia por láser de femtosegundo, crosstalk espacial 3D, corrección de errores Reed-Solomon y esteganografía multidimensional. Alcanza un rendimiento de codificación >470 MB/s. Desarrollado con agentes de IA y validación humana.",
-      "t0": "Modelo matemático inicial y definición de voxel fotónico",
-      "t1": "Integración de ECC Reed-Solomon y simulación de crosstalk espacial 3D",
-      "t2": "Ocultación de datos esteganográficos y lanzamiento del kit de herramientas CLI",
-      "t3": "Hoja de ruta: Reconstrucción de señales basada en deep learning"
+    "flagship": "★ INSIGNIA",
+    "filter": {
+      "all": "Todos",
+      "production": "Producción e Industria (10+ años)",
+      "opensource": "Proyectos Personales y Deep Tech"
+    },
+    "section": {
+      "production": "// 01. Trabajo en Producción y Experiencia Laboral (10+ años)",
+      "opensource": "// 02. Proyectos Personales y Deep Tech Open Source"
+    },
+    "status": {
+      "production": "En producción",
+      "active": "Activo",
+      "beta": "Beta",
+      "prototype": "Prototipo",
+      "hibernating": "En hibernación",
+      "archived": "Archivado"
+    },
+    "btn": {
+      "showDetails": "Ver Arquitectura y Métricas",
+      "hideDetails": "Ocultar Detalles",
+      "viewRepo": "Ver Repositorio",
+      "visitDemo": "Demo en vivo / Web",
+      "readStudy": "Leer Estudio / Artículo",
+      "requestAudit": "Solicitar Acceso de Auditoría",
+      "auditSubject": "Solicitud de Acceso de Auditoría"
+    },
+    "label": {
+      "architecture": "Arquitectura y Decisiones Técnicas",
+      "stack": "Stack Tecnológico Completo",
+      "metrics": "Métricas de Rendimiento y Resultados",
+      "research": "Estudios Científicos y Noticias Tecnológicas (Memoria 5D en Vidrio)",
+      "researchDesc": "Publicaciones e hitos científicos mundiales que respaldan la viabilidad teórica de este modelo de simulación y su hoja de ruta:",
+      "timeline": "Cronograma e Hitos Clave"
     },
     "xavier2": {
-      "tagline": "Núcleo de Memoria para IA",
-      "description": "Núcleo de memoria persistente local para agentes de IA implementado en Rust. Microservicio encapsulado en Docker que proporciona almacenamiento vectorial, índice de búsqueda semántica y grafos de conocimiento unificados. Co-diseñado con agentes de IA bajo supervisión humana dinámica.",
-      "t0": "Concepto inicial y diseño de la capa de almacenamiento",
-      "t1": "Lanzamiento beta v0.1 - Operaciones CRUD y endpoints REST",
-      "t2": "v0.2.x - Vector search indices y contenedorización Docker",
-      "t3": "Hoja de ruta: Integración de bases de datos de grafos y enrutamiento de contexto"
+      "name": "Xavier",
+      "tagline": "Núcleo de Memoria Cognitiva para IA",
+      "companyOrContext": "SouthWest AI Labs",
+      "period": "2025 - Presente",
+      "description": "Núcleo de memoria cognitiva persistente y local para agentes de IA, construido en Rust. Microservicio contenedorizado en Docker que ofrece almacenamiento vectorial, índice de búsqueda semántica HNSW y grafos de conocimiento unificados.",
+      "architecture": "Motor nativo en Rust con SQLite-vec y pgvector. Búsqueda vectorial por similitud coseno con embeddings locales sin dependencia de la nube externa. APIs REST y RPC de alta velocidad.",
+      "metrics": [
+        "Latencia de búsqueda <10ms en índices locales",
+        "Sin dependencia de la nube: 100% en el dispositivo",
+        "Integración unificada con Hermes y Gestalt"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q4",
+          "label": "Diseño arquitectónico y capa de persistencia vectorial en Rust"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Lanzamiento v0.1 - Operaciones CRUD, embeddings locales y endpoints REST"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "v0.2.x - Índices HNSW, contenedorización Docker y memoria episódica"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Integración de grafos semánticos y enrutamiento de contexto"
+        }
+      ]
     },
     "isar-agent-memory": {
       "name": "isar_agent_memory",
-      "tagline": "Memoria de Grafos y Vectores en Isar DB",
+      "tagline": "Memoria de Grafos y Vectores Semánticos en Isar DB",
       "companyOrContext": "Memoria de IA Open Source",
       "period": "2026 - Presente",
-      "description": "Motor de memoria semántica vectorial y basada en grafos para Dart & Flutter. Inspirado en Cognee y Graphiti, corre 100% en dispositivo sobre Isar Database, ofreciendo embeddings semánticos de alta velocidad y recorrido de grafos de conocimiento para agentes móviles sin depender de la nube.",
-      "t0": "Diseño arquitectónico e integración de almacenamiento vectorial en Isar",
-      "t1": "Recorrido de grafos bidireccionales e indexación de embeddings locales",
-      "t2": "Optimización multiplataforma móvil (Android e iOS)"
+      "description": "Motor embebido de memoria semántica vectorial y basada en grafos para Dart y Flutter. Inspirado en Cognee y Graphiti, funciona 100% en el dispositivo sobre Isar Database y ofrece embeddings semánticos de alta velocidad y recorrido de grafos de conocimiento para agentes de IA móviles y edge sin depender de la nube.",
+      "architecture": "Paquete nativo Dart/Flutter con almacenamiento persistente en Isar DB. Embeddings con similitud coseno HNSW en tiempo real y enlaces bidireccionales entre nodos del grafo en el dispositivo.",
+      "metrics": [
+        "100% en el dispositivo, sin latencia de nube",
+        "Búsqueda vectorial local en menos de 5ms sobre Isar DB",
+        "Recuperación en grafos semánticos para agentes de IA móviles"
+      ],
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Arquitectura e integración de almacenamiento vectorial en Isar"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Recorrido bidireccional de grafos e indexación de embeddings locales"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Optimización móvil multiplataforma (Android e iOS)"
+        }
+      ]
+    },
+    "gitcore": {
+      "name": "GitCore",
+      "tagline": "Orquestador Autónomo Multiagente para Git/GitHub",
+      "companyOrContext": "SouthWest AI Labs",
+      "period": "2026 - Presente",
+      "description": "Arnés operativo y orquestador determinista para agentes de codificación autónomos (Claude Code, OpenCode, Codex). Automatiza la creación de issues con especificaciones formales, lotes de microfragmentación con islas de archivos disjuntas y validación adversarial de PRs.",
+      "architecture": "Arquitectura desacoplada en Rust y scripts de automatización CLI. Sistema de islas de archivos disjuntas para evitar conflictos de merge en ejecuciones paralelas masivas.",
+      "metrics": [
+        "Hasta 15 tareas autónomas en paralelo",
+        "100% de trazabilidad con issues canónicos",
+        "0 conflictos en el merge secuencial"
+      ],
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Protocolo inicial de issues y trazabilidad de agentes"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Wave Operations: microfragmentación y lotes de 15 microtareas"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Integración con Hermes Gateway y auditoría previa a la delegación"
+        },
+        {
+          "date": "2026 Q4",
+          "label": "Hoja de ruta: Enjambre distribuido P2P multirrepositorio"
+        }
+      ]
     },
     "gestalt": {
-      "tagline": "Orquestador de Agentes",
-      "description": "Orquestador de enjambres autónomos y enrutamiento inteligente de agentes multi-rol por línea de comandos (CLI) en Rust. Usa SurrealDB para persistencia de estados, enrutamiento de tareas basado en roles y protocolos personalizados de comunicación inter-agente. Co-diseñado y testeado a través de sandboxes automatizados.",
-      "t0": "Prototipo - Enrutamiento de tareas con agente único y esquema SurrealDB",
-      "t1": "Capa de coordinación multi-agente y ejecución dinámica desde CLI",
-      "t2": "Hoja de ruta: Inteligencia de enjambre descentralizada",
-      "t3": "Hoja de ruta: Lanzamiento de producción multi-tenant"
+      "name": "Gestalt",
+      "tagline": "CLI Orquestador de Enjambres Multiagente",
+      "companyOrContext": "SouthWest AI Labs",
+      "period": "2025 - Presente",
+      "description": "Orquestador de enjambres autónomos y enrutamiento de agentes multirrol por línea de comandos en Rust. Usa SurrealDB para persistir estados, enrutamiento de tareas basado en roles y protocolos propios de comunicación entre agentes.",
+      "architecture": "CLI nativa en Rust con integración asíncrona Tokio. Persistencia de grafos y estados en SurrealDB. Sandboxes deterministas para probar código generado por LLM.",
+      "metrics": [
+        "Ejecución de agentes en sandboxes aislados",
+        "Persistencia reactiva de estados en SurrealDB",
+        "Enrutamiento dinámico según la especialidad del dominio"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q4",
+          "label": "Prototipo y esquema de estados en SurrealDB"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Capa de coordinación multiagente y ejecución dinámica desde CLI"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Integración de bucle continuo con la memoria Xavier"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Inteligencia de enjambre descentralizada"
+        }
+      ]
     },
-    "nvc": {
-      "tagline": "Asistente de Voz Offline",
-      "description": "Asistente de voz local de alto rendimiento combinando un motor de audio en Rust y una interfaz moderna en Flutter mediante Flutter Rust Bridge. Realiza captura de audio multiplataforma en tiempo real mediante cpal y reconocimiento de voz (Speech-to-Text) offline mediante Vosk, validado por arneses de LLM.",
-      "t0": "Arquitectura modular del núcleo Rust e integración de bibliotecas nativas",
-      "t1": "Captura de audio en tiempo real cpal y streaming de transcripción Vosk",
-      "t2": "Hoja de ruta: Conexión FFI Flutter Rust Bridge e integración de interfaz en vivo",
-      "t3": "Hoja de ruta: Canalización local de LLM (whisper/llama.cpp)"
+    "photon-core": {
+      "name": "Photon-Core",
+      "tagline": "Simulación de Memoria Óptica 5D (PoC) e Investigación Académica",
+      "companyOrContext": "Investigación Universitaria y Hoja de Ruta del Laboratorio SWAL",
+      "period": "2025 - 2026",
+      "description": "Investigación universitaria y propiedad intelectual de mi autoría que sirven como fundamento científico y hoja de ruta para que SouthWest AI Labs experimente con futuras capacidades de almacenamiento volumétrico ultradenso. Prueba de concepto (PoC) y software de simulación en Rust que modela la física óptica de pulsos láser de femtosegundo en sílice fundida, ECC Reed-Solomon, birrefringencia y mitigación de crosstalk 3D.",
+      "architecture": "Simulador determinista en Rust que modela la interacción física entre la luz y el vidrio de sílice fundida: el retardo óptico del eje lento y la orientación del eje óptico como 2 dimensiones adicionales a los ejes espaciales (X,Y,Z). Incluye paralelismo con Rayon que evalúa tasas teóricas de codificación >470 MB/s y ECC Reed-Solomon entrelazado.",
+      "metrics": [
+        "Simulación matemática y software PoC de mi autoría",
+        "Rendimiento computacional de codificación >470 MB/s",
+        "Tolerancia al crosstalk espacial 3D >30% con ECC Reed-Solomon",
+        "Base de investigación para la hoja de ruta física de SWAL"
+      ],
+      "researchLinks": [
+        {
+          "title": "Almacenamiento de datos 5D en vidrio (ORC Southampton: 360 TB y supervivencia de miles de millones de años)",
+          "source": "Centro de Investigación en Optoelectrónica de la Universidad de Southampton"
+        },
+        {
+          "title": "Project Silica: almacenar datos en vidrio durante miles de años con láser ultrarrápido",
+          "source": "Microsoft Research"
+        },
+        {
+          "title": "Almacenamiento óptico de datos 5D de alta velocidad con láser ultrarrápido en sílice fundida",
+          "source": "Optica Publishing Group y SPIE"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q4",
+          "label": "Modelo matemático inicial y definición del vóxel fotónico"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Integración de ECC Reed-Solomon y simulación de crosstalk 3D"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Ocultación esteganográfica de datos y lanzamiento del kit de herramientas CLI"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Reconstrucción de señales asistida por deep learning"
+        }
+      ]
+    },
+    "edge-mesh": {
+      "name": "edge-mesh",
+      "tagline": "Red Mesh P2P con CRDT y Criptografía Post-Cuántica",
+      "companyOrContext": "SouthWest AI Labs",
+      "period": "2025 - Presente",
+      "description": "Biblioteca de comunicación de red punto a punto (P2P) con tipos de datos replicados libres de conflictos (CRDT) e identidad criptográfica post-cuántica basada en ML-DSA-65.",
+      "architecture": "Topología descentralizada punto a punto sin servidor central. Tipos de datos replicados libres de conflictos (Yjs/Automerge) para sincronización determinista en condiciones de red hostiles.",
+      "metrics": [
+        "Sin dependencia de un servidor central",
+        "Criptografía ML-DSA-65 resistente a ataques post-cuánticos",
+        "Latencia P2P <15ms"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q3",
+          "label": "Diseño del protocolo de descubrimiento P2P"
+        },
+        {
+          "date": "2025 Q4",
+          "label": "Implementación del esquema CRDT y resolución de bifurcaciones"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Adopción del estándar criptográfico post-cuántico ML-DSA-65"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: SDK móvil para Android e iOS"
+        }
+      ]
     },
     "orion": {
+      "name": "OrionHealth",
       "tagline": "Ecosistema de Salud Offline-First",
-      "description": "Aplicación de seguimiento de salud personal sin conexión a internet construida con Flutter y Dart. Almacenamiento local SQLite encriptado, motor de sincronización de datos en segundo plano y panel interactivo de analíticas.",
-      "t0": "Inicio en Flutter, modelos de datos y esquemas locales",
-      "t1": "Almacenamiento offline-first con base de datos SQLite encriptada",
-      "t2": "Núcleo del motor de sincronización y analíticas en panel de control",
-      "t3": "Hoja de ruta: Sincronización descentralizada en la nube GA"
+      "companyOrContext": "HealthTech",
+      "period": "2025 - 2026",
+      "description": "Aplicación 100% offline-first de seguimiento de salud personal y métricas clínicas. Almacenamiento local SQLite cifrado, motor de sincronización en segundo plano y panel analítico interactivo.",
+      "architecture": "Flutter y Dart con base de datos SQLite cifrada en el dispositivo (SQLCipher). Sincronización resiliente con reconciliación de datos sin conexión y estándares de privacidad SSI.",
+      "metrics": [
+        "Datos 100% cifrados en el dispositivo",
+        "Funcionamiento continuo sin conexión",
+        "Panel clínico interactivo"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q4",
+          "label": "Modelado clínico y arquitectura Flutter offline-first"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Persistencia cifrada con SQLite y esquemas seguros"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Motor de sincronización en segundo plano y analítica"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Sincronización descentralizada P2P"
+        }
+      ]
     },
     "worldexams": {
-      "tagline": "Plataforma Offline-First de Preparación de Exámenes",
-      "description": "Plataforma de alto rendimiento para preparación y simulacros de exámenes estandarizados (Saber 11 / Saber Pro) construida con Astro, Svelte y Cloudflare Workers. Simuladores de examen 100% offline y métricas instantáneas.",
-      "t0": "Motor de simulación de exámenes y modelado de datos de bancos de preguntas",
-      "t1": "Test-runner interactivo en Svelte y almacenamiento offline con IndexedDB",
-      "t2": "Lanzamiento v1.0.0 - Despliegue en producción de SaberParaTodos",
-      "t3": "Hoja de ruta: Feedback personalizado y análisis de debilidades por IA"
+      "name": "WorldExams (SaberParaTodos)",
+      "tagline": "Plataforma Offline-First de Preparación para Exámenes Estandarizados",
+      "companyOrContext": "EdTech y Open Source",
+      "period": "2025 - Presente",
+      "description": "Producto de prioridad #1: portal regional hispanohablante de preparación para exámenes que cubre 20 países (ICFES Saber 11 / Saber Pro y equivalentes nacionales), más un Campus LMS institucional en campus.saberparatodos.space. Construido con Astro, Svelte y Cloudflare Workers, respaldado por Cloudflare D1 y facturación con Wompi.",
+      "architecture": "Runtime de contenido Astro 6 combinado con widgets reactivos Svelte 5. Despliegue edge en Cloudflare Workers y Pages con caché IndexedDB en el cliente para ejecutar exámenes 100% sin conexión.",
+      "metrics": [
+        "Portal regional que atiende 20 países hispanohablantes",
+        "Campus LMS institucional (campus.saberparatodos.space)",
+        "Capa de datos en Cloudflare D1 e integración de facturación con Wompi",
+        "Simulacro de examen 100% offline-first",
+        "Navegación entre preguntas y guardado de estado en menos de 100ms",
+        "Arquitectura de runtime multipaís y multitenant"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q3",
+          "label": "Motor de simulación de exámenes y modelado de datos de bancos de preguntas"
+        },
+        {
+          "date": "2025 Q4",
+          "label": "Ejecutor de pruebas interactivo en Svelte y almacenamiento offline en IndexedDB"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Lanzamiento v1.0.0 - Despliegue en producción de SaberParaTodos"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Retroalimentación personalizada de preguntas con IA"
+        }
+      ]
     },
     "shelf": {
-      "tagline": "POS e Inventario P2P Descentralizado con Criptografía Post-Cuántica",
-      "description": "Distributed inventory with CRDT mesh synchronization. Offline-first, peer-to-peer point of sale (POS) and inventory management platform. Combines WebRTC mesh synchronization, CRDT conflict resolution (Yjs), and Zero-Knowledge cryptographic vault.",
-      "t0": "Núcleo CRUD de POS e inventarios, escáner de códigos de barra y PWA",
-      "t1": "Red mesh WebRTC P2P y sincronización de estado Yjs CRDT",
-      "t2": "Bóveda cifrada con KDF post-cuántico NIST y sobres firmados",
-      "t3": "Hoja de ruta: Ruteo mesh multitienda e impresoras térmicas Bluetooth"
+      "name": "Shelf",
+      "tagline": "POS e Inventario P2P Local-First con Criptografía Post-Cuántica",
+      "companyOrContext": "Retail y Edge Computing",
+      "period": "2025 - Presente",
+      "description": "Inventario distribuido con sincronización CRDT en malla. Plataforma offline-first y punto a punto de punto de venta (POS) y gestión de inventario. Combina sincronización mesh por WebRTC, resolución de conflictos CRDT (Yjs) y una bóveda criptográfica Zero-Knowledge.",
+      "architecture": "React 19 con CRDT de Yjs para sincronización multidispositivo sin conflictos sobre mesh WebRTC. Capa de seguridad criptográfica post-cuántica para el cifrado de la bóveda en reposo y el transporte en sobres firmados.",
+      "metrics": [
+        "Sin dependencia de la nube: funciona 100% sin conexión",
+        "Criptografía post-cuántica del NIST (ML-KEM-768 y ML-DSA-65)",
+        "Sincronización punto a punto instantánea por WebRTC"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q3",
+          "label": "CRUD central de POS e inventario, escaneo de códigos de barras y PWA offline"
+        },
+        {
+          "date": "2025 Q4",
+          "label": "Red mesh WebRTC P2P e integración de sincronización de estado con CRDT de Yjs"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Derivación de bóveda criptográfica post-cuántica NIST y sobres firmados"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Enrutamiento mesh entre varias tiendas e impresoras térmicas"
+        }
+      ]
     },
     "gos": {
-      "tagline": "Descubrimiento Culinario PWA",
-      "description": "Estándar PWA monorepo para exploración culinaria y reseñas offline-first. Cuenta con un sistema de diseño integrado, descubrimiento de restaurantes, escaneo de menús automatizado y reseñas de la comunidad construido con Flutter & PWA.",
-      "t0": "Inicio del monorepo y núcleo del sistema de diseño unificado",
-      "t1": "PWA shell, service workers y almacenamiento local offline",
-      "t2": "Lanzamiento beta con reseñas colaborativas y escaneo de menús",
-      "t3": "Hoja de ruta: Recomendaciones gastronómicas personalizadas por IA"
+      "name": "GOS (Gastronomic Open Standard)",
+      "tagline": "Estándar Abierto Gastronómico y Plataforma de Conocimiento Culinario",
+      "companyOrContext": "Estándar Abierto y FoodTech",
+      "period": "2025 - Presente",
+      "description": "Estándar abierto y ecosistema PWA offline-first para conocimiento culinario estructurado, esquemas de recetas estandarizados y exploración culinaria con sistema de diseño integrado.",
+      "architecture": "Definiciones de datos estandarizadas con JSON Schema, generación de documentación estática y dinámica con Astro y clientes móviles de exploración multiplataforma en Flutter/PWA.",
+      "metrics": [
+        "Especificación estandarizada de esquemas culinarios",
+        "Exploración y búsqueda de recetas offline-first",
+        "Interfaz PWA adaptable y multiplataforma"
+      ],
+      "timeline": [
+        {
+          "date": "2025 Q2",
+          "label": "Especificación del esquema JSON culinario y base del sistema de diseño"
+        },
+        {
+          "date": "2025 Q4",
+          "label": "Estructura PWA offline-first e indexación de datos del catálogo"
+        },
+        {
+          "date": "2026 Q1",
+          "label": "Lanzamiento v0.3.0 - Estándar comunitario y cliente explorador"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Análisis nutricional con IA e integración con inventario de cocina"
+        }
+      ]
     },
     "vulnerability-atlas": {
       "name": "Vulnerability-Atlas",
-      "tagline": "Inteligencia de Parches de Seguridad Linux Basada en Evidencia",
-      "companyOrContext": "Ciberseguridad & Kernel Research",
+      "tagline": "Inteligencia de Parches de Seguridad Linux Vinculada a Evidencia",
+      "companyOrContext": "Ciberseguridad e Investigación del Kernel",
       "period": "2026 - Presente",
-      "description": "Memoria de parches de seguridad para Linux con enlace a evidencia verificable: grafo temporal, esquemas portables JSON/SQL e investigación en recuperación de código. Asocia vulnerabilidades CVE directamente con diffs de commits, scripts de reproducción y líneas de tiempo de parcheo.",
-      "t0": "Esquema de grafos temporales y parser de evidencia CVE",
-      "t1": "Linaje de parches del kernel Linux y exportación a bases portables",
-      "t2": "Lanzamiento del visualizador web interactivo en GitHub Pages"
-    },
-    "fize": {
-      "name": "Fize",
-      "tagline": "Sistema Operativo Gastronómico & Kitchen OS",
-      "companyOrContext": "SWAL SaaS",
-      "period": "2026 - Producción",
-      "description": "Local-first restaurant POS & KDS with TOFU public key sovereign menu publishing.",
-      "architecture": "Astro SSR en Cloudflare Workers + Svelte 5 + sincronización local CRDT con Edge-Mesh + WebSockets para cocina.",
+      "description": "Memoria de parches de seguridad de Linux vinculada a evidencia que combina grafos de conocimiento temporales, esquemas portables JSON/SQL e investigación en recuperación semántica de código. Relaciona vulnerabilidades CVE directamente con diffs de commits verificables, scripts de reproducción y cronologías de parches.",
+      "architecture": "Pipeline en Python con mapeo en grafo de conocimiento temporal, almacenamiento portable SQLite/JSON y embeddings de recuperación de código para analizar parches de seguridad del kernel y del espacio de usuario de Linux.",
       "metrics": [
-        "Despliegue serverless global en fize.swal.network",
-        "Modo offline-first completo: la cocina nunca se detiene",
-        "0% comisiones en pedidos directos por WhatsApp"
+        "Vinculación de evidencia de parches 100% verificable",
+        "Grafo temporal y linaje de vulnerabilidades",
+        "Motor de exportación portable JSON/SQL"
       ],
-      "t0": "Diseño de comandas y catálogo de platos",
-      "t1": "Kitchen Display System (KDS) interactivo en tiempo real",
-      "t2": "Despliegue en Cloudflare Workers y dominio fize.swal.network",
-      "t3": "Hoja de ruta: Facturación electrónica automática DIAN"
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Esquema de grafo temporal y parser de evidencia CVE"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Linaje de parches del kernel Linux y exportación a base de datos portable"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Lanzamiento del visualizador web interactivo en GitHub Pages"
+        }
+      ]
     },
     "gara-g": {
       "name": "GARA-G",
-      "tagline": "Gestión de Flotas & Taller Mecánico 3D",
+      "tagline": "Movilidad Local-First y Red Mesh V2V",
+      "companyOrContext": "Tecnología de Movilidad",
+      "period": "2026",
+      "description": "Gestión de flotas y visualizador 3D de vehículos. Red de movilidad local-first y mesh vehicular (V2V) con telemetría en tiempo real, copiloto de IA y marketplace punto a punto para el sector automotriz.",
+      "architecture": "Backbone en Rust para procesar telemetría automotriz y frontend móvil en Flutter. Protocolo mesh vehicular para alertas de tráfico sin cobertura celular.",
+      "metrics": [
+        "Telemetría vehicular de baja latencia",
+        "Copiloto de IA en el dispositivo para diagnóstico automotriz"
+      ],
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Arquitectura del protocolo de telemetría vehicular"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Integración del copiloto de IA para diagnóstico OBD-II"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Hoja de ruta: Mesh entre vehículos en ruta"
+        }
+      ]
+    },
+    "fize": {
+      "name": "Fize",
+      "tagline": "POS Gastronómico y Sistema Operativo de Cocina",
       "companyOrContext": "SWAL SaaS",
       "period": "2026 - Producción",
-      "description": "Fleet management and 3D vehicle visualizer. DePIN mobility network and vehicle mesh (V2V) with real-time telemetry, AI co-pilot, and decentralized marketplace for automotive sector.",
-      "architecture": "Cloudflare Workers SSR + Base de datos relacional D1 (SQL) + Bóveda R2 de pólizas + Three.js.",
+      "description": "POS y KDS para restaurantes local-first con publicación soberana de menús mediante claves públicas TOFU.",
+      "architecture": "Astro SSR en Cloudflare Workers + Svelte 5 + sincronización local CRDT vía Edge-Mesh + WebSockets para la pantalla de cocina.",
       "metrics": [
-        "Despliegue edge serverless en gara-g.swal.network",
-        "Base de datos D1 relacional con zero cold-starts",
-        "Inspección vehicular y despiece 3D en el navegador"
+        "1.103 pruebas unitarias/de integración + 94 pruebas E2E con Playwright",
+        "Despliegue serverless global en el edge en fize.swal.network",
+        "Modo offline-first completo: los pedidos de cocina nunca se detienen",
+        "0% de comisión de plataforma en pedidos directos de clientes por WhatsApp"
       ],
-      "t0": "Modelado de datos de órdenes de servicio y vehículos",
-      "t1": "Motor 3D en Three.js para despiece y selección de daños",
-      "t2": "Despliegue SSR en Cloudflare Workers y D1",
-      "t3": "Hoja de ruta: Telemetría OBD-II directa vía Bluetooth"
+      "timeline": [
+        {
+          "date": "2026 Q1",
+          "label": "Arquitectura del esquema de datos de menús y pedidos"
+        },
+        {
+          "date": "2026 Q2",
+          "label": "Sistema interactivo de pantalla de cocina (KDS) en tiempo real"
+        },
+        {
+          "date": "2026 Q3",
+          "label": "Despliegue en producción en Cloudflare Workers (fize.swal.network)"
+        }
+      ]
+    },
+    "tripro-mining": {
+      "name": "Tripro SPA (Chile)",
+      "tagline": "IoT Industrial, Telemetría Minera y Paneles en Tiempo Real",
+      "companyOrContext": "Servicios Eléctricos Industriales y Minería",
+      "period": "2025 - 2026",
+      "description": "Desarrollo de software y plataformas de monitoreo que conectan sensores de maquinaria minera pesada con paneles web en tiempo real. Construcción de canales de ingesta de datos de planta a la nube para analítica predictiva y desarrollo de aplicaciones web con pasarelas de pago.",
+      "architecture": "Stack moderno con Astro, Next.js, React, PostgreSQL y Tailwind CSS. Pipelines de datos con Python, n8n y Node.js con bots de alertas en Telegram y creación automatizada de issues de soporte.",
+      "metrics": [
+        "Monitoreo continuo de sensores en plantas mineras",
+        "Conversión de telemetría en bruto en analítica predictiva",
+        "Aplicación web CGP San Patricio desplegada con la pasarela de pagos Flow"
+      ],
+      "timeline": [
+        {
+          "date": "Jun. 2025 - Oct. 2025",
+          "label": "Sitio con Astro + Flow, aplicación web CGP San Patricio y bot de soporte multisitio con n8n/Python"
+        },
+        {
+          "date": "Ene. 2026 - May. 2026",
+          "label": "Plataforma de telemetría IoT con sensores mineros e IA ligera para optimización energética"
+        }
+      ]
+    },
+    "smartax-mobile": {
+      "name": "Restrepo y Londoño / Smartax",
+      "tagline": "Consumo de Datos por API, Validación en Google Play y Arquitectura WordPress",
+      "companyOrContext": "Firma de Asesoría Tributaria y Jurídica",
+      "period": "2021 - 2025",
+      "description": "Integración de APIs para consumo de datos con el CMS WordPress y preparación técnica de la aplicación móvil para cumplir las normas y directivas de validación vigentes de Google Play Store y publicarla con éxito. Arquitectura y desarrollo de plugins PHP propios para herramientas corporativas.",
+      "architecture": "Capa de consumo de APIs REST conectada al CMS WordPress. Actualización técnica a las directivas de seguridad de Android/Google Play, gestión de permisos, generación de reportes PDF y desarrollo de plugins PHP para cálculos tributarios.",
+      "metrics": [
+        "Validación y aprobación exitosa en Google Play Store",
+        "Integración fluida de APIs REST para sincronizar contenido",
+        "Plugins PHP a medida para lógica tributaria y reportes"
+      ],
+      "timeline": [
+        {
+          "date": "Oct. 2021 - Sep. 2022",
+          "label": "Desarrollo web B2B, plugins PHP a medida y administración web corporativa"
+        },
+        {
+          "date": "Ene. 2025 - May. 2025",
+          "label": "Integración de API de datos, cumplimiento de políticas de Google Play y proceso de publicación"
+        }
+      ]
+    },
+    "siesa-ecommerce": {
+      "name": "Siesa Ecommerce (E-Solutions)",
+      "tagline": "E-Commerce Empresarial B2B/B2C e Infraestructura en la Nube",
+      "companyOrContext": "E-Solutions / Siesa",
+      "period": "2019 - 2020",
+      "description": "Desarrollo de funcionalidades escalables para plataformas de e-commerce empresarial B2B y B2C. Construcción desde cero de un módulo de calendario logístico a medida para programar despachos y gestión de infraestructura de servidores Linux (CentOS 7).",
+      "architecture": "Backend PHP con el framework Yii2 y frontend reactivo en Angular. Administración de servidores LAMP desde la terminal Linux, automatización de pipelines CI/CD con Git, certificados SSL, VPN y gestión de reglas de firewall.",
+      "metrics": [
+        "Módulo de calendario logístico en producción",
+        "Aprovisionamiento de servidores LAMP en Linux CentOS 7",
+        "Manuales operativos y estandarización técnica"
+      ],
+      "timeline": [
+        {
+          "date": "Oct. 2019 - Ene. 2020",
+          "label": "Desarrollo del módulo de calendario logístico y funciones de e-commerce"
+        },
+        {
+          "date": "Feb. 2020 - Abr. 2020",
+          "label": "Aprovisionamiento de servidores en la nube, automatización CI/CD y hardening de seguridad"
+        }
+      ]
+    },
+    "logicalsoft-siip": {
+      "name": "LogicalSoft",
+      "tagline": "App Android SIIP Mobile, Analítica Retail y Escritorio con Electron",
+      "companyOrContext": "ERP, Signage y Analítica Retail",
+      "period": "2015 - 2019",
+      "description": "Desarrollo completo de la aplicación híbrida SIIP Mobile, publicada en Play Store con más de 15 vistas operativas (inventario, logística y acceso por QR). Construcción de aplicaciones web RIA en PHP/MySQL para la evaluación de centros comerciales y de una aplicación de escritorio en Electron con soporte sin conexión.",
+      "architecture": "Backend en PHP y MySQL con frontend en JavaScript y almacenamiento local IndexedDB para encuestas comerciales. Aplicación de escritorio multiplataforma con Electron, Node.js y ReactJS. Gestión en la nube en AWS y Google Cloud.",
+      "metrics": [
+        "Aplicación SIIP Mobile publicada en Play Store",
+        "Módulos de acceso rápido mediante códigos QR",
+        "Funcionamiento sin conexión con IndexedDB"
+      ],
+      "timeline": [
+        {
+          "date": "2015 - 2017",
+          "label": "Aplicaciones web RIA en PHP/MySQL, censo móvil con IndexedDB y escritorio con Electron"
+        },
+        {
+          "date": "2018",
+          "label": "Modernización de plataforma heredada y sprint de rendimiento"
+        },
+        {
+          "date": "2019",
+          "label": "Desarrollo de la app SIIP Mobile (PHP/JS/WebView) publicada en Play Store"
+        }
+      ]
+    },
+    "los-tres-editores": {
+      "name": "Los Tres Editores SAS",
+      "tagline": "Procedimientos PostgreSQL, Arquitectura Java EE y Servidores Debian",
+      "companyOrContext": "Editorial e Impresión a Gran Escala",
+      "period": "2013 - 2015",
+      "description": "Programación avanzada de bases de datos del lado del servidor con procedimientos almacenados, funciones y triggers en PostgreSQL. Desarrollo de componentes Java EE con iReport, módulos de reportes PDF dinámicos en PHP (FPDF) y mantenimiento de servidores Debian Linux.",
+      "architecture": "Base de datos relacional PostgreSQL con lógica de negocio encapsulada en procedimientos almacenados. Capa de servicios Java EE para generar reportes corporativos masivos y personalización del LMS Moodle.",
+      "metrics": [
+        "Optimización de consultas y triggers en PostgreSQL",
+        "Generación automatizada de reportes PDF masivos",
+        "Administración y estabilidad de servidores Debian"
+      ],
+      "timeline": [
+        {
+          "date": "2013 - 2014",
+          "label": "Documentación técnica de sistemas heredados y desarrollo de funciones PostgreSQL"
+        },
+        {
+          "date": "2014 - 2015",
+          "label": "Implementación Java EE, reportes con FPDF/iReport y administración de servidores Debian"
+        }
+      ]
+    },
+    "caseStudy": "Cronología 3D y caso de estudio",
+    "caseStudyAria": "Abrir la cronología 3D y el caso de estudio de WorldExams",
+    "swal-ui": {
+      "name": "@swal/ui",
+      "tagline": "Sistema de diseño y biblioteca de componentes para Svelte 5",
+      "companyOrContext": "SouthWest AI Labs",
+      "period": "2026 - Presente",
+      "description": "Sistema de diseño oficial de SouthWest AI Labs (SWAL): componentes de Svelte 5 construidos con runas y un tema CSS independiente del framework (Bone), publicado en npm bajo licencia Apache 2.0.",
+      "architecture": "Primitivas de interfaz con CSS encapsulado y sin dependencias en tiempo de ejecución. Compatible con islas de Astro y renderizado en servidor, con tipos de TypeScript e integración con Tailwind.",
+      "metrics": [
+        "Combinaciones de color verificadas con contraste WCAG 2.2 AA",
+        "Cero dependencias en tiempo de ejecución",
+        "Paquete complementario para Flutter generado a partir del tema CSS"
+      ],
+      "timeline": []
     }
   },
   "blog": {
@@ -267,13 +761,13 @@
     "listingTitleAccent": "Sistemas",
     "listingSubtitle": "Análisis técnicos, arquitecturas de sistemas, infraestructura de IA y metodologías de ingeniería agéntica en producción.",
     "readArticle": "Leer artículo →",
-    "paywallKicker": "Contenido premium — Flexible Sampling 10/mes gratis",
+    "paywallKicker": "Contenido premium — Muestreo flexible, 10 lecturas gratis al mes",
     "paywallTitle": "¿Quieres seguir leyendo sin límites?",
     "paywallBody": "Has usado tus 10 lecturas gratis este mes. Suscríbete para acceso ilimitado + plantillas canónicas + skills auditables.",
     "paywallCta": "Suscribirse →",
     "paywallHave": "¿Ya tienes acceso?",
     "paywallUnlock": "Desbloquear con código",
-    "paywallContinue": "Seguir leyendo (lead-in)"
+    "paywallContinue": "Seguir leyendo (introducción)"
   },
   "contact": {
     "heading": "# contacto",
@@ -292,7 +786,10 @@
   "footer": {
     "tagline": "Desarrollador Full-Stack Senior",
     "partOf": "Parte de",
-    "builtWith": "Construido con"
+    "builtWith": "Construido con",
+    "friendly": "Amigable para agentes y humanos",
+    "architecture": "Arquitectura local-first y nativa en Markdown",
+    "manifesto": "Diseñado para humanos, optimizado para agentes de codificación autónomos (Jules, Claude Code, Hermes, OpenCode)."
   },
   "locale": {
     "label": "Idioma",
@@ -335,7 +832,7 @@
     "fmtMod": "Modalidad",
     "fmtModV": "Videollamada 1 a 1 (Remota vía Meet)",
     "fmtLang": "Idiomas",
-    "fmtLangV": "Español / English / 中文 +7",
+    "fmtLangV": "Español / English",
     "fmtFol": "Enfoque",
     "fmtFolV": "Networking profesional, intercambio técnico y feedback mutuo",
     "topTitle": "Temas Frecuentes para Conversar",
@@ -356,7 +853,7 @@
     "m1t": "1. Auditoría Agéntica en 1 Paso",
     "m1d": "Tu agente local (Claude Code, Hermes, Jules) inspecciona de forma autónoma el hardware, repositorios y variables sin transmitir secretos ni requerir formularios manuales.",
     "m2Label": "02 / ANÁLISIS",
-    "m2t": "2. Balance de Latencia, Ruteo & Tokens",
+    "m2t": "2. Balance de Latencia, Ruteo & Contexto LLM",
     "m2d": "Diagnóstico de cuotas y asignación inteligente de modelos (modelos rápidos para triage/lints vs. modelos de frontera para razonamiento arquitectónico).",
     "m3Label": "03 / SKILLS",
     "m3t": "3. Generación Canónica de SKILL.md",
@@ -399,5 +896,36 @@
     "mailFooter1": "Modalidad: 1 reunión semanal de networking/asesoría (Viernes), planificada con 1 semana de antelación.",
     "mailFooter2": "Herramientas / Ecosistema: Hermes, OpenClaw, GitCore, Gestalt, Jules, Ollama/vLLM",
     "fmtLangNote": "Plataformas de traducción disponibles para facilitar la comunicación. Si no hablas español, la reunión se realiza en inglés."
+  },
+  "resources": {
+    "badgeFriendly": "🤖 Amigable para agentes y humanos",
+    "badgeMarkdown": "⚡ Nativo en Markdown y Zero-Drift",
+    "badgeClient": "🔒 100% en el cliente / Solo lectura",
+    "title": "Recursos, Skills y Protocolos Agénticos",
+    "introLead": "Colección canónica de especificaciones, directivas",
+    "introMid": "y prompts de diagnóstico diseñados para que los consuman tanto desarrolladores como agentes autónomos de codificación",
+    "catalog": "Catálogo de Skills Canónicos",
+    "count": "3 skills disponibles · Formato Markdown (.md)",
+    "viewOnGitHub": "Ver en GitHub",
+    "copied": "✓ ¡Copiado .md!",
+    "copyForAgent": "📋 Copiar para Agente (.md)",
+    "compatibility": "Compatibilidad:",
+    "skills": {
+      "pre-meet-diagnostic": {
+        "title": "Skill de Diagnóstico de Pipeline y Hardware Pre-Meet",
+        "tag": "DIAGNÓSTICO Y AUDITORÍA",
+        "description": "Permite a cualquier agente local (Claude Code, Hermes, Jules, OpenCode) auditar de forma autónoma el hardware, los repositorios, las dependencias y la configuración .env sin exponer secretos ni requerir el ingreso manual de datos."
+      },
+      "swal-issue-contract": {
+        "title": "Protocolo Canónico de Issues como Contrato para Agentes de Codificación",
+        "tag": "ORQUESTACIÓN DE AGENTES",
+        "description": "Plantilla y protocolo canónico para formular issues de alta precisión con criterios de aceptación verificables por comando y lotes disjuntos para microtareas paralelas."
+      },
+      "model-routing-strategy": {
+        "title": "Ruteo Inteligente Multiproveedor y Presupuesto de Cómputo LLM",
+        "tag": "COSTO Y CONTEXTO LLM",
+        "description": "Estrategia determinista de ruteo inteligente de modelos LLM: asignación de tareas rápidas y lints a modelos ligeros y del razonamiento arquitectónico denso a modelos de frontera."
+      }
+    }
   }
 }

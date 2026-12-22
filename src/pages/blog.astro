@@ -15,6 +15,12 @@ for (const entry of localeEntries) {
   localeIndex[slug] ??= {};
   localeIndex[slug][entry.data.locale] = { title: entry.data.title, excerpt: entry.data.excerpt };
 }
+for (const { id, data } of posts) {
+  if (data.titleEn && data.excerptEn) {
+    localeIndex[id] ??= {};
+    localeIndex[id].en ??= { title: data.titleEn, excerpt: data.excerptEn };
+  }
+}
 ---
 
 <Layout>

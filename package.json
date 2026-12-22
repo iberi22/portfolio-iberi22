@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.0.1",
   "private": true,
-  "description": "Brahyan Belalcázar (iberi22) - Full-Stack Engineer & AI Orchestration Portfolio",
+  "description": "Brahyan Belalcazar (iberi22) - Full-Stack Engineer & AI Orchestration Portfolio",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

@@ -53,7 +53,7 @@
           if (item?.title) {
             const h1 = document.querySelector<HTMLElement>('[data-blog-title]');
             if (h1) h1.textContent = item.title;
-            const marker = ' | Brahyan Belalcázar (iberi22)';
+            const marker = ' | Brahyan Belalcazar (iberi22)';
             if (document.title.includes(marker)) document.title = item.title + marker;
             const excerpt = item.excerpt ?? '';
             const pageUrl = window.location.href;

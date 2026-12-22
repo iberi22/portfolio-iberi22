@@ -5,7 +5,7 @@
 
   type LocaleCopy = { title: string; excerpt: string };
   let { posts = [] }: { posts?: Array<{ slug: string; title: string; excerpt: string; date: string; tags: string[]; draft: boolean; locales?: Record<string, LocaleCopy> }> } = $props();
-  let locale = $state('es');
+  let locale = $state('en');
 
   onMount(() => {
     locale = getCurrentLocale();

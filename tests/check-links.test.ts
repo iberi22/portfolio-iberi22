@@ -35,6 +35,14 @@ describe('check-links', () => {
     expect(checkLinks(dist, BASE)).toEqual({ pages: 3, checked: 3, broken: [] });
   });
 
+  it('accepts sibling-relative links with either base and rejects a hardcoded base locally', () => {
+    page('blog/other/index.html', '<a href="../post/">a</a><a href="https://iberi22.github.io/other-project/">b</a>');
+    expect(checkLinks(dist, BASE)).toMatchObject({ checked: 1, broken: [] });
+    expect(checkLinks(dist, '/')).toMatchObject({ checked: 1, broken: [] });
+    page('blog/other/index.html', `<a href="${BASE}/blog/post/">a</a>`);
+    expect(checkLinks(dist, '/').broken).toHaveLength(1);
+  });
+
   it('rejects links that omit the site base', () => {
     page('blog/index.html', '<a href="/blog/post/">a</a>');
     expect(reasons()).toEqual([`outside the site base ${BASE}/`]);

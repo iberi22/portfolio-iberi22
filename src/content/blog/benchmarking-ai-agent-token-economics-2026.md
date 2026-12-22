@@ -155,4 +155,4 @@ La economía de tokens de 2026 no se gana eligiendo el modelo más barato. Se ga
 
 ---
 
-*El pipeline completo de este benchmark (plantillas de issues, scripts de telemetría y el reconciliador de merges) forma parte de nuestra tubería GitCore descrita en [1 Año Usando Google Jules](/portfolio-iberi22/blog/1-ano-usando-jules/).*
+*El pipeline completo de este benchmark (plantillas de issues, scripts de telemetría y el reconciliador de merges) forma parte de nuestra tubería GitCore descrita en [1 Año Usando Google Jules](../1-ano-usando-jules/).*

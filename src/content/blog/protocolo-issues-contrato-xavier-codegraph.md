@@ -20,7 +20,7 @@ ogImage: 'https://iberi22.github.io/portfolio-iberi22/og/protocolo-issues-contra
 
 Este post desglosa el protocolo real que usamos en el ecosistema SWAL/WorldeXams, con el issue **#1128** como caso vivo: `Colombia — sociales-ciudadanas 11 — W32-W40 (9 bundles, 180 preguntas)`.
 
-> **Reseña del autor — Brahyan Belalcazar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Vi fallar demasiadas veces el mismo patrón: issues ambiguos que cada agente interpretaba distinto, PRs que colisionaban por tocar el mismo archivo y horas de reconcilio manual que anulaban el ahorro de tokens. Este rigor — 12 secciones, territory, acceptance por comando — no es burocracia: es la tubería que hace que 15 VMs no se pisen. Lo documento en abierto para que cualquiera pueda auditar su arnés y mejorarlo. La historia completa de cómo pasé de recolección silenciosa a waves está en [Waves: Oleadas como Sprints de 30 Minutos](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/).*
+> **Reseña del autor — Brahyan Belalcazar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Vi fallar demasiadas veces el mismo patrón: issues ambiguos que cada agente interpretaba distinto, PRs que colisionaban por tocar el mismo archivo y horas de reconcilio manual que anulaban el ahorro de tokens. Este rigor — 12 secciones, territory, acceptance por comando — no es burocracia: es la tubería que hace que 15 VMs no se pisen. Lo documento en abierto para que cualquiera pueda auditar su arnés y mejorarlo. La historia completa de cómo pasé de recolección silenciosa a waves está en [Waves: Oleadas como Sprints de 30 Minutos](../waves-oleadas-sprints-30min-gestalt-vfs/).*
 
 ---
 
@@ -28,7 +28,7 @@ Este post desglosa el protocolo real que usamos en el ecosistema SWAL/WorldeXams
 
 *Infografía 1200×1680 — también disponible como [SVG vectorial](https://iberi22.github.io/portfolio-iberi22/og/issue-1128-infografia-contrato.svg) para zoom sin pérdida. Cada bloque corresponde a una sección obligatoria del issue-contrato.*
 
-> **Serie Waves:** este post es el **#2 de 3**. Lee antes [#1 Waves: de la recolección a la ola](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/) (cómo convierto incidentes en wave-plans) y después [#3 Arquitectura Anti-Drift](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/) (los 3 mecanismos que eliminan el Drift Tax).
+> **Serie Waves:** este post es el **#2 de 3**. Lee antes [#1 Waves: de la recolección a la ola](../waves-oleadas-sprints-30min-gestalt-vfs/) (cómo convierto incidentes en wave-plans) y después [#3 Arquitectura Anti-Drift](../anti-drift-coding-agent-architecture/) (los 3 mecanismos que eliminan el Drift Tax).
 
 ---
 
@@ -44,7 +44,7 @@ Medimos el **Drift Tax** como `(tokens en re-drift / tokens totales) × 100`:
 | Contrato bueno (plantilla canónica) | <15% | baseline |
 | Contrato línea:cáracter (L3, propuesto) | ~0-5% estimado | mínimo teórico |
 
-La diferencia no está en el modelo (probamos los mismos issues en Jules, Claude Code y Ollama Qwen 32B — ver [Token Economics 2026](/portfolio-iberi22/blog/benchmarking-ai-agent-token-economics-2026/)). Está en la **arquitectura del contrato**.
+La diferencia no está en el modelo (probamos los mismos issues en Jules, Claude Code y Ollama Qwen 32B — ver [Token Economics 2026](../benchmarking-ai-agent-token-economics-2026/)). Está en la **arquitectura del contrato**.
 
 Clasificamos el drift en 3 modos — el issue-contrato ataca uno por uno:
 
@@ -347,9 +347,9 @@ Acabo de publicar un **skill instalable** que hace exactamente lo que describe e
   <div class="font-mono text-sm font-bold text-zinc-100 mb-1">swal-issue-contract-auditor</div>
   <div class="text-sm text-zinc-400 mb-4">Audita 12 dimensiones, scorea 0-100 y genera plantilla canónica. Probado en #1128 → 96/100, issue ambiguo → 0/100.</div>
   <div class="flex flex-wrap gap-2">
-    <a href="/portfolio-iberi22/skills/swal-issue-contract-auditor/SKILL.md" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500 text-black text-xs font-mono font-bold hover:bg-cyan-400 transition-colors">Ver SKILL.md</a>
-    <a href="/portfolio-iberi22/skills/swal-issue-contract-auditor/scripts/audit_issue_contracts.py" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono hover:border-cyan-500/30 transition-colors">audit_issue_contracts.py</a>
-    <a href="/portfolio-iberi22/skills/swal-issue-contract-auditor/references/checklist-12.md" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono hover:border-white/20 transition-colors">Checklist 12</a>
+    <a href="../../skills/swal-issue-contract-auditor/SKILL.md" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500 text-black text-xs font-mono font-bold hover:bg-cyan-400 transition-colors">Ver SKILL.md</a>
+    <a href="../../skills/swal-issue-contract-auditor/scripts/audit_issue_contracts.py" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono hover:border-cyan-500/30 transition-colors">audit_issue_contracts.py</a>
+    <a href="../../skills/swal-issue-contract-auditor/references/checklist-12.md" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10 text-zinc-300 text-xs font-mono hover:border-white/20 transition-colors">Checklist 12</a>
   </div>
 </div>
 

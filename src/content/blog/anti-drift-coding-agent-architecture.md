@@ -120,7 +120,7 @@ Cerrar PRs en bloque como "duplicados" sin cosechar su delta es la forma más co
 
 ## 6. Resultados medidos
 
-Aplicando los tres mecanismos sobre el mismo lote de trabajo de 12 issues descrito en nuestro [benchmark de token economics](/portfolio-iberi22/blog/benchmarking-ai-agent-token-economics-2026/):
+Aplicando los tres mecanismos sobre el mismo lote de trabajo de 12 issues descrito en nuestro [benchmark de token economics](../benchmarking-ai-agent-token-economics-2026/):
 
 <div class="not-prose my-10 overflow-hidden rounded-2xl border border-white/10 bg-[#0a0a0f]">
   <div class="bg-gradient-to-r from-cyan-500/10 via-violet-500/10 to-emerald-500/10 px-6 py-4 border-b border-white/5 flex items-center justify-between">
@@ -207,4 +207,4 @@ El modelo hace el código. **La arquitectura decide si el código sobrevivirá a
 
 ## Continúa la lectura
 
-**Próximo paso → [Waves: oleadas como sprints de 30 minutos y Gestalt VFS](/portfolio-iberi22/blog/waves-oleadas-sprints-30min-gestalt-vfs/)**. Cómo los contratos de archivos disjuntos se ejecutan en paralelo (15-50 tareas), por qué los waves reemplazan a los sprints clásicos, y la prueba de concepto que permite a N agentes "tocar el mismo archivo" sin pisarse (merge por Gestalt, experimental).
+**Próximo paso → [Waves: oleadas como sprints de 30 minutos y Gestalt VFS](../waves-oleadas-sprints-30min-gestalt-vfs/)**. Cómo los contratos de archivos disjuntos se ejecutan en paralelo (15-50 tareas), por qué los waves reemplazan a los sprints clásicos, y la prueba de concepto que permite a N agentes "tocar el mismo archivo" sin pisarse (merge por Gestalt, experimental).

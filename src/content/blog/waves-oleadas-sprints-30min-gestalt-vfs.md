@@ -18,7 +18,7 @@ ogImage: 'https://iberi22.github.io/portfolio-iberi22/og/waves-oleadas-sprints-3
 
 > **Reseña del autor — Brahyan Belalcazar (@iberi22):** *Hace varios meses vengo acoplando una forma de recopilar información de un proyecto usando scripts y técnicas como [GitCore](https://github.com/iberi22/GitCore), reuniendo incidencias en los tests para poder preparar sprints — pero estos yo los trabajo como **oleadas o waves**. Cada wave es un sprint de 30 minutos donde 15 agentes corren en paralelo sobre islas de archivos disjuntas. Este post documenta cómo llegamos ahí, qué sostiene la tubería hoy y hacia dónde vamos con Gestalt VFS: que muchos agentes puedan tocar el mismo archivo en versiones diferentes y que el sistema las mergee con lógica propia. Es experimental — y precisamente por eso lo documento en abierto.*
 
-Si vienes de [1 Año Usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/) o de [Arquitectura Anti-Drift](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/), este artículo es el eslabón que conecta ambos: **cómo convierto incidencias reales en oleadas ejecutables**.
+Si vienes de [1 Año Usando Jules](../1-ano-usando-jules/) o de [Arquitectura Anti-Drift](../anti-drift-coding-agent-architecture/), este artículo es el eslabón que conecta ambos: **cómo convierto incidencias reales en oleadas ejecutables**.
 
 ---
 
@@ -30,7 +30,7 @@ Si vienes de [1 Año Usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/) 
 
 
 
-> **Lee primero la base que hace posible esta escala**: [Arquitectura anti-drift para agentes de código](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/) (micro-fragmentación, files territory, merge reconciler) y [Issues como contratos ejecutables con Xavier CodeGraph](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/) (cómo se redacta un issue para que un agente no necesite reinterpretarlo). Si vienes de [1 año usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/), este post es la continuación natural — las waves de 15-30 issues paralelos que se describen allí, las formalizamos aquí y las rompemos con Gestalt VFS.
+> **Lee primero la base que hace posible esta escala**: [Arquitectura anti-drift para agentes de código](../anti-drift-coding-agent-architecture/) (micro-fragmentación, files territory, merge reconciler) y [Issues como contratos ejecutables con Xavier CodeGraph](../protocolo-issues-contrato-xavier-codegraph/) (cómo se redacta un issue para que un agente no necesite reinterpretarlo). Si vienes de [1 año usando Jules](../1-ano-usando-jules/), este post es la continuación natural — las waves de 15-30 issues paralelos que se describen allí, las formalizamos aquí y las rompemos con Gestalt VFS.
 ## 1. De la recolección silenciosa al despacho en ráfagas
 
 La mayoría de pipelines agénticos empiezan al revés: crean un issue y despachan un agente. Nosotros empezamos **meses antes**, sin agente a la vista.
@@ -103,7 +103,7 @@ Compáralo con un sprint tradicional:
 
 La metáfora no es casual: **organizar una wave es planificar un sprint**, solo que el equipo son agentes y el “tiempo de foco” son minutos, no días.
 
-Más contexto histórico y métricas de 12 meses (81 repos, 11k commits, 1.3k commits agénticos) en [1 Año Usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/).
+Más contexto histórico y métricas de 12 meses (81 repos, 11k commits, 1.3k commits agénticos) en [1 Año Usando Jules](../1-ano-usando-jules/).
 
 ---
 
@@ -130,11 +130,11 @@ Ninguna wave sobrevive sin los tres pilares — y ninguno de los tres sirve solo
 
 - **GitCore** — el arnés que impone `1 issue = 1 rama = 1 PR`, mantiene `features.json` como fuente de verdad del avance, limpia ramas remotas y bloquea PRs sin CI verde. Ver skill canónica en `/public/skills/swal-pipeline-orchestrator/SKILL.md`.
 - **Hermes** — el dispatcher que gestiona rotación de credenciales, cuotas (Jules 15/100 por día, Claude Code 5 subagentes, Ollama local ilimitado) y el `swal-rate-limiter.sh`. Sin Hermes, la wave se estrella contra un 429.
-- **Xavier** — la memoria que evita que cada wave empiece de cero: `PRE` hace `xavier memory search` con el plan de la wave; `POST` archiva decisiones y diffs. Su [CodeGraph](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/) (tree-sitter + SQLite <10ms) es el que permite direccionar por símbolo, no por archivo.
+- **Xavier** — la memoria que evita que cada wave empiece de cero: `PRE` hace `xavier memory search` con el plan de la wave; `POST` archiva decisiones y diffs. Su [CodeGraph](../protocolo-issues-contrato-xavier-codegraph/) (tree-sitter + SQLite <10ms) es el que permite direccionar por símbolo, no por archivo.
 
-El bus entre los tres es **GitHub**: issues como contratos, PRs como paquetes de trabajo, branches como prueba de entrega. Detalle de por qué GitHub y no un FS exótico en [1 Año Usando Jules §2](/portfolio-iberi22/blog/1-ano-usando-jules/).
+El bus entre los tres es **GitHub**: issues como contratos, PRs como paquetes de trabajo, branches como prueba de entrega. Detalle de por qué GitHub y no un FS exótico en [1 Año Usando Jules §2](../1-ano-usando-jules/).
 
-Los tres mecanismos anti-drift que hacen que 15 PRs paralelos no colisionen están en [Arquitectura Anti-Drift](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/): micro-fragmentación <150 LOC, islas disjuntas por construcción y verificación mecánica.
+Los tres mecanismos anti-drift que hacen que 15 PRs paralelos no colisionen están en [Arquitectura Anti-Drift](../anti-drift-coding-agent-architecture/): micro-fragmentación <150 LOC, islas disjuntas por construcción y verificación mecánica.
 
 ---
 
@@ -150,7 +150,7 @@ Con islas disjuntas, 15 es seguro porque garantizamos `conjunto_archivos(issue_A
 
 Dos salidas:
 
-1. **Escalar horizontalmente** — más cuentas, más runners (Hermes ya soporta rotación multi-proveedor; ver [Token Economics](/portfolio-iberi22/blog/benchmarking-ai-agent-token-economics-2026/) para comparar Jules vs Claude Code vs Ollama local).
+1. **Escalar horizontalmente** — más cuentas, más runners (Hermes ya soporta rotación multi-proveedor; ver [Token Economics](../benchmarking-ai-agent-token-economics-2026/) para comparar Jules vs Claude Code vs Ollama local).
 2. **Escalar verticalmente** — que **un mismo archivo pueda ser tocado por N agentes en paralelo**, cada uno en su versión, y que el sistema mergee con lógica. Ahí entra **Gestalt VFS**.
 
 La opción 2 es la que cambia el juego: pasar de `N archivos disjuntos` a `N ediciones disjuntas del mismo archivo`.
@@ -222,7 +222,7 @@ Si quieres experimentar: `gestalt run --task "..." --max-parallel 4` con `RUST_L
 | **+AST merge** | Mismo archivo, funciones distintas → merge automático | 30 tareas/wave, <5% conflictos manuales | Q1 2027 |
 | **+Many waves** | N waves solapadas con `codegraph_sync_commit` como cerca | 50+ tareas/día, frescura CodeGraph <5min | Q2 2027 |
 
-El norte es el que describes en tu idea de [Issues como Contratos L3](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/): que un issue pueda pedir `file:line:col` y que el implementador no explore, solo aplique. VFS es el que hace posible que esos L3 convivan sin pisarse.
+El norte es el que describes en tu idea de [Issues como Contratos L3](../protocolo-issues-contrato-xavier-codegraph/): que un issue pueda pedir `file:line:col` y que el implementador no explore, solo aplique. VFS es el que hace posible que esos L3 convivan sin pisarse.
 
 ---
 
@@ -232,7 +232,7 @@ Si vienes de cero, no intentes montar Gestalt. Empieza por la wave más tonta qu
 
 - [ ] Crea `.gitcore/features.json` con 1 feature y 1 criterio verificable (`grep -q "foo" src/bar.ts && echo ok`).
 - [ ] Escribe 1 script que convierta `vitest --reporter=json` en `incidents.json` agrupado por isla (20 líneas de `jq` bastan).
-- [ ] Escribe 1 validador de islas disjuntas (el de [Anti-Drift §3](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/) son 20 líneas de Python).
+- [ ] Escribe 1 validador de islas disjuntas (el de [Anti-Drift §3](../anti-drift-coding-agent-architecture/) son 20 líneas de Python).
 - [ ] Crea 2 issues con `Files Territory` disjuntos + `Acceptance: npm run validate` y despáchalos a Jules (o a 2 terminales con Claude Code).
 - [ ] Haz de reconciliador neutral: mergea en orden, cosecha deltas, archiva en Xavier/`features.json`.
 
@@ -242,15 +242,15 @@ Cuando eso te dé 2 PRs sin conflicto, repite con 5, luego 10. **La wave se apre
 
 ## 8. Sigue leyendo
 
-- **Protocolo de issues-contrato** (12 secciones + evolución a `file:line:col` con Xavier CodeGraph): [Issues como Contratos Ejecutables — Caso #1128](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/) — incluye [infografía 1200×1680](/portfolio-iberi22/og/issue-1128-infografia-contrato.svg) y un skill auditable que puedes correr sobre tu repo.
-- **Anti-drift** (micro-fragmentación <150 LOC, islas, verificación mecánica): [Arquitectura Anti-Drift](/portfolio-iberi22/blog/anti-drift-coding-agent-architecture/)
-- **Coste real por PR** (Jules vs Claude Code vs Ollama Qwen 32B, Drift Tax): [Token Economics 2026](/portfolio-iberi22/blog/benchmarking-ai-agent-token-economics-2026/)
-- **Un año de historia** (de chat a fábrica asíncrona): [1 Año Usando Jules](/portfolio-iberi22/blog/1-ano-usando-jules/)
-- **Memoria viva** (por qué Xavier existe): [Construyendo Xavier: Núcleo de Memoria Cognitiva](/portfolio-iberi22/blog/xavier2-memory-core/)
-- **Orquestación multi-agente** (por qué Gestalt y no un bash): [Orquestación Multi-Agente con Gestalt](/portfolio-iberi22/blog/multi-agent-orchestration-gestalt/)
+- **Protocolo de issues-contrato** (12 secciones + evolución a `file:line:col` con Xavier CodeGraph): [Issues como Contratos Ejecutables — Caso #1128](../protocolo-issues-contrato-xavier-codegraph/) — incluye [infografía 1200×1680](../../og/issue-1128-infografia-contrato.svg) y un skill auditable que puedes correr sobre tu repo.
+- **Anti-drift** (micro-fragmentación <150 LOC, islas, verificación mecánica): [Arquitectura Anti-Drift](../anti-drift-coding-agent-architecture/)
+- **Coste real por PR** (Jules vs Claude Code vs Ollama Qwen 32B, Drift Tax): [Token Economics 2026](../benchmarking-ai-agent-token-economics-2026/)
+- **Un año de historia** (de chat a fábrica asíncrona): [1 Año Usando Jules](../1-ano-usando-jules/)
+- **Memoria viva** (por qué Xavier existe): [Construyendo Xavier: Núcleo de Memoria Cognitiva](../xavier2-memory-core/)
+- **Orquestación multi-agente** (por qué Gestalt y no un bash): [Orquestación Multi-Agente con Gestalt](../multi-agent-orchestration-gestalt/)
 
 ---
 
-*¿Quieres tu wave 0? Agenda una sesión y la diseñamos con tus incidentes reales. Mientras tanto, prueba el [skill auditor del post de contratos](/portfolio-iberi22/blog/protocolo-issues-contrato-xavier-codegraph/#skill-auditor) — te dice en 10 segundos si tu repo está listo para oleadas.*
+*¿Quieres tu wave 0? Agenda una sesión y la diseñamos con tus incidentes reales. Mientras tanto, prueba el [skill auditor del post de contratos](../protocolo-issues-contrato-xavier-codegraph/#skill-auditor) — te dice en 10 segundos si tu repo está listo para oleadas.*
 
 *— Brahyan Belalcazar @iberi22 · SouthWest AI Labs · 2026-08-29 · CC BY-SA*

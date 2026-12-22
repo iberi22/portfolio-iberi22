@@ -1,6 +1,6 @@
 // Verifies that every same-site link in the built site points to a file that
 // was actually generated, and that #fragments exist in the target page.
-// Usage: node scripts/check-links.mjs [distDir] [base]
+// Usage: node scripts/check-links.mjs [distDir]
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -39,8 +39,9 @@ export function checkLinks(distDir, base = '/') {
       }
       if (url.origin !== ORIGIN) continue;
       const insideBase = url.pathname === prefix.slice(0, -1) || url.pathname.startsWith(prefix);
-      // A full URL to another GitHub Pages project is an external link.
-      if (!insideBase && /^https?:/i.test(link)) continue;
+      // A full URL to another GitHub Pages project is an external link. A local
+      // build served from / cannot tell those apart from its own, so it skips both.
+      if (/^https?:/i.test(link) && (!insideBase || prefix === '/')) continue;
       checked++;
 
       if (!insideBase) {
@@ -69,7 +70,9 @@ export function checkLinks(distDir, base = '/') {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const { pages, checked, broken } = checkLinks(process.argv[2] ?? 'dist', process.argv[3] ?? '/');
+  // Same base as the build: it depends on the environment (see astro.config.mjs).
+  const { default: config } = await import('../astro.config.mjs');
+  const { pages, checked, broken } = checkLinks(process.argv[2] ?? 'dist', config.base);
   for (const { page, link, reason } of broken) console.error(`BROKEN ${page}: ${link} (${reason})`);
   console.log(`${checked} internal links checked in ${pages} pages, ${broken.length} broken`);
   // A run that checked nothing proves nothing.
